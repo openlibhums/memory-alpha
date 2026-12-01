@@ -18,7 +18,7 @@ To create an editor account, first register using the steps above. An editor, pr
 
 You can edit your account by clicking on the account icon in the top-right corner. This displays either your initials or a profile picture, if one has been set. Click **Profile** to open the profile page, where you can edit your profile.
 
-![" "](../images/profile-dropdown.png)
+![The account menu, opened from the account icon in the top-right corner, with Profile highlighted.](../images/profile-dropdown.png)
 
 On this page, you can do the following:
 

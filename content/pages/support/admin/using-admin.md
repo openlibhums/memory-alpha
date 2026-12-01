@@ -4,7 +4,7 @@
 
 Generally, you should only use the admin area when there is no way of achieving your goal through the backoffice, when you have received specific instructions to do so, and are confident in what you are doing. It is recommended to only access this part of Janeway if you are generally confident with advanced functions of software and software as a service.
 
-## Who can acces admin
+## Who can access admin
 
 Only users with staff permissions can access the admin area. Staff permission is usually only given to press managers, technical support, and on standalone journals it may be given to editors. See [Staff permission](../accounts-and-roles/roles-and-permissions-on-janeway.md#staff-permission) for more information.
 
@@ -14,7 +14,7 @@ If you can open the admin area but can't see a table or a record you need, conta
 
 The admin homepage lists tables in sections (Janeway data is organised in tables). The order of sections and tables comes from Janeway's source code and can't be changed. Each section is the part of Janeway the records belong to, installed plugins usually appear in their own sections.
 
-![The admin homepage.]()
+![The admin homepage.](../images/admin-homepage.png)
 
 For example:
 

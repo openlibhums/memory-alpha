@@ -47,7 +47,7 @@ What you can see in each area depends on your roles and permissions. For more in
 
 Visitors move around the journal or press website using the navigation bar (navbar) at the top of every page. The navbar combines fixed elements supplied by Janeway, such as **Home**, **Articles**, and **Issues**, with custom items you can create.
 
-![The default Janeway navigation bar, showing links including home, news, articles, essues, and editorial team](../images/default-nav-frontend.png)
+![The default Janeway navigation bar, showing links including home, news, articles, issues, and editorial team](../images/default-nav-frontend.png)
 
 To enable, disable, reorder, or add navigation custom items, see [Navigation](../journal-management/navigation.md).
 

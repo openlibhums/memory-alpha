@@ -131,7 +131,7 @@ By default, Janeway has the following stages:
 4. Typesetting
 5. Prepublication
 
-These can be edited, reordered and removed by someone with the staff permission through the **Workflow** page, which is accessible through the left-hand side menu. If you are a hosted client, this will usually have been setup for you and you won't need to make any changes. If you are on version 1.8 or higher, or 1.5 - 1.7 and have typesetting installed, you should remove the proofing and production stages. It is best to do this before articles enter the stages as a worklow stage can only be removed once no articles remain in it.
+These can be edited, reordered and removed by someone with the staff permission through the **Workflow** page, which is accessible through the left-hand side menu. If you are a hosted client, this will usually have been setup for you and you won't need to make any changes. If you are on version 1.8 or higher, or 1.5 - 1.7 and have typesetting installed, you should remove the proofing and production stages. It is best to do this before articles enter the stages as a workflow stage can only be removed once no articles remain in it.
 ![The workflow button highlighted in the sidemenu](../images/sidemenu-workflow.png)
 
 > [!WARNING]
@@ -246,7 +246,7 @@ For more information, see: [Editorial team page](../journal-management/editorial
 
 ### Setting up the contacts page
 
-The contact page contains a form which allows people vising the journal website to contact you. Email addresses are never shown publicly; visitors only see a name and role. Every message is recorded and sent to the address specified through the contacts page settings. A copy of every message is also saved to Janeway and can be viewed in the admin area by staff.
+The contact page contains a form which allows people visiting the journal website to contact you. Email addresses are never shown publicly; visitors only see a name and role. Every message is recorded and sent to the address specified through the contacts page settings. A copy of every message is also saved to Janeway and can be viewed in the admin area by staff.
 
 For more information, see: [Contacts page](../journal-management/journal-contacts.md)
 

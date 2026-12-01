@@ -5,6 +5,7 @@ This section explains how user accounts and permissions work in Janeway, includi
 - [Managing user accounts](../accounts-and-roles/managing-user-accounts.md)
 - [Roles and permissions](../accounts-and-roles/roles-and-permissions-on-janeway.md)
 - [Activating accounts](../accounts-and-roles/activating-accounts.md)
+- [Controlling users](./controlling-users.md)
 - [ORCID login](../accounts-and-roles/orcid-login.md)
 - [Single sign-on (SSO)](#single-sign-on-sso-login)
 
