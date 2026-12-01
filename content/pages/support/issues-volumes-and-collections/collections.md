@@ -64,7 +64,7 @@ If you enter a **Code**, such as `pynchon`, readers can reach the collection at 
 
 Make sure each article in a collection also has a regular issue as its primary issue. The primary issue is the one deposited with the article's metadata, shared with indexing services and used in its citation. An article whose only issue is a collection is cited and indexed under that collection.
 
-To check or change an article's primary issue, open the article's **Edit metadata** page and select an issue from the**Primary issue** dropdonw. You can only choose an issue the article already belongs to. See [Article metadata](../article-management/article-metadata.md).
+To check or change an article's primary issue, open the article's **Edit metadata** page and select an issue from the**Primary issue** dropdown. You can only choose an issue the article already belongs to. See [Article metadata](../article-management/article-metadata.md).
 
 ## Displaying collections
 

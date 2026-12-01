@@ -32,7 +32,7 @@ Once you have identified an inactive account through either **Journal users** or
 2. Find the user in question through the searchbox and/or filter by account activation status.
    !["A screenshot of the search options for the user search. Including a text field and various filters."](../images/search-inactive.png)
 3. Click **Edit** for the appropriate user.
-   ![" "](../images/edit-user.png)
+   ![A user's entry in the journal users list, showing their name, email, roles and an Inactive label. Under Actions, the Edit button is highlighted.](../images/edit-user.png)
 4. Set the account activation toggle to **Yes**.
    ![Account activation toggle.](../images/active-toggle.png)
 5. Make sure to save the change made by clicking the **Save** button at the bottom of the page.

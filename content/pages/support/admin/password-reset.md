@@ -33,7 +33,7 @@ If no token is listed, or every token has expired, create a new one. On the jour
 Only change a user's password yourself if the other options haven't worked. You would then need to tell the user their new password, which is less secure than a reset link.
 
 1. On the account page, under **Password**, select **this form**.
-   ![The password field on the account redord.]()
+   ![The password field on the account record.](../images/admin-password-reset.png)
 2. Enter the new password in both password fields.
 3. Click **Change password** to save the change.
 4. Tell the user the new password by a secure route, and ask them to change it as soon as they sign in. See [Update your password](../guides/account-troubleshooting.md#update-your-password).

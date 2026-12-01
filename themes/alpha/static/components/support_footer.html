@@ -51,6 +51,26 @@
             {% call item(href="guides/creating-an-account-on-janeway.html") %}
               Creating an account
             {% endcall %}
+            {% call h3() %}
+              Journal management
+            {% endcall %}
+            {% call list() %}
+              {% call item (href="journal-management/index.html") %}
+                Journal management overview
+              {% endcall %}
+              {% call item(href="accessibility/index.html") %}
+                Accessibility
+              {% endcall %}
+              {% call item(href="analytics/index.html") %}
+                Analytics
+              {% endcall %}
+              {% call item(href="plugins/custom-styling.html") %}
+                Custom styling
+              {% endcall %}
+              {% call item(href="journal-management/image-guidelines.html") %}
+                Image guidelines
+              {% endcall %}
+            {% endcall %}
           {% endcall %}
         {% endcall %}
 
@@ -73,26 +93,7 @@
               Managing user accounts
             {% endcall %}
           {% endcall %}
-          {% call h3() %}
-            Journal management
-          {% endcall %}
-          {% call list() %}
-            {% call item (href="journal-management/index.html") %}
-              Journal management overview
-            {% endcall %}
-            {% call item(href="accessibility/index.html") %}
-              Accessibility
-            {% endcall %}
-            {% call item(href="analytics/index.html") %}
-              Analytics
-            {% endcall %}
-            {% call item(href="plugins/custom-styling.html") %}
-              Custom styling
-            {% endcall %}
-            {% call item(href="journal-management/image-guidelines.html") %}
-              Image guidelines
-            {% endcall %}
-          {% endcall %}
+
           {% call h3() %}
             Press management
           {% endcall %}
@@ -105,6 +106,17 @@
             {% endcall %}
             {% call item(href="press-management/journal-management-press-level.html") %}
               Setting journal defaults
+            {% endcall %}
+          {% endcall %}
+          {% call h3() %}
+            Admin area
+          {% endcall %}
+          {% call list() %}
+            {% call item(href="admin/index.html") %}
+              Admin area overview
+            {% endcall %}
+            {% call item(href="using-admin.html") %}
+              Using the admin area
             {% endcall %}
           {% endcall %}
         {% endcall %}

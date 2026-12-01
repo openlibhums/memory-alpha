@@ -2,7 +2,7 @@
 
 Sections (article types) are ways of grouping articles by their content type, e.g. "Research articles" or "Reviews". You can create custom sections through the **`Sections** page on the Manager dashboard and configure their settings.
 
-![" "](../images/manager-sections.png)
+![The Manager dashboard, with the Sections (Article Types) button highlighted in the Articles & Issues panel.](../images/manager-sections.png)
 
 ## Managing sections
 

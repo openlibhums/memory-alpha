@@ -106,13 +106,13 @@ This plugin is part of the developer tools. It supports production scripts to fi
 
 ## Typesetting
 
-This plugin enables the typesetting-stage within Janeway. This is plugin is recommended to be installed by default from versions 1.5 to 1.7. Version 1.8 merges typesetting into core and you will no longer require the plugin seperately.
+This plugin enables the typesetting-stage within Janeway. This is plugin is recommended to be installed by default from versions 1.5 to 1.7. Version 1.8 merges typesetting into core and you will no longer require the plugin separately.
 
 ## Turnitin
 
 This plugin sends submitted files to Turnitin's iThenticate service for similarity reports, and shows the results in the editorial workflow.
 
-More details in the [similarity checker guide](../journal-management/similarity-check).
+More details in the [similarity checker guide](../journal-management/similarity-check.md).
 
 ## Archive
 

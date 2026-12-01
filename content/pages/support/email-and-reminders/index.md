@@ -11,7 +11,7 @@ This section explains:
 
 The pages to control these are found through the **Manager dashboard**, under **Cache, cron and emails**.
 
-![" "](../images/cache-cron-emails.png)
+![The Manager dashboard, with the Cache, Cron & Emails panel highlighted. The panel has buttons for Clear Cache, Scheduled Reminders, Email Templates and Publication Notifications (Readers).](../images/cache-cron-emails.png)
 
 ## How email works in Janeway (at a glance)
 

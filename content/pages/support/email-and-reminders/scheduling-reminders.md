@@ -59,11 +59,11 @@ Reminder emails use standard email templates and have access to specific objects
 
 The **Create reminder template** page (accessed by clicking the **Edit** button under **Template name** on the **Reminders** page) includes guidance and examples showing some of the variables available for use in reminder emails. This information and additional detail can also be found in [Email templates](./email-templates.md) and [Email template variables](./email-template-variables.md)
 
-![" "](../images/edit-template-name.png)
+![The Reminders page, listing active reminders. In the template name-column, the edit icon next to a template name is highlighted.](../images/edit-template-name.png)
 
-![" "](../images/create-reminder1.png)
+![The top of the Create Reminder Template page: a text editor, the Save Template button, and lists of template variables for review assignments and revision requests.](../images/create-reminder1.png)
 
-![" "](../images/create-reminder2.png)
+![Example placeholders further down the Create Reminder Template page.](../images/create-reminder2.png)
 
 ## How reminders are sent
 

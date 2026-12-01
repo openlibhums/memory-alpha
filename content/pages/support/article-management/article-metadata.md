@@ -10,7 +10,7 @@ For articles that are in progress (that is, beyond the unassigned stage), you ca
 
 Using the **Actions panel:** scroll to the bottom-right corner of the article page and select **View metadata**.
 
-![" "](../images/view-metadata.png)
+![The Actions panel on an article page, with View Metadata highlighted.](../images/view-metadata.png)
 
 Using the workflow bar:
 

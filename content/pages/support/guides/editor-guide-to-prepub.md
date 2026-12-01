@@ -38,7 +38,7 @@ Articles usually have a DOI (Digital Object Identifier) automatically assigned a
 
 DOI links should redirect to the article, without intermediate steps. To ensure the redirect is working properly, you can check the number of "hops" shown in the bulleted list. There should be no more than two. See the image below for example.
 
-![" "](../images/workflow/prepub_doi.png)
+![The DOI data popup for an article, showing the DOI, the address it resolves to, its status and two hops: the doi.org link and the article page.](../images/workflow/prepub_doi.png)
 
 If the DOI has more than two hops, or you see something else, you need to look more closely at the DOI's details. Select **Edit** and check the **Status** column for an indication of what to do next. See [Interpreting DOI status](../identifiers/crossref-article-doi.md#interpreting-registration-status) for more information.
 Check the **Mark as complete** box to move on to the next step.

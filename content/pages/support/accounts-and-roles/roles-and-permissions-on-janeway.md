@@ -73,7 +73,7 @@ There are some cases that superusers cannot access a page. For example, sometime
 
 Janeway allows more granular permissions for journal managers and editors, using the **Permission** setting group. This can be configured through the **All settings** page, found on the Manager dashboard, and searching for "Permission"
 
-![" "](../images/permission-group.png)
+![The All settings page filtered by "permission". It shows three settings in the Permission group: Role can manage licenses, Role can manage sections, and Section Editor Personally Identifiable Information Filter.](../images/permission-group.png)
 
 This can be used on the configuration of licences and sections as following:
 

@@ -9,7 +9,7 @@ Most tasks in Janeway require an account. To create one, click **Register** on t
 You may not need to register if:
 
 - You are an author submitting an article. An account will be created as part of the submission process.
-- You are an reviewer with a journal that uses one-click peer review. The review link in the email may lead dirctly to the review, in this case you do not need to create an account first.
+- You are a reviewer with a journal that uses one-click peer review. The review link in the email may lead directly to the review, in this case you do not need to create an account first.
 - If you already hold an account for another journal on the press. You can login in with your existing email address and password, but an editor may need to give you the correct permissions for the journal.
 
 If you can't sign in, see [Account troubleshooting](./account-troubleshooting.md) for more information.

@@ -21,7 +21,7 @@ It can be helpful to control a user when you need to see or do something exactly
 
 Janeway doesn't have a policy on controlling users. We recommend you follow your press policy. As best practice, don't control a user under the following circumstances:
 
-- Without their knowledge or consent, except if your role explictly allows you to do so (e.g. technical support for a press).
+- Without their knowledge or consent, except if your role explicitly allows you to do so (e.g. technical support for a press).
 - To submit, review or make other editorial decisions on their behalf, unless they have agreed and your press's policy allows you to do so.
 - To view or change their personal details beyond what is required for the task.
 
