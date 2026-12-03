@@ -30,7 +30,7 @@ them (they can also be sorted by any of these):
 - Reads
 - Downloads
 
-![""](../images/books-dashboardblock-highlight.png)
+![The Books dashboard, listing each book's title, author, ISBN, DOI, publication date, reads and downloads.](../images/books-dashboardblock-highlight.png)
 
 The bar on top represents access to the key functions of the books plugin:
 
@@ -98,7 +98,7 @@ Before the manuscript files can be uploaded, various metadata fields
 need to be completed first, displayed on the left-hand side of the page
 under **Book details**.
 
-![""](../images/books-addbook-details.png)
+![The Edit Book Details form.](../images/books-addbook-details.png)
 
 This section contains the following fields:
 
@@ -244,7 +244,7 @@ download, the original filename might still be visible. Google Chrome is
 an example of an application that might still display the original
 filename in its reader toolbar, as displayed in the image below.
 
-![""](../images/books-final-manuscript.png)
+![The toolbar of a PDF reader in a web browser.](../images/books-final-manuscript.png)
 
 > [!NOTE]
 > **Read this book** will always follow the ePub download option and **Buy
@@ -365,7 +365,7 @@ downloads (each in their respective column) per book. The columns can be
 sorted by ID, subtitle, first author name, date published, reads
 and downloads.
 
-![""](../images/books-metrics.png)
+![The books metrics table, showing each book's ID, title, subtitle, first author, date published, reads and downloads.](../images/books-metrics.png)
 
 ### Format metrics
 
@@ -373,7 +373,7 @@ This section sorts the data by format, providing insights into how
 specific formats are performing. This section can be sorted by format,
 title, views and downloads.
 
-![""](../images/books-format-metrics.png)
+![The format metrics table, showing views and downloads for each format of each book, such as EPUB and PDF.](../images/books-format-metrics.png)
 
 > [!NOTE]
 > The total views and downloads in this report may differ slightly from
