@@ -6,7 +6,8 @@ Discovery services help readers find your journal's content. The following funct
 - [KBART](../identifiers/index.md#kbart): a title list that library knowledge bases use to record what content is available.
 - [Google Scholar](../identifiers/index.md#google-scholar): article pages carry metadata tags that search engines read.
 - [Crossref DOIs](../identifiers/crossref-article-doi.md): registering a DOI sends the article's metadata to Crossref, which shares it with many other services.
-  For specific services, a system administrator can install a plugin. Most services need an account or agreement before they will ingest any data.
+
+For specific services, a system administrator can install a plugin. Most services need an account or agreement before they will ingest any data.
 
 | Plugin                         | What it does                                                                                             | Status |
 | ------------------------------ | -------------------------------------------------------------------------------------------------------- | ------ |
