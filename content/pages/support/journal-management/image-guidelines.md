@@ -77,7 +77,7 @@ We recommend a size of 1500px by 648px for large images. If you upload a wider o
 
 When articles are listed in search results or as a part of their issue, they are displayed with a square thumbnail image. These can be set individually in the **Article images manager**, and a fallback can be set for the journal in [**Journal settings**](journal-settings.md).
 
-![""](../images/thumbnails-article-list.png)
+![A list of three articles on a journal website, showing thumbnails next to the article information.](../images/thumbnails-article-list.png)
 
 These images should be roughly square. Dimensions of 432px by 432px are recommended.
 

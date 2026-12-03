@@ -6,13 +6,13 @@ Most of the time, it is straightforward to use the toolbar of formatting options
 
 ## Copy-pasting from Word or another app
 
-If you copy-paste from another rich-text environment like a DOCX document, Janeway tries to help you manage how much formatting comes over.
+If you copy-paste from another rich-text environment like a DOCX document, Janeway tries to help you manage how much formatting comes over. You will see a pop-up asking whether you wish to keep the text's original formatting or remove it.
 
-> “Formatted paste detected. Click ‘OK’ to paste as text or ‘Cancel’ to keep the formatting.”
+![A popup with the following text: "Formatted paste detected. Click ‘OK’ to paste as text or ‘Cancel’ to keep the formatting."](../images/rich-text-paste-warning.png)
 
-Selecting OK will remove all the formatting (markup) in the source text. You will have to reformat bold, italic, and lists, re-enter links, and make sure any headings are marked up with the right level.
+Selecting **OK** will remove all the formatting (markup) in the source text. You will have to reformat bold, italic, and lists, re-enter links, and make sure any headings are marked up with the right level.
 
-Selecting Cancel will attempt to keep all the source formatting. Note that this may not have intended results, since the journal website applies its own styling, so there may be visual inconsistencies, or only a fraction of the kept formatting may be strictly necessary.
+Selecting **Cancel** will attempt to keep all the source formatting. Note that this may not have intended results, since the journal website applies its own styling, so there may be visual inconsistencies, or only a fraction of the kept formatting may be strictly necessary.
 
 ### Technical details of clearing or keeping formatting
 
@@ -29,7 +29,7 @@ Keeping the formatting not only keeps the HTML markup but creates in-line CSS st
 
 You can insert images into rich-text content by using the [media manager](./media-files.md).
 
-![""](../images/insert-image-tinymce.png)
+![The insert/edit image-dialogue in the text editor.](../images/insert-image-tinymce.png)
 
 1. Upload your image to the media manager and copy the URL.
 2. In the rich-text field toolbar, select **Insert** and then **Image**.

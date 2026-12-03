@@ -48,7 +48,7 @@ To remove an item, select it in **Chosen** and click the **left-facing arrow**.
 
 Buttons below each column allow you to **Select all** or **Remove all** items.
 
-![" "](../images/carousel-selector.png)
+![The carousel article selector: an available articles list and a chosen article list, each with a filter box. Arrow buttons move articles between the lists.](../images/carousel-selector.png)
 
 ### Articles
 

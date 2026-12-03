@@ -6,7 +6,7 @@ News items can also displayed in [the carousel](./carousel.md).
 
 To add a new news item, click **Add news item**.
 
-![" "](../images/news-manager.png)
+![The news manager page, listing news items with their title, author, byline and display dates. The add news item-link is highlighted.](../images/news-manager.png)
 
 The form fields include:
 
