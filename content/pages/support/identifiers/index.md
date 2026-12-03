@@ -48,9 +48,9 @@ The list is at the following addresses, added to the journal or press web addres
 - `/api/kbart/` gives a tab-separated (TSV) file.
 - `/api/kbart/csv` gives a comma-separated (CSV) file.
 
-A journal's address gives a list for that journal. The press address lists every journal that isn't hidden from the press. Journals marked as remote are never included.
+The journal and press addresses both list every journal that isn't hidden from the press. Journals marked as remote are never included.
 
-<!--I assume we did complete the 'IF hide from press = TRUE' update? -->
+<!-- 1.9 update needed -->
 
 Each row describes one journal, including its title, ISSNs, web address, publisher, and the dates and numbers of its first and last issues online.
 
