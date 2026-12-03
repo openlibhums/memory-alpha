@@ -1,6 +1,6 @@
 # Moderator guide
 
-As a moderator you can find (un)published preprints and preprint stats in the Repository manager, accessible from the left navigation menu.
+As a moderator you can find (un)published preprints and preprint stats in the **Repository manager**, accessible from the left navigation menu.
 
 !["The repository manager."](../images/repositories/repo-manager.png)
 
@@ -41,7 +41,7 @@ Similar to published preprints, the control panel displays the preprint's status
 
 ## Moderating new versions
 
-On the Repository manager, in the Stats block, click **Versions awaiting moderation**.
+On the repository manager, in the **Stats** block, click **Versions awaiting moderation**.
 
 ![" "](../images/repositories/repo-awaiting-moderation.png)
 
