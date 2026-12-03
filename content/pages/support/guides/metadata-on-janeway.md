@@ -35,65 +35,6 @@ Janeway remembers the order of author records, as set by the submitting author. 
 
 > [!TIP]
 > For ease of use and better metadata, authors with ORCID accounts are encouraged to use the ORCID login option, and anyone creating affiliations should choose from the list of provided institutions rather than manually entering custom institutions.
-
-## Metadata standards
-
-Janeway integrates with a number of common open metadata standards to support interoperability, discovery, and data management.
-
-### Research Organization Registry (ROR)
-
-To assess the reach of publishing activities, it can be valuable to group publications by the research organizations that stand behind them. However, problems arise when people describe their affiliations in slightly different ways, when organizations have names in more than one language, or when two organizations have the same name.
-
-These problems are solved by the [Research Organization Registry](https://ror.org/). They assign persistent identifiers to organizations, like DOIs for articles, ORCIDs for people, and ISBNs for books. This allows multiple names to be associated with a single organization, for easier discovery and display, and it adds to the possibilities for linked open data. The ROR team regularly updates and maintains the registry, which in 2025 included more than 114,000 entries from around the world.
-
-Janeway integrates with ROR from the point of submission through to publication and metadata distribution. When authors first submit a manuscript to a Janeway journal, they are asked to search in registry data for their affiliated institutions. And if they signed in via ORCID, Janeway pulls over their primary affiliation from their public ORCID profile, usually with ROR IDs in tow. Other users such as editors can also create affiliations that are connected to ROR data.
-
-When Janeway metadata is distributed, the persistent identifier is provided alongside the organization names. This way, other platforms and discovery services can understand Janeway affiliation metadata unambiguously and programmatically, without the need for intensive data curation, cleaning, or matching.
-
-ROR data is available from Janeway in these places:
-
-- Journal article web pages (HTML)
-- Auto-generated JATS XML stubs
-- [Crossref deposits (XML)](../identifiers/crossref-article-doi.md)
-- The OAI-PMH feed (XML)
-- The Open Access Switchboard (via the [**OA Switchboard** plugin](../plugins/oaswitchboard.md))
-
-<!--
-  Future development
-  - the repository system
-  - reports (via the **Reporting** plugin)
-  - metadata imports and exports (via the **Imports** plugin)
-  - Datacite deposits (via the **Datacite** plugin)
-  - the **Supporters** plugin
--->
-
-Typesetters have access to ROR data and are encouraged to encode it in any JATS XML they produce for Janeway.
-
-### Contributor Role Taxonomy (CRediT)
-
-What does an author do? What do coauthors do? Many things, and not always the same ones. How do you represent this in metadata?
-
-The [CRediT system](https://credit.niso.org/) standardizes fourteen roles that are common in collaborative research and authorship, with names like "Conceptualization" and "Writing - original draft." If a journal chooses to turn this system on, each contributor's effort can be described with one or more of these terms.
-
-Each CRediT term is connected to a persistent identifier with a URI form, so CRediT data can be used in linked data environments alongside ORCIDs and ROR IDs.
-
-CRediT data is distributed by Janeway in these places:
-
-- on journal article web pages (HTML)
-- in auto-generated JATS XML stubs
-- the OAI-PMH feed (XML)
-- the Open Access Switchboard (via the [**OA Switchboard** plugin](../plugins/oaswitchboard.md))
-
-<!--
-  Future development
-  - in Crossref deposits (XML)
-  - metadata imports and exports (via the **Imports** plugin)
-  - the repository system
-  - Datacite deposits (via the **Datacite** plugin)
--->
-
-Typesetters have access to CRediT data and are encouraged to encode it in any JATS XML they produce for Janeway.
-
 ## Exporting metadata
 
 Janeway makes metadata available in several formats, some with and some without any plugins. Most of these are read automatically by indexes, discovery services and archives.
@@ -191,3 +132,61 @@ The CSV template has one row per author, and a column for each metadata field. F
 > If you are in the European Union or the UK, make sure you import personal data in line with data protection law, such as the General Data Protection Regulation (GDPR).
 
 The Imports plugin also imports editorial teams, reviewers, peer reviews, contacts and article images from CSV files. See [Imports](../plugins/imports-plugin.md).
+
+## Standards in focus
+
+This section provides more detail on the strategy and functionality around some of our integrations with metadata standards.
+
+### Research Organization Registry (ROR)
+
+To assess the reach of publishing activities, it can be valuable to group publications by the research organizations that stand behind them. However, problems arise when people describe their affiliations in slightly different ways, when organizations have names in more than one language, or when two organizations have the same name.
+
+These problems are solved by the [Research Organization Registry](https://ror.org/). They assign persistent identifiers to organizations, like DOIs for articles, ORCIDs for people, and ISBNs for books. This allows multiple names to be associated with a single organization, for easier discovery and display, and it adds to the possibilities for linked open data. The ROR team regularly updates and maintains the registry, which in 2025 included more than 114,000 entries from around the world.
+
+Janeway integrates with ROR from the point of submission through to publication and metadata distribution. When authors first submit a manuscript to a Janeway journal, they are asked to search in registry data for their affiliated institutions. And if they signed in via ORCID, Janeway pulls over their primary affiliation from their public ORCID profile, usually with ROR IDs in tow. Other users such as editors can also create affiliations that are connected to ROR data.
+
+When Janeway metadata is distributed, the persistent identifier is provided alongside the organization names. This way, other platforms and discovery services can understand Janeway affiliation metadata unambiguously and programmatically, without the need for intensive data curation, cleaning, or matching.
+
+ROR data is available from Janeway in these places:
+
+- Journal article web pages (HTML)
+- Auto-generated JATS XML stubs
+- [Crossref deposits (XML)](../identifiers/crossref-article-doi.md)
+- The OAI-PMH feed (XML)
+- The Open Access Switchboard (via the [**OA Switchboard** plugin](../plugins/oaswitchboard.md))
+
+<!--
+  Future development
+  - the repository system
+  - reports (via the **Reporting** plugin)
+  - metadata imports and exports (via the **Imports** plugin)
+  - Datacite deposits (via the **Datacite** plugin)
+  - the **Supporters** plugin
+-->
+
+Typesetters have access to ROR data and are encouraged to encode it in any JATS XML they produce for Janeway.
+
+### Contributor Role Taxonomy (CRediT)
+
+What does an author do? What do coauthors do? Many things, and not always the same ones. How do you represent this in metadata?
+
+The [CRediT system](https://credit.niso.org/) standardizes fourteen roles that are common in collaborative research and authorship, with names like "Conceptualization" and "Writing - original draft." If a journal chooses to turn this system on, each contributor's effort can be described with one or more of these terms.
+
+Each CRediT term is connected to a persistent identifier with a URI form, so CRediT data can be used in linked data environments alongside ORCIDs and ROR IDs.
+
+CRediT data is distributed by Janeway in these places:
+
+- on journal article web pages (HTML)
+- in auto-generated JATS XML stubs
+- the OAI-PMH feed (XML)
+- the Open Access Switchboard (via the [**OA Switchboard** plugin](../plugins/oaswitchboard.md))
+
+<!--
+  Future development
+  - in Crossref deposits (XML)
+  - metadata imports and exports (via the **Imports** plugin)
+  - the repository system
+  - Datacite deposits (via the **Datacite** plugin)
+-->
+
+Typesetters have access to CRediT data and are encouraged to encode it in any JATS XML they produce for Janeway.
