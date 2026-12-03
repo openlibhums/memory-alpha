@@ -5,7 +5,7 @@ This section brings together the tools and settings used to manage your journal'
 Most of these tools are available from the Manager dashboard under **Content** or **Journal settings**.
 
 > [!TIP]
-> IIf you're setting up a new journal, start with [Setting up your journal](../guides/journal-setup.md).
+> If you're setting up a new journal, start with [Setting up your journal](../guides/journal-setup.md).
 
 ## Website content and pages
 
