@@ -35,6 +35,7 @@ Janeway remembers the order of author records, as set by the submitting author. 
 
 > [!TIP]
 > For ease of use and better metadata, authors with ORCID accounts are encouraged to use the ORCID login option, and anyone creating affiliations should choose from the list of provided institutions rather than manually entering custom institutions.
+
 ## Exporting metadata
 
 Janeway makes metadata available in several formats, some with and some without any plugins. Most of these are read automatically by indexes, discovery services and archives.
@@ -118,13 +119,13 @@ You can add articles and their metadata to Janeway in bulk, instead of through t
 > [!NOTE]
 > Editors can use the CSV import plugin, but only system administrators can use the other import plugins.
 
-| Format                              | Use it to                                                          | Tool                                                         |
-| ----------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------ |
-| CSV, using the metadata template    | Import new articles into a workflow stage, or update existing ones | [Import, export, update](../plugins/import-export-update.md) |
-| JATS XML 1.2                        | Import published articles, with their figures                      | [JATS import](../plugins/imports-jats.md)                    |
-| OJS export, in a custom JSON format | Migrate a journal from OJS                                         | [OJS import and export](../plugins/migrations-overview.md)   |
-| ePrints                             | Migrate content from ePrints                                       | [ePrints plugin](../plugins/migrations-overview.md)          |
-| bePress Digital Commons export      | Migrate content from bePress                                       | [bePress plugin](../plugins/migrations-overview.md)          |
+| Format                          | Use it to                                                 | Tool                                                         |
+| ------------------------------- | --------------------------------------------------------- | ------------------------------------------------------------ |
+| CSV - metadata template         | Import new articles to any stage, or update existing ones | [Import, export, update](../plugins/import-export-update.md) |
+| JATS XML 1.2                    | Import published articles, with their figures             | [JATS import](../plugins/imports-jats.md)                    |
+| OJS export - custom JSON format | Migrate a journal from OJS                                | [OJS import & export](../plugins/migrations-overview.md)     |
+| ePrints                         | Migrate content from ePrints                              | [ePrints plugin](../plugins/migrations-overview.md)          |
+| bePress Digital Commons export  | Migrate content from bePress                              | [bePress plugin](../plugins/migrations-overview.md)          |
 
 The CSV template has one row per author, and a column for each metadata field. For every field, see the [Metadata field reference](../plugins/import-export-update.md#metadata-field-reference). Download the [metadata template](../downloadables/metadata-template.csv) and the [sample import](../downloadables/sample-import.csv) to get started.
 
