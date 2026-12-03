@@ -22,7 +22,7 @@ Fixed navigation elements include:
 
 The default nav consists of a selection of enabled fixed navigation elements.
 
-![" "](../images/default-nav.png)
+![The navigation panel, listing the default navigation items. Each item has an enable/disable button depending on the current state of the item. A modify nav-link for custom navigation items is at the top.](../images/default-nav.png)
 
 To turn a fixed item on or off, click the **Enable** or **Disable** button next to it. The order of the fixed navigation elements cannot be edited directly. To see how to change the order of fixed navigation elements, see the section on **Modifying the navbar** following this section.
 
