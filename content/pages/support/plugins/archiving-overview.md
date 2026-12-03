@@ -10,11 +10,11 @@ The following functionalities are included in Janeway's core and do not require 
 
 For specific services, a system administrator can install a plugin:
 
-| Plugin                                        | How content is sent                                                                          | What is sent                                               | Record kept in Janeway |
-| --------------------------------------------- | -------------------------------------------------------------------------------------------- | ---------------------------------------------------------- | ---------------------- |
-| [Portico](portico.md)                         | The plugin can auto-desposit or an editor can send each issue manually from the plugin page. | PDF and XML                                                | In the admin area      |
-| [CLOCKSS](clockss.md)                         | CLOCKSS collects content from the journal website.                                           | Full article metadata and content on the journal's domain. | No                     |
-| [Library of Congress](library-of-congress.md) | The plugin can auto-desposit or an editor can send each issue manually from the plugin page. | PDF and XML                                                | No                     |
+| Plugin                                        | How content is sent                                                                              | Record kept in Janeway |
+| --------------------------------------------- | ------------------------------------------------------------------------------------------------ | ---------------------- |
+| [Portico](portico.md)                         | The plugin can auto-desposit (PDF & XML) or an editor can send issues from the plugin page.      | In the admin area      |
+| [CLOCKSS](clockss.md)                         | CLOCKSS collects publicly available content (article and its metadata) from the journal website. | No                     |
+| [Library of Congress](library-of-congress.md) | The plugin can auto-desposit (PDF & XML) or an editor can send issues from the plugin page.      | No                     |
 
 If an article has no XML galley, the Portico and Library of Congress plugins send a JATS XML stub instead.
 
