@@ -12,7 +12,10 @@ This guide is written for editors and press managers who are working in Janeway 
 - [Navigating press-level pages](#navigating-press-level-pages)
 - [Navigating a repository](#navigating-a-repository)
 - [Navigating the admin area](#navigating-the-admin-area)
+
+<!--
 - [What to read next](#what-to-read-next)
+-->
 
 ## The three areas of Janeway
 
