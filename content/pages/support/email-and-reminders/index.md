@@ -8,10 +8,11 @@ This section explains:
 - [How to customise email content through templates](./email-templates.md) and [how to work with email template variables](./email-template-variables.md).
 - [How to set up automated reminders](./scheduling-reminders.md).
 - [How to set up publication notifications](./publication-notifications.md).
+- [How to set the reply-to address, from-address and a journal-wide email signature](./email-settings.md).
 
 The pages to control these are found through the **Manager dashboard**, under **Cache, cron and emails**.
 
-![The Manager dashboard, with the Cache, Cron & Emails panel highlighted. The panel has buttons for Clear Cache, Scheduled Reminders, Email Templates and Publication Notifications (Readers).](../images/cache-cron-emails.png)
+![The Manager dashboard, with the Cache, cron & emails panel highlighted. The panel has buttons for Clear cache, Scheduled reminders, Email templates and Publication notifications.](../images/cache-cron-emails.png)
 
 ## How email works in Janeway (at a glance)
 

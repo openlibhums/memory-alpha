@@ -56,7 +56,7 @@ You can create new issues from this page using the <!-- ../../support/images/plu
 
 ![An empty create issue form](../images/create-issue.png)
 
-You can set the standard issue metadata and images for the issue on this page. Information on the sizes of the cover image and large image can be found in the Styling section<!-- missing hyperlink-->. In addition, you can also provide identifiers for the issue (DOI or ISBN), set an issue type or provide an issue code.
+You can set the standard issue metadata and images for the issue on this page. Information on the sizes of the cover image and large image can be found in [Image guidelines](../journal-management/image-guidelines.md). In addition, you can also provide identifiers for the issue (DOI or ISBN), set an issue type or provide an issue code.
 
 - **Issue code**  
    This optional alphanumeric [slug](<https://en.wikipedia.org/wiki/Slug_(web_publishing)>) is used to generate a human-readable URL for an issue. It can consist of lowercase letters, numbers, and hyphens (no spaces or special characters).
@@ -64,10 +64,10 @@ You can set the standard issue metadata and images for the issue on this page. I
   `yourjournal.com/collection/code/winter-special-issue/`
 
 - **Issue type**  
-  You can select the issue type here; you can either select 'issue' or 'collection', or any custom issue types you have created for the journal. <!-- missing hyperlink-->
+  You can select the issue type here; you can either select 'issue' or 'collection', or any [custom issue types](../admin/custom-issue-type.md) you have created for the journal.
 
 - **Issue DOI**  
-  You can enter the issue DOI here. It will be registered when articles belonging to it are registered. The value entered must be the DOI only (not a full URL). If the 'issue autoregistration' setting <!-- nmissing hyperlink--> is enabled, this field must remain empty, as the DOI will be created automatically during the article registration process.
+  You can enter the issue DOI here. It will be registered when articles belonging to it are registered. The value entered must be the DOI only (not a full URL). If the ['issue autoregistration' setting](../identifiers/crossref-issue-doi.md) is enabled, this field must remain empty, as the DOI will be created automatically during the article registration process.
 
 - **Issue ISBN**  
   If this issue has an ISBN, it can be entered here. This will only be relevant for specific (non-serial) types of content such as conference proceedings.
@@ -96,7 +96,7 @@ For each section, there are arrow icons that allow you to move the section up an
 
 You can drop an article from an issue by clicking <!-- ../../support/images/unlink-icon.png -->**Remove** and add new ones by clicking **Add article**.
 
-![" "](../images/issue-add-articles.png)
+![The issue page, listing articles not yet in the issue, with an Add button highlighted beside each article.](../images/issue-add-articles.png)
 
 A list of all articles in the journal not already in the issue is displayed, and you can click the <!-- ../../support/images/plus-icon.png --> **Add** button to place it in the issue.
 

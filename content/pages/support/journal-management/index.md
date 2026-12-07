@@ -36,9 +36,6 @@ These settings control how your journal's homepage elements are displayed.
 - [Carousel configuration](./carousel.md)  
    Additional guidance for configuring homepage carousel elements and troubleshooting common issues.
 
-- [Journal images](./image-guidelines.md)  
-  Guidance on uploading and formatting images used across the journal website, including logos, cover images, and article images.
-
 ## Editorial and contact information
 
 Use these interfaces to manage the people and contact details displayed on your journal website.
@@ -55,7 +52,10 @@ Use these interfaces to manage the people and contact details displayed on your 
    Set key journal details, configure email settings, and adjust various display and integration settings.
 
 - [Image guidelines](./image-guidelines.md)  
-   Guidance on how and where images appear on the journal site, and image size guidelines.
+   Guidance on uploading and formatting images used across the journal website, including logos, cover images, and article images.
+
+- [Themes on Janeway](./themes.md)  
+  Compare the themes available for your journal's website and change your journal's theme.
 
 - [Checking similarity](./checking-similarity.md)  
    Check submitted files for similarity with published work, using iThenticate via a Crossref membership or a separate license.

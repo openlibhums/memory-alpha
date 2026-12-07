@@ -61,7 +61,7 @@ Staff users can:
 - Use all installed plugins.
 - View additional manager pages (for example: inactive users, authenticated users).
 - View the **All articles** page.
-- Access the **Admin area**. <!--missing hyperlink-->
+- Access the [Admin area](../admin/index.md).
 
 ### Superuser permission
 

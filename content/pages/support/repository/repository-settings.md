@@ -27,11 +27,11 @@ The repository sidebar holds several pages you use to set up the repository. Thi
 
 ### Subjects
 
-!["The repository subjects page."](../images/repositories/repo-subjects.png)
+![The repository subjects page.](../images/repositories/repo-subjects.png)
 
 Subjects are the topics that preprints can fall into. You can organize them hierarchically, with child subjects; for example, "Biology" and "Marine biology". Child subjects are listed under their parent subject.
 
-![" "](../images/repositories/repo-parent-child-subject.png)
+![A list of repository subjects (Biology, Biochemistry and Marine biology), with Enabled, Delete and Add child columns.](../images/repositories/repo-parent-child-subject.png)
 
 For each subject, you can also select editors who will be notified of submissions made to this subject. To hide a subject from the public site without deleting it, clear the **Enabled** tickbox.
 
@@ -40,13 +40,13 @@ For each subject, you can also select editors who will be notified of submission
 
 ### Licences
 
-!["The repository licences page."](../images/repositories/repo-licences.png)
+![The repository licences page.](../images/repositories/repo-licences.png)
 
 This page lets you choose which licences are made available for preprints in this repository. Select the licences, then select **Save active licenses**. The available licences are all of those made available on the Janeway press, which is why you may see duplicates.
 
 ### Additional fields
 
-!["Repository additional fields pages."](../images/repositories/repo-additional-fields.png)
+![Repository additional fields pages.](../images/repositories/repo-additional-fields.png)
 
 You can set up additional, custom submission fields for your repository on this page. For each field, you can choose:
 
@@ -60,7 +60,7 @@ You can set up additional, custom submission fields for your repository on this 
 
 ### Recommendations
 
-!["The recommendations page."](../images/repositories/repo-recommendations.png)
+![The recommendations page.](../images/repositories/repo-recommendations.png)
 
 Recommendations are the options invited reviewers choose from when they submit a review comment. You can create, edit, and delete review recommendations for your repository using the interface here. Only active recommendations are offered to reviewers. See [Handling review comments](./moderator-guide.md#handling-review-comments).
 

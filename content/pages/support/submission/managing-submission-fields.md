@@ -4,7 +4,7 @@ There are two parts to managing submission fields on Janeway: standard fields an
 
 ## Standard submission items
 
-![" "](../../support/images/manager-submission-fields-configurator.png)
+![The manager dashboard, with Submission fields configurator highlighted.](../../support/images/manager-submission-fields-configurator.png)
 
 There are a set of default submission fields within Janeway, the **Submission fields configurator** allows you to configure which one of these will appear during the submission process. The fields you have checked will display, while any of those which are unchecked will not. The default submission fields include:
 
@@ -25,7 +25,7 @@ If you choose not to use the licence, language and section fields as a part of t
 
 If you are using Janeway in languages other than English, you can also set the label for the submission file. This is what the 'main text' the author uploads will be labelled within the system.
 
-![" "](../../support/images/manuscript-label.png)
+![The Article document management page for an article. In the label column, the manuscript file's label is highlighted.](../../support/images/manuscript-label.png)
 
 ## Custom submission fields
 

@@ -34,7 +34,7 @@ It is a good idea to use CSS custom properties (variables) to set up options whi
 
 Individual journal stylesheets can be used to change colours and fonts that apply to one journal.
 
-First, identify what CSS custom properties (variables) are available, depending on the theme (see [**Theme resources**](#theme-resources) and whatever variables have been defined in a cross-site stylesheet for that theme (see [**Creating resets by theme**](#creating-resets-by-theme).
+First, identify what CSS custom properties (variables) are available, depending on the theme (see [**Theme resources**](#theme-resources)) and whatever variables have been defined in a cross-site stylesheet for that theme (see [**Creating resets by theme**](#creating-resets-by-theme)).
 
 Then, write rulesets that modify the values of those variables for the journal in question.
 
@@ -47,7 +47,7 @@ Custom CSS will be easier to write if you work with the underlying theme used by
 
 ### Clarity
 
-Clarity is an emerging theme that is intended to be a more accessible and current alternative to the other three themes. It requires Janeway 1.9+ and the source code is stored in a separate Git repository.
+Clarity is a theme that is intended to be a more accessible and current alternative to the other three themes. It requires Janeway 1.9+ and the source code is stored in a separate Git repository.
 
 The Clarity theme uses [Bootstrap](https://github.com/twbs/bootstrap) v4.4.1 as a basis, and modifies them with [Clarity theme styles](https://github.com/openlibhums/clarity/tree/main/assets/css).
 

@@ -93,8 +93,10 @@ For more information, see [Journal settings](../journal-management/journal-setti
 
 ### Designing your journal
 
-Janeway from 1.9 onwards has four themes: Clean, Material, OLH and Clarity. Clarity is only available from 1.9 onwards. They share the same features and content, but differ in layout and how prominently they use images.
-Clarity is the most accessible theme as of 1.9, and Clean is the most accessible before 1.9. The theme setting is found on the **General** page under **Journal settings**.
+Janeway has three themes: Clean, Material and OLH. They share the same features and content, but differ in layout and how prominently they use images.Clean is the most theme The theme setting is found on the **General** page under **Journal settings**.
+
+<!--Janeway from 1.9 onwards has four themes: Clean, Material, OLH and Clarity. Clarity is only available from 1.9 onwards. They share the same features and content, but differ in layout and how prominently they use images.
+Clarity is the most accessible theme as of 1.9, and Clean is the most accessible before 1.9. The theme setting is found on the **General** page under **Journal settings**. -->
 
 In addition to setting a theme, you may wish to upload default images. This can be done on the **Images** page found through the Manager dashboard. These images act as fallbacks: if an article or issue has no image of its own, Janeway uses the journal default.
 ![The images block on the manager dashboard, highlighted](../images/manager-images.png)
@@ -119,6 +121,8 @@ In addition to setting a theme, you may wish to upload default images. This can 
 
 For more information or information on image sizing, see [Image guidelines](../journal-management/image-guidelines.md)
 
+For more in-depth information on styling a journal, see [Journal design guide](./journal-design.md)
+
 ## Stage 2: Configuring submissions, review and workflow
 
 ### Configuring the workflow
@@ -140,6 +144,7 @@ These can be edited, reordered and removed by someone with the staff permission 
 ### Setting up article types (sections)
 
 Article types (sections) are used to categorise articles by content type, e.g., research articles, book reviews and editorials. You can configure these by clicking **Sections (Article types)** on the manager dashboard.
+
 ![The sections button highlighted on the manager dashboard](../images/manager-sections.png)
 
 If your journal only publishes one article type, you can hide the section field during submission using the submission fields configurator. See [Managing submission fields](../submission/managing-submission-fields.md) for more information. If you do, set a default section so the information still reaches the article metadata.
@@ -161,7 +166,7 @@ For more information on configuring licences, see the [Licence manager](../submi
 ### Setting up submissions
 
 The submission process setup has four parts, all reached from the manager dashboard.
-![](../images/manager-submission.png)
+![The Manager dashboard, with the Submission panel and the Submission page items button in the Content panel highlighted.](../images/manager-submission.png)
 
 1. Submission settings  
    This controls the process itself; whether submissions are open, who is notified upon submission, whether to limit filetypes, etc.
@@ -183,7 +188,8 @@ For more information, see: [Submissions](../submission/index.md)
 ### Setting up review
 
 Similar to submission settings, the review settings can also be found on the manager dashboard.
-![](../images/manager-review.png)
+
+![The Manager dashboard, with the Review panel, containing Review settings and Review forms, highlighted.](../images/manager-review.png)
 
 In terms of setting it up, peer review has two aspects to it: the settings that shape the process and the review forms/questions used.
 

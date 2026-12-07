@@ -57,7 +57,7 @@ The built-in page options provided by Janeway cannot be reordered directly. To r
 
 For footer navigation, see [footer navigation](../press-management/footer.md). This is only available at press level/
 
-## Footer Navigation
+## Footer navigation
 
 With some themes, you can put a navigation link in the footer rather
 than the top navigation bar.

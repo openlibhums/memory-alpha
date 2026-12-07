@@ -20,7 +20,7 @@ If no landscape image is uploaded, the **Default large image** will be used wher
 
 The thumbnail is a small square image displayed on pages listing articles such as the **All articles** or the **Issue articles** list. A square image about 432px tall and wide is best.
 
-![" "](../images/thumbnails-article-list.png)
+![A list of articles on a journal website. Each shows a thumbnail image to the left of the article details.](../images/thumbnails-article-list.png)
 
 Make sure to set a default image that can show when no individual thumbnail is set. This can be done through **Images** under **Journal settings** on the Manager dashboard.
 

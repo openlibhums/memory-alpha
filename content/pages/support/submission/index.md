@@ -26,4 +26,10 @@ The pages below are organized by what you need to do, not by the order of the bu
 - [Custom submission fields](./managing-submission-fields.md#custom-submission-fields)  
   If you require any additional submission fields as part of the submission process, you can set them up through this page. Open it by clicking **Additional submission fields**.
 
+- [Submission notifications](./submission-notifications.md)  
+  Choose which editors and section editors are emailed when an author completes a submission.
+
+- [Managing submission access](./managing-submission-access.md)  
+  Limit submissions to approved authors, or turn submissions off, and process authors' requests for submission access through **Manage access requests**.
+
 Other relevant settings you may configure related to submissions are the [**Licence manager**](./licence-manager.md), which configures the licences available for your journal, and [**Sections**](../article-management/article-sections.md), which sets the article types available for the journal and submissions.
