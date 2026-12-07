@@ -21,7 +21,7 @@ After selecting an article, you will be taken to the typesetting page. This page
 
 - At the top, you can see the rounds which are used for both typesetting and proofing, similar to the peer review page. From here, you start rounds and assign typesetters and proofreaders.
 
-  !["The typesetting page."](../images/workflow/editor-typesetting-rounds.png)
+  ![The typesetting page.](../images/workflow/editor-typesetting-rounds.png)
 
 - Under this, there is **Files for typesetting** where files used in typesetting are listed - this includes manuscript files, images and any pre-existing galleys.
 
@@ -33,7 +33,7 @@ After selecting an article, you will be taken to the typesetting page. This page
 
 - The **Actions** block, where you can start new rounds or complete typesetting, is on the right-hand side - similar to the peer review and copyediting stages.
 
-  !["The typesetting page with the Actions block highlighted."](../images/workflow/editor-typesetting-actions.png)
+  ![The typesetting page with the Actions block highlighted.](../images/workflow/editor-typesetting-actions.png)
 
 You can see the typesetter's view and their experience of the workflow in the [typesetter guide](./typesetter-guide.md).
 
@@ -65,11 +65,11 @@ You should set the supplementary file in advance of sending the article for type
 
 The **Public** checkbox controls whether readers can see the file after the article is published. It is ticked by default. Editors decide which files are public. This depends on the journal, but public files are usually the final galleys and supplementary files. If you work with a typesetter, tell them in your instructions which files to leave unticked.
 
-![" "](../images/workflow/editor-typesetting-upload-new-typeset-file.png)
+![The Current galleys-block, with no typeset files uploaded yet, and the Upload new typeset file-button highlighted.](../images/workflow/editor-typesetting-upload-new-typeset-file.png)
 
 When uploading an HTML or XML file with images, they must be uploaded separately, as HTML and XML files do not contain the images themselves (like a DOCX or PDF file might). Images can be uploaded by clicking the <!-- ../../support/images/edit-icon.png --> **Edit** icon and using the upload functions on the page it leads to, for more information see: [Images and figure files](#image-and-figure-files). You can also <!-- ../../support/images/download-icon.png --> **Download** the file or <!-- ../../support/images/preview-icon.png --> **Preview** it, using the respective icons.
 
-!["Current galleys blocks, with the various buttons highlighted."](../images/workflow/editor-typesetting-galley-buttons.png)
+![Current galleys blocks, with the various buttons highlighted.](../images/workflow/editor-typesetting-galley-buttons.png)
 
 > [!CAUTION]
 > Do not use the image or galley upload for supplementary files. See [Supplementary files](#supplementary-files) for more information.
@@ -88,7 +88,7 @@ This section outlines how to work with an external typesetter, including assigni
 
 Click **Assign a typesetter** to open the typesetter assignment page and start a new typesetting assignment.
 
-![" "](../images/workflow/editor-typesetting-assign-typesetter.png)
+![The typesetting page for an article, with the Assign a typesetter-button highlighted. An Assign a proofreader button is below it.](../images/workflow/editor-typesetting-assign-typesetter.png)
 
 You can now do the following:
 
@@ -112,7 +112,7 @@ There is no limit on the number of typesetters you can assign at one time.
 
 Once the typesetter has completed their task, you will receive an email notification.
 
-!["The typesetting page with a complete typesetting assignment. The review typesetting button is highlighted."](../images/workflow/editor-typesetting-review-typesetting.png)
+![The typesetting page with a complete typesetting assignment. The review typesetting button is highlighted.](../images/workflow/editor-typesetting-review-typesetting.png)
 
 You can now review the typesetting task and select one of the following three options:
 
@@ -123,7 +123,7 @@ You can now review the typesetting task and select one of the following three op
 - **Accept**  
    If no (further) proofing or corrections are required, you can accept the files and end the typesetting stage.
 
-!["The manage assignment block, where an author can make decisions about the typesetting assignment."](../images/workflow/editor-typesetting-review-typesetting-decision.png)
+![The manage assignment block, where an author can make decisions about the typesetting assignment.](../images/workflow/editor-typesetting-review-typesetting-decision.png)
 
 ## Proofing
 
@@ -135,7 +135,7 @@ Once a typeset file has been uploaded by either a typesetter or editor, proofrea
 
 Click **Assign proofreaders** to open a new proofing task.
 
-![" "](../images/workflow/editor-typesetting-assign-proofreader.png)
+![The typesetting page for an article with a completed typesetting task. Below the note "This article requires proofing.", the Assign proofreaders-button is highlighted.](../images/workflow/editor-typesetting-assign-proofreader.png)
 
 All files listed under **Current galleys** will be made available to proofreaders. You can now do the following:
 
@@ -143,7 +143,7 @@ All files listed under **Current galleys** will be made available to proofreader
 
    The list of potential proofreaders is made up of editors, the authors of the paper and any other users with the proofreader role. You can only select one proofreader, but you can add multiple assignments. If you wish to select a user who is not displayed in the list, click **Enrol a proofreader**.
 
-   ![" "](../images/workflow/editor-typesetting-enroll-proofreader.png)
+   ![The Assign proofreader-page, listing the typeset files the proofreader can access and the users who can be selected as proofreader. The Enrol a proofreader-link is highlighted.](../images/workflow/editor-typesetting-enroll-proofreader.png)
 
 2. Set a due date.
 
@@ -163,7 +163,7 @@ If no further corrections are needed, you can click **Complete typesetting** und
 
 If you require corrections, click **Request corrections**.
 
-!["The typesetting page, with the request corrections button highlighted."](../images/workflow/editor-typesetting-choice.png)
+![The typesetting page, with the Request corrections button highlighted.](../images/workflow/editor-typesetting-choice.png)
 
 ### Requesting corrections
 
@@ -180,7 +180,7 @@ You can now assign a typesetter to correct issues that were flagged in proofing,
 
 Once typeset files are uploaded into Janeway, they become manageable within the system. To manage a typeset file, click the <!-- ../../support/images/edit-icon.png --> **Edit** icon next to it.
 
-!["The current galleys block, with the edit buttons highlighted."](../images/workflow/editor-typesetting-edit-galley.png)
+![The Current galleys block, with the Edit-buttons highlighted.](../images/workflow/editor-typesetting-edit-galley.png)
 
 On this page, you can do the following:
 
@@ -197,12 +197,12 @@ HTML and XML files uploaded to Janeway will be scanned to detect graphic, figure
 
 For each missing image file, Janeway will present you with a block where you can either upload a new image file or select an existing one from the images already linked to the article.
 
-!["The image files page, with the image upload block highlighted."](../images/workflow/editor-typesetting-imagefiles-image.png)
+![The Image files page, with the Image upload-block highlighted.](../images/workflow/editor-typesetting-imagefiles-image.png)
 
 > [!TIP]
 > For typeset files with a large number of images, you can also create a ZIP file containing all the images and upload it using the ZIP uploader. Janeway will match the images against the tags in the typeset files. Ensure the image names and file types are an exact match those in the typeset file.
 >
-> ![" "](../images/workflow/editor-typesetting-imagefiles-zipfile.png)
+> ![The Image files block for a typeset file, listing uploaded figure images. The Upload zip file-section, with a link to the Zip uploader, is highlighted.](../images/workflow/editor-typesetting-imagefiles-zipfile.png)
 
 ## Advanced styling
 
@@ -226,4 +226,4 @@ Janeway's XSL Transformation process uses a version-controlled XSL (Extensible S
 
 The typesetting guidelines shown to the typesetters can be edited through the **Typesetting guidelines** setting. This setting can be found through **All settings** on the Manager dashboard.
 
-![" "](../images/typesetting-guidelines.png)
+![The All settings page filtered by "typesetting_guide", showing the Typesetting guidelines setting.](../images/typesetting-guidelines.png)

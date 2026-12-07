@@ -42,6 +42,8 @@ Journals appear on the press website in the order shown in the journals table on
 
 > [!NOTE] If **Order journals A-Z** is turned on in **Edit press details**, journals are listed alphabetically by name and the manual order is ignored. Alphabetical ordering does not work for translated journal names.
 
+<!--
+
 ///
 
 - Journal default settings
@@ -75,7 +77,7 @@ If using domain mode, it can always be configured later.
 
 Settings worth considering setting at press level:
 
-- User management <!-- missing hyperlink -->
+- User management
 - DOI settings
 - Review settings
 - One-click review
@@ -87,3 +89,5 @@ Settings worth considering setting at press level:
 - Login and registration page notices
 - Publisher name and URL
 - Support email and support message for staff
+
+-->

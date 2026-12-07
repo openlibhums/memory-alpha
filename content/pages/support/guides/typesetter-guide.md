@@ -2,7 +2,7 @@
 
 When you are assigned a typesetting task in Janeway, you will receive an email notification containing a link. This link will lead to the Janeway dashboard.
 
-!["The typesetter Dashboard displaying the number of typesetter tasks assigned."](../../support/images/workflow/typesetting-dashboardblock.png)
+![The typesetter Dashboard displaying the number of typesetter tasks assigned.](../../support/images/workflow/typesetting-dashboardblock.png)
 
 On the dashboard, you can see a block that displays the current number of open typesetting assignments. If you click on this block, it will take you to the **Typesetting assignments** page, and you will be able to see both your open typesetting assignments (the top block) and your completed assignments (the bottom block).
 
@@ -21,7 +21,7 @@ For completed assignments, it will display:
 - Date it was assigned
 - Completion date
 
-!["The 'Typesetting assignments' page."](../../support/images/workflow/typesetting-assignments.png)
+![The Typesetting assignments page.](../../support/images/workflow/typesetting-assignments.png)
 
 You can then click **View assignment** to display the assignment page.
 
@@ -29,7 +29,7 @@ You can then click **View assignment** to display the assignment page.
 
 On this page, you will find relevant information about the typesetting task. This will include the instructions, manuscript files, metadata, options to accept or decline the task, and space to upload completed files.
 
-!["The 'Assignment information' page."](../../support/images/workflow/typesetting-interface.png)
+![The Assignment information page.](../../support/images/workflow/typesetting-interface.png)
 
 This page is divided into three sections.
 
@@ -48,13 +48,13 @@ This page is divided into three sections.
 
 ## Uploading a typeset file
 
-!["The files section of the typesetting page. It shows the 'Files to typeset', 'Upload typeset files' and 'Upload source file' options."](../../support/images/workflow/typesetting-files.png)
+![The files section of the typesetting page. It shows the Files to typeset, Upload typeset files and Upload source file options.](../../support/images/workflow/typesetting-files.png)
 
 Click **Upload a new typeset file** to upload your completed work.
 
 Source files (such as Adobe InDesign files) can be uploaded by clicking **Upload new source file**.
 
-!["The typeset file upload. It provides the options to add a label for the file, toggle whether the file will be publicly available after the article is published, choose a file to upload, and confirm the upload."](../../support/images/workflow/typesetting-upload.png)
+![The typeset file upload. It provides the options to add a label for the file, toggle whether the file will be publicly available after the article is published, choose a file to upload, and confirm the upload.](../../support/images/workflow/typesetting-upload.png)
 
 In this box, you can label your file with its file format. For instance, if this is an HTML file, you should label it as 'HTML'. If it is a PDF, you should label it as 'PDF', etc.
 
@@ -67,9 +67,9 @@ Janeway will attempt to provide an appropriate label if this is left blank. Howe
 
 If you need to make changes to the typeset files, you can reupload them or upload additional files through the **Edit typeset file** page. This page can be accessed by clicking **Edit**.
 
-!["The 'Upload typeset files' section, showing two uploaded files. It also displays the figure files' status: 'N/A' for a file with no figure files and 'Missing figures' for a file with missing figures."](../../support/images/workflow/typesetting-edit-button.png)
+![The Upload typeset files section, showing two uploaded files. It also displays the figure files' status: N/A for a file with no figure files and Missing figures for a file with missing figures.](../../support/images/workflow/typesetting-edit-button.png)
 
-!["The 'Edit typeset file' page."](../../support/images/workflow/typesetting-filehistory.png)
+![The Edit typeset file page.](../../support/images/workflow/typesetting-filehistory.png)
 
 This page is divided into three sections:
 
@@ -95,7 +95,7 @@ This will open a page where you can download and reinstate previous versions or 
 
 ## Managing images and figure files
 
-!["A screenshot displaying the available options for adding image files: uploading a file in a section for a dedicated image (displaying its filename), uploading images as additional files or uploading a zip file."](../../support/images/workflow/typesetting-image-upload.png)
+![A screenshot displaying the available options for adding image files: uploading a file in a section for a dedicated image (displaying its filename), uploading images as additional files or uploading a zip file.](../../support/images/workflow/typesetting-image-upload.png)
 
 When a file typeset in HTML or XML contains image links, Janeway will detect these and prompt you to upload the image files. The file names must match the `src` or `href` used in the XML/HTML and be relative (e.g. `src="fig1.jpg`).
 
@@ -128,14 +128,14 @@ default.
 
 Here is an example in JATS XML of an isolated bit of Arabic text in a
 document that is otherwise left-to-right:
-![" "](../../support/images/workflow/typesetting-arabic-rtl-jats-xml.png)
+![JATS XML in a code editor: a disp-quote containing a styled-content element, styled "text-align: right; display: block;", that wraps a line of Arabic text. The highlighted U+2067 character starts the line.](../../support/images/workflow/typesetting-arabic-rtl-jats-xml.png)
 
 Make sure you use a text editor that shows zero-width unicode
 characters, like U-2067. The above screenshot is an XML file opened in
 VS Code.
 
 Here is the rendered output:
-![" "](../../support/images/workflow/typesetting-arabic-rtl-rendered.png)
+![The rendered output: the introductory sentence in English, followed by the Arabic line as an indented quotation aligned to the right.](../../support/images/workflow/typesetting-arabic-rtl-rendered.png)
 
 Notice the following about the code sample:
 
@@ -169,6 +169,6 @@ In some cases you might need to center-align text:
 <!-- prettier-ignore-end -->
 
 The output is:
-![""](../../support/images/workflow/typesetting-text-align-center.png)
+![The rendered output: an introductory sentence, followed by an indented, centred quote.](../../support/images/workflow/typesetting-text-align-center.png)
 
 This is accomplished with the the [styled-content JATS element](https://jats.nlm.nih.gov/publishing/tag-library/1.3/element/styled-content.html) and a [style attribute](https://jats.nlm.nih.gov/publishing/tag-library/1.3/attribute/style.html) specifying CSS for center text alignment and block display.

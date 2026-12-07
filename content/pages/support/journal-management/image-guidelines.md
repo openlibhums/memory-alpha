@@ -19,7 +19,7 @@ This image is displayed on the site header and is normally used for the journal 
 
 Here is one example from the OLH journal _Energy Humanities_:
 
-!["The site header of Energy Humanities"](../images/header-image-example.png)
+![The site header of Energy Humanities](../images/header-image-example.png)
 
 The maximum height of the image is 90px, but the width is not limited, making it suitable for either square or landscape logos. We recommend maximum dimensions of 90px by 360px.
 
@@ -66,9 +66,7 @@ You can set the large image for each article, and you can set fallbacks at the i
 We recommend a size of 1500px by 648px for large images. If you upload a wider or taller image, just the middle top part of the image will be kept.
 
 > [!TIP]
-> You may notice large images are sometimes pixelated or skewed if you are using Janeway 1.8 or older, because Janeway downsized the image to 750px by 324px, even if it displayed larger on the screen.
->
-> Once you are on Janeway 1.9, you can re-upload full resolution images to get them to display more clearly.
+> You may notice large images are sometimes pixelated or skewed if you are using Janeway 1.8 or older, because Janeway downsized the image to 750px by 324px, even if it displayed larger on the screen. <!-- On Janeway 1.9, you can re-upload full resolution images to get them to display more clearly. -->
 
 > [!TIP]
 > The large image can be disabled entirely under [**Articles display settings**](../article-management/articles-management.md#article-display-settings).

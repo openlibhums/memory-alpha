@@ -5,13 +5,13 @@ To submit to a repository, you must either already have an account or create one
 Once you have an account and are logged in, there are three places you can submit from:
 
 1. Through the website navbar (if enabled by press):
-   ![" "](../images/repositories/repo-submit-frontend.png)
+   ![A repository's public home page, with Submit article highlighted in the navigation bar.](../images/repositories/repo-submit-frontend.png)
 
 2. From anywhere within the system (not the public facing pages) by clicking your profile in the top-right corner and selecting **Submit**:
-   ![" "](../images/repositories/repo-submit-profile-backend.png)
+   ![The account menu, opened from the profile icon in the top-right corner, with Submit highlighted.](../images/repositories/repo-submit-profile-backend.png)
 
 3. From the Author dashboard, by clicking **Start new submission** in the **Incomplete submissions** block:
-   ![" "](../images/repositories/repo-submit-author-dash.png)
+   ![The Preprints dashboard, listing submitted preprints. In the Incomplete submissions block, the Start new submission link is highlighted.](../images/repositories/repo-submit-author-dash.png)
 
 Once you click **Submit**, you are guided through a submission process where you are asked to supply information about the submission. This includes:
 
@@ -26,11 +26,11 @@ After this, you can review and confirm that all details are correct before compl
 
 If you wish to make changes to an existing submission on the repository, select it on the Author dashboard to open up the preprint's dashboard.
 
-![" "](../images/repositories/repo-edit-dash.png)
+![The Submitted preprints list on the Preprints dashboard, with the preprint titles highlighted.](../images/repositories/repo-edit-dash.png)
 
 Click **Update article** to make changes to the preprint.
 
-![" "](../images/repositories/repo-update-article.png)
+![A preprint's dashboard, showing its metadata, dates and metrics. In the Comments block, the Update article button is highlighted.](../images/repositories/repo-update-article.png)
 
 You will be presented with three options:
 

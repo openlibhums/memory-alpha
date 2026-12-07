@@ -20,7 +20,7 @@ The projected issue functionality can be used internally to keep track of plans 
 On this page, you can also edit author details. This is done by clicking **Edit author metadata** which will take you to a screen where you can edit author details, change the author order, change the correspondence author, or add authors.
 To edit an author's affiliation, click **Edit author details** and scroll down to the **Affiliations** block, where you can edit, add or remove an author's affiliation(s).
 
-!["The edit author page."](../images/workflow/editor-submission-edit-author.png)
+![The edit author page.](../images/workflow/editor-submission-edit-author.png)
 
 Janeway uses [Research Organization Registry (ROR)](https://ror.org/) to manage affiliation data, this ensures consistent formatting of affiliation data and links authors to their institutions, improving metadata quality. You can search for an institution or, if no match is found, add the details manually.
 
@@ -28,7 +28,7 @@ Janeway uses [Research Organization Registry (ROR)](https://ror.org/) to manage 
 
 When you click on an article in the list of new submissions, you will be taken to a page with an overview of the submission.
 
-![" "](../images/workflow/editor-submission-overview.png)
+![The submission overview page for an unassigned article. The left side shows the article's summary and authors; the right side shows its editors and a list of editors to add.](../images/workflow/editor-submission-overview.png)
 
 The left block of the page displays the article's metadata and author metadata, whilst workflow actions and potential editors are displayed on the right.
 

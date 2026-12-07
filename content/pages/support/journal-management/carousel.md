@@ -23,7 +23,7 @@ If an item does not have a large image:
 1. Janeway will use the default large image configured in **Images**.
 2. If no default image is configured, the system will fall back to the server default image.
 
-For best results, ensure items included in the carousel have suitable large images set. See **Image guidelines** for recommendations. <!--missing hyperlink-->
+For best results, ensure items included in the carousel have suitable large images set. See [Image guidelines](./image-guidelines.md) for recommendations.
 
 ## Exclude option
 
@@ -77,7 +77,7 @@ As a result, the image may appear darker than the original file and/or less vivi
 
 ### Removing the overlay
 
-The overlay can be changed or removed through CSS styling (see Custom styling <!-- missing hyperlink -->). However, this should only be done with care.
+The overlay can be changed or removed through CSS styling (see [Custom styling](../plugins/custom-styling.md)). However, this should be done with care.
 
 > [!WARNING]
 > Before removing or reducing the overlay, make sure the text remains clearly readable against the image.

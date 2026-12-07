@@ -4,7 +4,7 @@ Collections are one of Janeway's built-in issue types, alongside issues. A colle
 
 An article can belong to several collections as well as an issue. For example, an article published in Volume 1 - Issue 2 can also be part of a collection. Each article has one **primary issue**, which is the issue deposited with its metadata and shared with indexing services. See [Managing the primary issue](#managing-the-primary-issue). The primary issue will also determine how an article is cited.
 
-Staff can create other issue types in the admin area. A custom issue type works the same way as a collection and can have its own navigation link. For more on the admin area, see admin docs. <!--missing hyperlink cos I didnt write it yet-->
+Staff can create other issue types in the [Admin area](../admin/custom-issue-type.md). A custom issue type works the same way as a collection and can have its own navigation link.
 
 ## Creating collections
 

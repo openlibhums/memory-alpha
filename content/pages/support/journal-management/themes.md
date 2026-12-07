@@ -1,43 +1,71 @@
 # Design themes on Janeway
 
-Janeway has three available themes that determine the appearance of a journal and its layout. These themes are Clean, Material and OLH.
-Themes are based on different styling frameworks
+A theme determines the layout and appearance of a journal's public website. All themes give readers the same content and features. They differ in layout, how they display images, and in how well they suit custom styling.
 
-OLH foundation
-Material - Google materialize
-Clean - Bootstrap
+Janeway has three themes: OLH, Material and Clean. <!-- From Janeway 1.9, a fourth theme, Clarity, is available. -->
 
-Same core feature set, provide the same content.
+## Comparign the themes
 
-Clean is the most different from the two - thinner viewport and less prominent images. Clean doesn't display images on the issue page.
+| Theme    | Based on                                       | Main differences                                                                                                         |
+| -------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Clean    | Bootstrap                                      | Minimal, with a narrower page layout and fewer images. Doesn't show images on the issue page. The most accessible theme. |
+| OLH      | Foundation                                     | Janeway's default theme. Offers a wide range of CSS colour variables for custom styling.                                 |
+| Material | Materialize, based on Google's Material Design | The logo and navigation links share one line in the header. The hardest theme to customize with custom styling.          |
 
-## Clean
+<!--| Clarity | Bootstrap  | The most accessible theme from Janeway 1.9. Has four built-in colour palettes. | -->
 
-- Most accessible.
-- Minimalistic, less images.
+For the framework versions and the CSS variables each theme provides, see [Theme resources](../plugins/custom-styling.md#theme-resources) on the Custom styling page.
 
-Examples:
+<!-- example images I guess -->
 
-[Political Philosophy](https://politicalphilosophyjournal.org/)
-[Free and Equal](https://freeandequaljournal.org/)
+### Settings that vary per theme
 
-Screenshots:
+Some display settings only work with specific themes:
 
-## Material
+| Setting                            | Where to find it    | Themes                       |
+| ---------------------------------- | ------------------- | ---------------------------- | ------------- | --- |
+| **Enable journal title in navbar** | **Styling**         | Clean and OLH. Not Material. |
+| **Full width navbar**              | **Styling**         | Material only.               |
+| **Press override image**           | **Images**          | Not Material.                |
+| <!--                               | **Clarity palette** | **General**                  | Clarity only. | --> |
 
-Examples:
-[The Comics Grid](https://www.comicsgrid.com/)
-[Theory and Social Inquiry](https://www.theoryandsocialinquiry.org/)
+On Material, a wide logo and navigation links can overlap on narrow screens. If your journal has five or more navigation links, group similar links in a drop-down menu.
 
-Screenshots
+## Change your journal's theme
 
-## OLH
+Editors and journal managers can change the theme.
 
-Examples:
-[G+C](https://www.genealogy-critique.net/)
-[JSCDM](https://www.jscdm.org/)
-[ing.grid](https://www.inggrid.org/)
+1. On the **Manager** dashboard, in the **Journal settings** panel, click **General**.
+2. Under **Journal theme**, choose a theme. The list shows all themes installed.
+3. Click **Submit** to save your changes.
 
-- Note: Quite a lot of customisation!
+The new theme applies to your journal's whole public website straight away. It doesn't change your content, images or settings.
 
-Screenshots
+> [!TIP]
+> If the new theme doesn't appear on your journal's website, [clear the cache](./clearing-the-cache.md).
+
+ <!--
+## Clarity
+ 
+Clarity is available from Janeway 1.9. It is a newer theme, designed to be more accessible than the other themes. If you are on Janeway 1.9 or higher and **Clarity** isn't in the **Journal theme** list, contact your system administrator.
+ 
+### Colour palettes
+ 
+Clarity has four colour palettes:
+ 
+| Palette | Description |
+| --- | --- |
+| `evergreen` | Dark green header. This is the default. |
+| `ocean` | Dark blue header. |
+| `cardinal` | Dark red header. |
+| `paper` | White header with neutral accents. Suits journals with a prominent logo. |
+ 
+When you choose Clarity as the journal theme, the **Clarity palette** setting appears on the **General** page. Choose a palette, and then click **Submit**. You can also find the setting in **All settings**.
+ 
+For finer control over colours, use the [Custom styling](../plugins/custom-styling.md#clarity) plugin. -->
+
+## Related pages
+
+- [Journal design](../guides/journal-design.md)
+- [Image guidelines](./image-guidelines.md)
+- [Custom styling](../plugins/custom-styling.md)

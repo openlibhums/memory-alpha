@@ -2,7 +2,7 @@
 
 As a moderator you can find (un)published preprints and preprint stats in the **Repository manager**, accessible from the left navigation menu.
 
-!["The repository manager."](../images/repositories/repo-manager.png)
+![The repository manager.](../images/repositories/repo-manager.png)
 
 ## Published preprints
 
@@ -35,7 +35,7 @@ If the preprint is suitable after initial review, click **Create a version with 
 
 ### Controls for unpublished preprints
 
-!["Preprint controls."](../images/repositories/repo-preprint-controls.png)
+![The preprint controls block.](../images/repositories/repo-preprint-controls.png)
 
 Similar to published preprints, the control panel displays the preprint's status and primary identifier, and presents various options. These are the same as those for published preprints, except that **Edit published date** and **Unpublish this article** are replaced with **Accept article** and **Reject article**.
 
@@ -43,12 +43,12 @@ Similar to published preprints, the control panel displays the preprint's status
 
 On the repository manager, in the **Stats** block, click **Versions awaiting moderation**.
 
-![" "](../images/repositories/repo-awaiting-moderation.png)
+![The Preprint stats block, with the Versions awaiting moderation link highlighted.](../images/repositories/repo-awaiting-moderation.png)
 
 This displays a list of all versions awaiting moderation and their request type.
 Click **View detail** to review the version. Then click **Accept** or **Decline** to record your decision.
 
-![" "](../images/repositories/repo-version-moderation.png)
+![The Version moderation page. Each version request shows the article, requester, date requested and request type, with a View detail link and Approve and Decline buttons.](../images/repositories/repo-version-moderation.png)
 
 ## Rejected and orphaned preprints
 

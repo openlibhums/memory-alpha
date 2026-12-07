@@ -10,7 +10,7 @@ If a journal has turned on **Limit access to submission**, authors have to reque
 
 When they click **Start submission**, they are brought to an access request page, where they can provide supporting information via a text field and request submission access.
 
-![""](../images/author-request-submission-access.png)
+![The Request submission access page, with a Supporting information text box.](../images/author-request-submission-access.png)
 
 ## Processing access requests
 
@@ -18,8 +18,8 @@ Access requests are sent by email to the contact specified in the submission set
 
 Requests can be viewed within Janeway by users with staff access. For staff, a new option will be available on the journal manager page under **Submission** called **Manage access requests**.
 
-![""](../images/manage-access-requests.png)
+![The Submission panel on the Manager dashboard, with a Manage access requests button below the other submission buttons.](../images/manage-access-requests.png)
 
 On this page, you can view the detail of each request and approve or deny it.
 
-![""](../images/submission-access-requests.png)
+![The Submission access requests page, listing each request's requester, role and date.](../images/submission-access-requests.png)

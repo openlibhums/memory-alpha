@@ -8,7 +8,7 @@ This guide will cover the default review workflow, which applies to single anony
 
 The first step to start peer review is to select the file(s) to review by clicking on **Add files**. You will be able to either select a file or upload a new file. If you are using anonymous peer review, you may need to check the uploaded manuscript for identifying information and reupload a new file. All reviewers for a given review round can access the files selected.
 
-If this is not the first round of review, you will need to open a new review round by clicking on **⊕ New review round**
+If this is not the first round of review, you will need to open a new review round by clicking on **New review round**
 
 After the appropriate files have been selected, you can add the reviewers. You do this by clicking **Add new reviewer**.
 
@@ -65,18 +65,18 @@ There are two ways reviews can be made available:
 
 - Individually, by clicking on **View**, then toggling the review visibility switch and then clicking **Save**.
 
-  ![" "](../images/workflow/editor-share-review.png)
-  ![" "](../images/workflow/editor-share-review-individual.png)
+  ![The review page for an article, listing reviewers and their recommendations. The View button for a completed review and Make a decision in the actions panel are highlighted.](../images/workflow/editor-share-review.png)
+  ![A completed review's page. In the Review availability controls panel, the  toggle to control whether an author can access a review and the save button are highlighted.](../images/workflow/editor-share-review-individual.png)
 
 - 'In bulk' when making a decision, after clicking on **Make a decision**. First, you will see all completed reviews in a column with a toggle detailing whether the review is visible to the author.
 
-  ![" "](../images/workflow/editor-share-review-bulk.png)
+  ![he Decision helper page. Each completed review has a toggle to control whether an author can see the review which is highlighted.](../images/workflow/editor-share-review-bulk.png)
 
 #### Controlling individual review answers
 
 In addition to making the overall review available for authors to read, you can control the individual answers to review questions. This option is available on the individual review pages, under **Answer visibility**.
 
-![" "](../images/workflow/editor-review-answer-visibility.png)
+![The Review availability controls-panel for a completed review. Under answer visibility, a toggle for each review question controls whether the author can see that answer.](../images/workflow/editor-review-answer-visibility.png)
 
 Toggling the sections on or off will determine whether the author can see answers to specific review questions when they look at the review. No answers will be visible until the top toggle, which enables the author to access the review, has been switched on. The default visibility of each review question can be configured through the review forms ([see review settings](../review/review-settings.md) and [review forms](../review/review-forms.md)).
 
@@ -84,7 +84,7 @@ Toggling the sections on or off will determine whether the author can see answer
 
 If you are ready to make a decision after a round of review, you can click on **Make a decision** to open the **Decision helper** page. On this page, you will see a summary of reviewer recommendations, their review form answers and a list of uncompleted reviews.
 
-!["The decision helper page."](../images/workflow/editor-review-decision-helper.png)
+![The decision helper page.](../images/workflow/editor-review-decision-helper.png)
 
 In addition to this, the following buttons are available:
 

@@ -31,7 +31,7 @@ Common galley types are: PDF, HTML and XML.
 
 Janeway has a **Preview** button that opens a preview on a separate browser window. You can leave comments in the textbox in the notes section., you do not need to annotate the galleys directly. Make sure to click **Save notes** after filling in this section.
 
-![" "](../images/workflow/proofing-task.png)
+![The Files for proofreading block, listing XML, PDF and HTML files. The View file and Download file links for the first file are highlighted.](../images/workflow/proofing-task.png)
 
 > [!NOTE]
 > It is unusual to see both XML and HTML files for proofing, as XML itself is a source from which HTML is generated (thus not requiring a separate HTML file). What filetypes are available will depend on your publisher.
