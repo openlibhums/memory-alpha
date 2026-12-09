@@ -53,9 +53,9 @@ There are some interactions with article content that are _not_ recorded as **Ar
 
 - If a web crawler identifies itself as such (like a search engine crawler or archive indexer), it can access article pages and galley files without triggering an article access log.
 - Downloads of full journal issues are available, including galley files. When a user downloads a full issue of files, no article access is logged.
-- If there is an XML or PDF galley available, there is a hidden link in the HTML metadata of every article webpage that indexers can use to get the raw file . (It is worth having this link in addition to the user-facing download links because it is provided with a recognizable name that indexers know to look for, `citation_xml_url` or `citation_pdf_url`.) Visits to this link are not logged.
+- If there is an XML or PDF galley available, there is a hidden link in the HTML metadata of every article webpage that indexers can use to get the raw file. (It is worth having this link in addition to the user-facing download links because it is provided with a recognizable name that indexers know to look for, `citation_xml_url` or `citation_pdf_url`.) Visits to this link are not logged.
 - In the citation section of article metadata, users can download metadata in RIS or BIB formats without triggering any article access log.
-- The APIs Janeway provides (JSON and OAI-XML), do not trigger article access logs unless one of the full-text article links is followed.
+- The APIs Janeway provides (JSON and OAI-XML) do not trigger article access logs unless one of the full-text article links is followed.
 
 ### Avoiding duplicate logs
 
@@ -72,10 +72,10 @@ Similarly, if a user accesses an article on multiple devices, such as their lapt
 
 It is up to server administrators who install and run Janeway to make sure that the installation is not bogged down with exploitative traffic from bots and scrapers. This is because the most effective solutions sit outside Janeway and filter out bad actors before they reach the application layer.
 
-With OLH-managed installations, we currently use two methods:
+With OLH-managed installations, we use two methods:
 
 - Since 2025, after a sharp rise in extractive LLM-related traffic, we are trialling using a web firewall utility like Anubis, which poses an algorithmic challenge that makes it computationally expensive for most extractive crawlers to continue. Recognized traditional search and archive indexers like Google Scholar, Crossref, Web of Science, EBSCO, and ProQuest are able to pass through this firewall. Other indexers like DOAJ receive content by direct deposit and so are not affected.
-- We limit the rate of lots of traffic that comes in rapid succession from the same actor.
+- We limit the rate of traffic that comes in rapid succession from the same actor.
 
 ## COUNTER and Janeway
 
@@ -97,8 +97,8 @@ Janeway and COUNTER have some of the same methods for processing usage data. The
 
 There are also several differences that are worth noting.
 
-- COUNTER recommends blocking bots and crawlers with a block-list, whereas we use the methods described in [Filtering out bad traffic](#filtering-out-bad-traffic)
-- COUNTER makes a distinction in how fully the user accesses or captures the content of an item, which they call the metric type. They categorize more surface encounters like viewing of metadata records and sharing a link to an item with someone else “investigations”, and they categorize more substantive views or downloads of full text or actual content “requests”. Janeway does not distinguish between these types, and instead either records the access or not, depending on which link is used, and whether the actor can get through the firewall, as described above.
+- COUNTER recommends blocking bots and crawlers with a block-list, whereas we use the methods described in [Filtering out bad traffic](#filtering-out-bad-traffic).
+- COUNTER makes a distinction in how fully the user accesses or captures the content of an item, which they call the metric type. They categorize surface encounters such as viewing of metadata records and sharing a link to an item with someone else “investigations”, and they categorize more substantive views or downloads of full text or actual content as “requests”. Janeway does not distinguish between these types, and instead either records the access or not, depending on which link is used, and whether the actor can get through the firewall, as described above.
 - COUNTER requires a separate access method for text and data mining (TDM), whereas Janeway does not make a distinction between TDM and other requests.
 - COUNTER requires usage data to be available programmatically via an API with a standardized JSON/TSV structure, whereas Janeway usage data is provided with a custom data model and is not available via an API.
 - COUNTER has rules for counting searches in databases, whereas Janeway does not track any search activity, except if a user visits an article page as described above.

@@ -12,7 +12,7 @@ Some states are set with the journal's **Publishing status**. Others have their 
 - Remote  
   The journal isn't hosted on Janeway. It is listed on the press **Journals** page, but its **View** and **Submit** buttons link to the journal's own website. Use this to list a journal that is part of your press but hosted elsewhere.
 
-  Janeway leaves remote journals out of its KBART feed, but it will be included in the sitemap (but not show the content hosted elsewhere).
+  Janeway leaves remote journals out of its KBART feed, but includes them in the sitemap (without the content hosted elsewhere).
 
   Set it with **Is remote**, **Remote view URL** and **Remote submit URL**.
 
@@ -34,7 +34,7 @@ Some states are set with the journal's **Publishing status**. Others have their 
 - Archived  
   The journal has stopped publishing, but its content stays online. It is listed separately on the press **Journals** page. Janeway's KBART feed reports the journal's last issue, so libraries and discovery services know the run has ended.
 
-  Set it with **Is archived**
+  Set it with **Is archived**.
 
 **Hide from press** works separately from these states. When it is ticked, the journal isn't listed on the press **Journals** or **Conferences** page, whatever its state.
 
@@ -43,6 +43,6 @@ Some states are set with the journal's **Publishing status**. Others have their 
 1. Open the admin area.
 2. Under **Journal**, select **Journals**.
 
-The list shows each journal's **Publishing status**; **Hide from press**, **Is remote** and **Is conference** values. To show only the journals in one state, select a value in the **Filter** panel, such as **By publishing status**.
+The list shows each journal's **Publishing status**, **Hide from press**, **Is remote** and **Is conference** values. To show only the journals in one state, select a value in the **Filter** panel, such as **By publishing status**.
 
 **Disable front end** isn't shown in the list. To check it, open the journal's record.

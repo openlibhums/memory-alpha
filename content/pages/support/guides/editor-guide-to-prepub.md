@@ -12,7 +12,7 @@ Pre-publication takes you through the last checks before publication, going thro
 
 ## Confirm the metadata
 
-Confirming the metadata is the first step in prepublication. This is where you can make final checks and alterations to information such as the author details, abstracts, titles, licences, funders, etc.
+Confirming the metadata is the first step in prepublication. This is where you can make final checks and alterations to information such as the author details, abstracts, titles, licences and funders.
 
 If you publish using XML, it is essential to ensure that the abstract and title in the metadata exactly match those of the PDF file. Authors often change their abstracts during revision and copyediting, so the original abstract may require updating before publication. If you copy and paste an abstract into the metadata field, ensure it is pasted without formatting (Janeway will offer to remove formatting).
 
@@ -30,13 +30,13 @@ Once you have checked the metadata, check the **Mark as complete** box to move o
 
 Setting the issue is where you can assign the article to its appropriate issue(s), or check it is correct if it was already assigned. Click **Add to issue** to assign the article to an existing issue; you can select more than one issue if needed. You can create a new issue under **Create new issue** if the issue does not yet exist; if you do this, click **Add issue** before closing the window.
 
-Check the **Mark as complete** once you are done.
+Check the **Mark as complete** box once you are done.
 
 ## Verify DOIs
 
 Articles usually have a DOI (Digital Object Identifier) automatically assigned and created ('minted') for them by Janeway. The DOI serves as both a unique identifier and a permalink. The **Verify DOI** step lets you check if the DOI is working successfully as a permalink.
 
-DOI links should redirect to the article, without intermediate steps. To ensure the redirect is working properly, you can check the number of "hops" shown in the bulleted list. There should be no more than two. See the image below for example.
+DOI links should redirect to the article, without intermediate steps. To ensure the redirect is working properly, you can check the number of "hops" shown in the bulleted list. There should be no more than two. See the image below for an example.
 
 ![The DOI data dialog for an article, showing the DOI, the address it resolves to, its status and two hops: the doi.org link and the article page.](../images/workflow/prepub_doi.png)
 
@@ -44,7 +44,7 @@ If the DOI has more than two hops, or you see something else, you need to look m
 Check the **Mark as complete** box to move on to the next step.
 
 > [!TIP]
-> If you are a hosted Janeway client (e.g. not directly responsible for managing your install) and not confident configuring DOIs, contact your system administrator.
+> If you are a hosted Janeway client (that is, not directly responsible for managing your install) and not confident configuring DOIs, contact your system administrator.
 
 ## Select a galley for rendering
 
@@ -77,7 +77,7 @@ Check the **Mark as complete** box to move on to the next step.
 ## Send the publication notifications
 
 The last step before publishing the article is setting the publication notifications. This is an optional step that allows you to notify authors, co-authors, section editors or others of publication. You can add people in either the CC or BCC fields.
-You can also amend the subject line, email body, and add attachments.
+You can also amend the subject line and email body, and add attachments.
 
 The dates/times you see in the email correspond to the time zone set in your user profile or the default time zone (UTC) if none has been set.
 
@@ -90,6 +90,6 @@ Once you have completed all the steps, you are ready to publish the article. The
 > [!NOTE]
 > The warning regarding whether an article is marked as peer reviewed will always remain. This allows editors to double-check this and adjust, if needed.
 
-Once the **Publish this article** has been clicked, the article is now scheduled to publish at the specified time. Once an article is live, you can see it on the Articles page and you may wish to check if all files display correctly. For information on managing articles after publication, see: [Article management](../article-management/articles-management.md).
+Once you click **Publish this article**, the article is scheduled. Once an article is live, you can see it on the Articles page and you may wish to check if all files display correctly. For information on managing articles after publication, see: [Article management](../article-management/articles-management.md).
 
 The publishing workflow is now complete – congratulations on your finished article!

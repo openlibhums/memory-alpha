@@ -8,7 +8,7 @@ Needs some further work, checks and dev input on a few bits. Need to check out t
 
 ## Janeway roles
 
-Janeway has a variety of roles available that can be assigned to users, some of which will affect the permissions of the user. Roles do not exclude each other, e.g. having one role will not prevent you from having another one.
+Janeway has a variety of roles available that can be assigned to users, some of which will affect the permissions of the user. Roles do not exclude each other: having one role will not prevent you from having another one.
 
 - Author  
   Assigned automatically when a user registers with a journal or submits an article. This can be considered the "base role".
@@ -16,7 +16,7 @@ Janeway has a variety of roles available that can be assigned to users, some of 
 - Reviewer
 
 - Editor  
-  Editors handle processing of articles and assignment of tasks. An editor has access to the journal workflow, manager dashboard and journal settings, certain plugins and is able to do general journal management. An editor does not have access to the admin area, press level settings and certain plugins.
+  Editors handle processing of articles and assignment of tasks. An editor has access to the journal workflow, the manager dashboard, journal settings and certain plugins, and can do general journal management. An editor does not have access to the admin area, press level settings and certain plugins.
 
 - Journal manager  
   Journal managers have a similar level of permission to the editor role, but can be given additional access (see below).
@@ -34,7 +34,7 @@ Janeway has a variety of roles available that can be assigned to users, some of 
   This is not a role as such, but it is used to indicate whether a user is signed up for article publication notifications. For more information, see [Email notifications](../email-and-reminders/publication-notifications.md)
 
 > [!NOTE]
-> Whilst the Production manager and Proofing manager are still assignable in Janeway, they have been deprecated in 1.4 and are no longer in use.
+> Whilst the Production manager and Proofing manager are still assignable in Janeway, they were deprecated in 1.4 and are no longer in use.
 
 ## Permissions
 
@@ -67,15 +67,15 @@ Staff users can:
 
 Superuser status allows a user to bypass most role-based permissions restrictions. This effectively allows the user to see most views in Janeway.
 
-There are some cases that superusers cannot access a page. For example, sometimes Janeway only gives access if the user is assigned to a particular task, or if the user was sent particular contact message.
+There are some cases in which superusers cannot access a page.. For example, sometimes Janeway only gives access if the user is assigned to a particular task, or if the user was sent a particular contact message.
 
 ## Granular manager permissions
 
-Janeway allows more granular permissions for journal managers and editors, using the **Permission** setting group. This can be configured through the **All settings** page, found on the Manager dashboard, and searching for "Permission"
+Janeway allows more granular permissions for journal managers and editors, using the **Permission** setting group. This can be configured through the **All settings** page, found on the Manager dashboard, and searching for "Permission".
 
 ![The All settings page filtered by "permission". It shows three settings in the Permission group: Role can manage licences, Role can manage sections, and Section Editor Personally Identifiable Information Filter.](../images/permission-group.png)
 
-This can be used on the configuration of licences and sections as following:
+This can be used on the configuration of licences and sections as follows:
 
 - Licences  
   Permissions control whether users can access the licences control pages based on their roles, defaulting to Editor and Journal manager.
@@ -88,7 +88,7 @@ This can be used on the configuration of licences and sections as following:
 > [!NOTE]
 > The following sections contain information on configuring granular permissions. This requires more advanced technical knowledge, though you are unlikely to need this (often).
 
-There is no interface for updating the roles that can access the licences and sections pages and the setting is JSON stored in the database. If you are not comfortable or able editing this, contact your system administrator.
+There is no interface for updating the roles that can access the licences and sections pages and the setting is JSON stored in the database. If you are not comfortable editing this, or not able to, contact your system administrator.
 
 > [!WARNING]
 > Only modify granular permissions if you are confident in the change you are making.

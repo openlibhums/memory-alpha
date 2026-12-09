@@ -8,7 +8,7 @@ Ask the user to select **Forgotten your password?** on the login page and enter 
 
 The link works for 24 hours, and only once. Each new request cancels any earlier link. Setting a new password also activates the account, if it was inactive.
 
-You can see when a password reset link was last send at the bottom of the account page.
+You can see when a password reset link was last sent at the bottom of the account page.
 
 ## Send a password reset link yourself
 

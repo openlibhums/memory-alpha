@@ -10,7 +10,7 @@ The reply-to address can be any address you want replies to go to. If this shoul
 ## From-address
 
 This setting can be found under **General** settings on the Manager dashboard or by searching for it in **All settings**.
-The from-address should be one the server can send emails properly; it should match the SMTP/email settings. If you do not know what this means or are unsure if you have done it correctly, contact your system administrator.
+The from-address should be one from the server can send emails properly; it should match the SMTP/email settings. If you do not know what this means or are unsure if you have done it correctly, contact your system administrator.
 
 ## Hide author email links
 
@@ -20,4 +20,4 @@ If this setting is enabled (the box is ticked), the article page will not displa
 ## Auto signature
 
 This setting can be found under **General** settings on the Manager dashboard or by searching for it in **All settings**.
-This setting sets up the email signature for automatic emails send from the system.
+This setting sets up the email signature for automatic emails sent from the system.

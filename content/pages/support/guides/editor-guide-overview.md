@@ -36,7 +36,7 @@ Not every article follows this path exactly. See [Workflow variations](#workflow
 - **Proofing.**  
   Editors can invite authors, editors, or dedicated proofreaders to check galleys before publication, and send flagged issues back to the typesetter for correction.
 
-There are other variations available; removing copyediting, only using Janeway to display published articles rather than processing them in the system, working with repositories etc. For more information on this, contact the Janeway developer team or your system administrator.
+There are other variations available: removing copyediting, only using Janeway to display published articles rather than processing them in the system, and working with repositories etc. For more information on this, contact the Janeway developer team or your system administrator.
 
 ## Table of contents
 

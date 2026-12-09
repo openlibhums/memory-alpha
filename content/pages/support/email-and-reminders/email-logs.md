@@ -10,7 +10,7 @@ Email logs are commonly used when:
 
 ## Accessing email logs
 
-You can view an article's logs through **Logs, documents and more**, which appears in the blue workflow progress at the top of the article screen.
+You can view an article's logs through **Logs, documents and more**, which appears in the blue workflow progress bar at the top of the article screen.
 
 You can access this through:
 
@@ -83,4 +83,4 @@ From this page there are also two things you can do:
    This checks the latest delivery status for the email. This can be used to check the delivery status. This cannot detect issues on the recipient's side (such as local spam filtering).
 
 - View email content  
-  This displays the email message that was sent From this screen, you can also resend the email.
+  This displays the email message that was sent. From this screen, you can also resend the email.

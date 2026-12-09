@@ -2,7 +2,7 @@
 
 ## Activate your account
 
-If you are sure your password is correct and you cannot login, your account has likely not been activated yet.
+If you are sure your password is correct and you cannot log in, your account has likely not been activated yet.
 
 This is usually resolved either by:
 

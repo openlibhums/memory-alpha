@@ -57,7 +57,7 @@ Once you complete the request, the card will move to the **Completed** column.
 
 ![The three columns on the Copyedit Requests page, Awaiting initial decision, In progress and Completed. There is a task in the right column that has been completed.](../images/workflow/copyedit-complete-kanban.png)
 
-The editor can then either accept your copyedited manuscript and move onto the next stage of the publishing workflow or send it to the author for review. The author can provide feedback and the editor can decide whether to accept or send it back to you for more copyediting.
+The editor can then either accept your copyedited manuscript and move on to the next stage of the publishing workflow or send it to the author for review. The author can provide feedback and the editor can decide whether to accept or send it back to you for more copyediting.
 
 ## Reopened task
 
@@ -67,4 +67,4 @@ If the editor has reopened the task, you will receive an email containing a link
 
 It may appear as though the task has been duplicated, but the one in the **Completed** column is the original task, and the one shown under **In progress** will be the reopened version.
 
-From here, this works the same way as any other copyediting task. The updated paper will be found under and can be downloaded from **Article files** for you to work on. Once you have completed your copyedit, it can be uploaded under **Copyedited files**. When you have done this, press **Complete copyedit task** to submit your work. The reopened task will be moved to **Complete** and the editor will be notified.
+From here, this works the same way as any other copyediting task. You can find and download the updated paper under **Article files**. Once you have completed your copyedit, it can be uploaded under **Copyedited files**. When you have done this, press **Complete copyedit task** to submit your work. The reopened task will be moved to **Complete** and the editor will be notified.

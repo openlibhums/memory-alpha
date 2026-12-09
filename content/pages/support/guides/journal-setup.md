@@ -2,7 +2,7 @@
 
 This guide takes you through setting up a journal on Janeway, looking at creating the journal, configuring it and opening submissions. You will not necessarily need to work through it stage by stage, as many of these steps (beyond the very first one) can be done in different orders (but there will be the occasional dependency) and you may wish to return to various aspects of the journal configuration later. Each section contains a link to the wider documentation with more detail on how to perform tasks.
 
-You do not have to do everything in one sitting. Most settings can be changed later or handled when working through submissions (web content, email reminders, styling etc.)
+You do not have to do everything in one sitting. Most settings can be changed later or handled when working through submissions (web content, email reminders, styling etc.).
 
 ## Before you start
 
@@ -25,7 +25,7 @@ Gathering this information before getting started and keeping it nearby will mak
 
 Optional information that may be helpful to keep on hand:
 
-- A postal address; certain indexers require them.
+- A postal address, which some indexers require.
 - The names and email addresses of your editorial board.
 - A list of the licences used for the journal.
 
@@ -119,7 +119,7 @@ In addition to setting a theme, you may wish to upload default images. This can 
 > [!TIP]
 > Check the colour contrast in your logo and cover images. Try to aim for a contrast ratio of at least 4.5:1 between text and the background.
 
-For more information or information on image sizing, see [Image guidelines](../journal-management/image-guidelines.md)
+For more information, including image sizes, see [Image guidelines](../journal-management/image-guidelines.md).
 
 For more in-depth information on styling a journal, see [Journal design guide](./journal-design.md)
 
@@ -152,16 +152,16 @@ If your journal only publishes one article type, you can hide the section field 
 > [!NOTE]
 > A section cannot be deleted once articles are assigned to it. To remove a section that contains articles, first move every article to a different section. It is worth getting your section list roughly right before you open submissions.
 
-For more information on configuring sections, see the documentation on [Article sections](../article-management/article-sections.md)
+For more information on configuring sections, see the documentation on [Article sections](../article-management/article-sections.md).
 
 ### Setting up licences
 
-Authors can choose a licence when they submit, so the licence list needs to be right before submissions open. Janeway lists the CC 4.0 licences and the All Rights Reserved licence by default. Edit this list from the **Licence manager** which can be found on the manager dashboard.
+Authors can choose a licence when they submit, so the licence list needs to be right before submissions open. Janeway lists the CC 4.0 licences and the All Rights Reserved licence by default. Edit this list from the **Licence manager**, which can be found on the manager dashboard.
 ![The licence manager button highlighted on the manager dashboard](../images/manager-licence-manager.png)
 
-Similarly to sections, if journal only publishes with a single licence, you can [hide the submission selection field during submission](../submission/managing-submission-fields.md)<!-- missing hyperlink-->. If you do, set a default licence so the information still reaches the article metadata.
+Similarly to sections, if journal only publishes with a single licence, you can [hide the submission selection field during submission](../submission/managing-submission-fields.md). If you do, set a default licence so the information still reaches the article metadata.
 
-For more information on configuring licences, see the [Licence manager](../submission/licence-manager.md)
+For more information on configuring licences, see the [Licence manager](../submission/licence-manager.md).
 
 ### Setting up submissions
 
@@ -169,7 +169,7 @@ The submission process set-up has four parts, all reached from the manager dashb
 ![The Manager dashboard, with the Submission panel and the Submission page items button in the Content panel highlighted.](../images/manager-submission.png)
 
 1. Submission settings  
-   This controls the process itself; whether submissions are open, who is notified upon submission, whether to limit , etc.
+   This controls the process itself: whether submissions are open, who is notified upon submission, whether to limit file types.
 
 2. Submission page items  
    This controls various blocks on the public submission page (the page with information before starting a submission) which are also visible during the submission itself. E.g., the submission checklist, focus and scope and licences will all appear before as well as during submission.
@@ -181,9 +181,9 @@ The submission process set-up has four parts, all reached from the manager dashb
    This lets you set up additional submission fields and questions.
 
 > [!TIP]
-> You may wish to leave submissions disabled until your sections, licences, review settings, and editor accounts are set up. It is easier handling submissions when all is ready, though this is not necessary.
+> You may wish to leave submissions disabled until your sections, licences, review settings, and editor accounts are set up. It is easier to handle handle submissions when everything is ready, though this is not necessary.
 
-For more information, see: [Submissions](../submission/index.md)
+For more information, see [Submissions](../submission/index.md).
 
 ### Setting up review
 
@@ -218,13 +218,13 @@ For the review form, Janeway will come with a basic review form called 'Default 
 > [!WARNING]
 > Deleting a review form cannot be undone. Ongoing and past reviews keep the form they used, but the form can no longer be selected for new reviews.
 
-For more information, see: [Review](../review/index.md).
+For more information, see [Review](../review/index.md).
 
 ## Stage 3: Adding users and public contact information
 
 ### Adding users and assigning roles
 
-When needing to add new people to the journal (except reviewers and authors) it is easiest to have them register through the website and then assign them their roles. This will allow them to set their passwords and edit their profiles.
+When you need to add new people to the journal (except reviewers and authors), it is easiest to have them register through the website and then assign them their roles. This will allow them to set their passwords and edit their profiles.
 Authors will have accounts created when they submit an article and reviewers can be added when you assign a review or in bulk.
 
 If you have a large number of editors or reviewers to add, you can use the [import plugin](../plugins/imports-plugin.md).
@@ -232,9 +232,9 @@ If you have a large number of editors or reviewers to add, you can use the [impo
 It is, however, also possible to manually add accounts:
 
 1. Go to **Journal users** on the manager dashboard.
-2. Click **Add new user**
-3. Fill in their name, email address, set their account to active and set a password.
-4. Click **Save**
+2. Click **Add new user**.
+3. Fill in their name and email address, set their account to active, and set a password.
+4. Click **Save**.
 5. On the **Journal users** page, find this user and assign them the roles they need.
 6. They can either set up a new password using a password reset link or you can email them their password and recommend they change it as soon as possible. The former is more secure.
 
@@ -248,13 +248,13 @@ The editorial team page is composed of groups, each with a name, description, an
 2. List names directly in the group description, using the text editor.
 3. Create "dummy" accounts through the **Journal users** interface, using a placeholder email address (not recommended if the board member will need to be able to log into Janeway).
 
-For more information, see: [Editorial team page](../journal-management/editorial-team.md)
+For more information, see [Editorial team page](../journal-management/editorial-team.md).
 
 ### Setting up the contacts page
 
 The contact page contains a form which allows people visiting the journal website to contact you. Email addresses are never shown publicly; visitors only see a name and role. Every message is recorded and sent to the address specified through the contacts page settings. A copy of every message is also saved to Janeway and can be viewed in the admin area by staff.
 
-For more information, see: [Contacts page](../journal-management/journal-contacts.md)
+For more information, see [Contacts page](../journal-management/journal-contacts.md).
 
 ## Stage 4: Setting up DOIs and issues
 
@@ -262,22 +262,22 @@ For more information, see: [Contacts page](../journal-management/journal-contact
 
 Janeway can register DOIs with either Crossref or DataCite. It will initially register the DOI for an article once it is accepted and update its metadata with a second deposit once the article is published.
 
-You will require a DataCite or Crossref membership, a DOI prefix (e.g. 10.xxxx) and the account credentials. These will be provided by Crossref or DataCite, not Janeway. For more information see: [Identifiers](../identifiers/index.md)
+You will require a DataCite or Crossref membership, a DOI prefix (e.g. 10.xxxx) and the account credentials. These will be provided by Crossref or DataCite, not Janeway. For more information see [Identifiers](../identifiers/index.md).
 
-If you run several journals, Crossref settings can be set once at press level and overridden per journal. See [DOI management at press level](../press-management/doi-management-at-press-level.md)
+If you run several journals, Crossref settings can be set once at press level and overridden per journal. For more information, see [DOI management at press level](../press-management/doi-management-at-press-level.md).
 
 <!-- include DOI management at press level link in identifiers index in next PR-->
 
 ### Creating issues
 
-Articles on Janeway do not require an issue, but services such as Crossref expect them. If you are publishing continuously throughout the year, create one issue per year and add articles to it as they are published.
+Articles on Janeway do not require an issue, but services such as Crossref expect one. If you are publishing continuously throughout the year, create one issue per year and add articles to it as they are published.
 
 Create issues from the **Issue manager**, available from both the manager dashboard and the sidebar.
 
 > [!Warning]
 > Do not use volume 0, issue 0. Imported articles with no volume and issue number are assigned there by default, so it is best to keep this volume clear.
 
-For more information, see: [Issue management](../issues-volumes-and-collections/index.md)
+For more information, see [Issue management](../issues-volumes-and-collections/index.md).
 
 ## Stage 5: Adding website content
 
@@ -285,29 +285,29 @@ For more information, see: [Issue management](../issues-volumes-and-collections/
 
 You may wish to add additional pages with information to your website, such as journal policies, author guidelines, or an about page. Additional, custom pages can be created through the **Content manager** page, which is found on the manager dashboard.
 
-- To read more about adding pages, see: [Content manager](../journal-management/janeway-content-manager.md)
-- To read more about editing the navbar, see: [Navigation](../journal-management/navigation.md)
-- To read more about configuring the journal homepage, see: [Journal homepage customization](../journal-management/homepage-customization.md)
-- To read more about adding news items, see: [News manager](../journal-management/news-manager.md)
+- To read more about adding pages, see [Content manager](../journal-management/janeway-content-manager.md).
+- To read more about editing the navbar, see [Navigation](../journal-management/navigation.md).
+- To read more about configuring the journal homepage, see [Journal homepage customization](../journal-management/homepage-customization.md).
+- To read more about adding news items, see [News manager](../journal-management/news-manager.md).
 
 > [!TIP]
 > If a change is not visible on the website and you are certain you clicked **Save** where appropriate, try [clearing your cache](../journal-management/clearing-the-cache.md).
 
 ### Adding an accessibility statement
 
-Janeway has the option to link out to an accessibility statement through the footer. As long as this setting has been turned on at press-level, you can add a statement for your journal. See [Displaying accessibility information](../accessibility/displaying-accessibility-information.md) for more information.
+Janeway has the option to link out to an accessibility statement through the footer. As long as this setting has been turned on at press level, you can add a statement for your journal. See [Displaying accessibility information](../accessibility/displaying-accessibility-information.md) for more information.
 
 ## Final checks
 
 You may wish to confirm the following are all in place, before turning on submissions:
 
-- General settings are complete; including journal title, ISSN, publisher details, and contact email.
+- General settings are complete: including journal title, ISSN, publisher details, and contact email.
 - The journal default images have been uploaded.
-- Article types are set up and, if you wish to auto-notify editors of new submission for specific article types, the right editors are notified for them.
+- Article types are set up and, if you wish to auto-notify editors of new submissions for specific article types, the right editors are notified for them.
 - The correct licences are listed for the journal.
 - Any hidden submission fields have defaults set.
 - Submission page text is written: focus and scope, checklist, copyright notice, fees, and acceptance criteria. If fields are not used, make sure they are turned off.
-- Review settings are configured; including visibility, review days, and the default review form.
+- Review settings are configured: including visibility, review days, and the default review form.
 - Your editorial team and contacts pages are populated.
 - If using DOIs: make sure that Crossref or DataCite is set up.
 

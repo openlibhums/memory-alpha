@@ -9,8 +9,8 @@ Most tasks in Janeway require an account. To create one, click **Register** on t
 You may not need to register if:
 
 - You are an author submitting an article. An account will be created as part of the submission process.
-- You are a reviewer with a journal that uses one-click peer review. The review link in the email may lead directly to the review, in this case you do not need to create an account first.
-- If you already hold an account for another journal on the press. You can login in with your existing email address and password, but an editor may need to give you the correct permissions for the journal.
+- You are a reviewer with a journal that uses one-click peer review. The review link in the email may lead directly to the review. In this case you do not need to create an account first.
+- You already hold an account for another journal on the press. You can log in with your existing email address and password, but an editor may need to give you the correct permissions for the journal.
 
 If you can't sign in, see [Account troubleshooting](./account-troubleshooting.md) for more information.
 
@@ -27,7 +27,7 @@ Find your role below to see where your tasks appear and which guide to read.
 - Copyeditor  
    Open your tasks from the link in your assignment email, or from the **Copyediting requests** page. See the [Copyeditor workflow guide](./copyeditor-guide.md).
 - Typesetter  
-   Open the task fro the link in the assignment email or select the typesetting block on your dashboard to open the **Typesetting assignments** page. See the [Typesetter workflow guide](./typesetter-guide.md).
+   Open the task from the link in the assignment email or select the typesetting block on your dashboard to open the **Typesetting assignments** page. See the [Typesetter workflow guide](./typesetter-guide.md).
 - Editor or section editor  
    Manage articles from the workflow stages on your dashboard and in the sidebar. Section editors see only the articles assigned to them. See the [Editor guide overview](./editor-guide-overview.md).
 - Journal manager or press manager  

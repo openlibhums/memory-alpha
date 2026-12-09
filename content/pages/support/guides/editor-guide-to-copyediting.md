@@ -24,7 +24,7 @@ This will open a new page where you can do the following:
 Once you have clicked **Add copyeditor**, you will be directed to the notification page where you can send an email to notify the copyeditor.
 
 > [!NOTE]
-> If a copyeditor already has an active copyediting task for this article, they will not appear in the list, you must first close that task if you wish to assign them again.
+> If a copyeditor already has an active copyediting task for this article, they will not appear in the list. You must first close that task if you wish to assign them again.
 
 ## Managing copyediting assignments
 
@@ -57,4 +57,4 @@ If you want to make further requests from the copyeditor after accepting/closing
 
 ## Finishing up
 
-When the work copyediting the manuscript is complete, click **Completed copyediting** to move the article to typesetting (if you are using the standard workflow).
+When copyediting is complete, click **Complete copyediting** to move the article to typesetting (if you are using the standard workflow).

@@ -54,7 +54,7 @@ If the article was previously assigned to an editor, it will move to the Review 
 
 ## Article display settings
 
-The **Article display** page can be found on the Manager dashboard and has settings for controlling how articles look and how metrics are displayed. It is broken up in four sections as outlined below.
+The **Article display** page can be found on the Manager dashboard and has settings for controlling how articles look and how metrics are displayed. It is broken up into four sections as outlined below.
 
 ![The article display block on the manager dashboard](../images/manager-article-display.png)
 

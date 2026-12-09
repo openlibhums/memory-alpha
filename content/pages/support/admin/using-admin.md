@@ -2,17 +2,17 @@
 
 ## Getting started with the admin area
 
-Generally, you should only use the admin area when there is no way of achieving your goal through the back office, when you have received specific instructions to do so, and are confident in what you are doing. It is recommended to only access this part of Janeway if you are generally confident with advanced functions of software and software as a service.
+Generally, you should only use the admin area when there is no way of achieving your goal through the back office, when you have received specific instructions to do so and you are confident in what you are doing. It is recommended to only access this part of Janeway if you are generally confident with advanced functions of software and software as a service.
 
 ## Who can access admin
 
-Only users with staff permissions can access the admin area. Staff permission is usually only given to press managers, technical support, and on standalone journals it may be given to editors. See [Staff permission](../accounts-and-roles/roles-and-permissions-on-janeway.md#staff-permission) for more information.
+Only users with staff permissions can access the admin area. Staff permission is usually only given to press managers and technical support staff. On standalone journals, it may also be given to editors. See [Staff permission](../accounts-and-roles/roles-and-permissions-on-janeway.md#staff-permission) for more information.
 
 If you can open the admin area but can't see a table or a record you need, contact your system administrator.
 
 ## Navigating admin
 
-The admin homepage lists tables in sections (Janeway data is organized in tables). The order of sections and tables comes from Janeway's source code and can't be changed. Each section is the part of Janeway the records belong to, installed plugins usually appear in their own sections.
+The admin homepage lists tables in sections (Janeway data is organized in tables). The order of sections and tables comes from Janeway's source code and can't be changed. Each section is the part of Janeway the records belong to. Installed plugins usually appear in their own sections.
 
 ![The admin homepage.](../images/admin-homepage.png)
 
@@ -38,7 +38,7 @@ Within a table or section, there will be two types of pages: list pages and reco
   Finds records containing the words you type. Each table searches its own set of searchable fields.
 
 - Filters  
-  These can be used to narrow the list by a filter value; like journal, type or date. You can combine several filters. To clear them, click **Clear all filters**.
+  These can be used to narrow the list by a filter value, such as journal, type or date. You can combine several filters. To clear them, click **Clear all filters**.
 
 - Date links  
   Some tables show years, months and days above the list. Select one to show only records from that date.
@@ -65,7 +65,7 @@ Janeway objects such as an article, account, review assignment or journal will h
 2. You will now see a list of records. You will need to narrow them down in one of the following ways:
    - Use the search box at the top of the page. What fields are searchable will depend on the information held in the record.
    - Use the filters on the right-hand side of the page. The filters are preset and it is not possible to add additional filters.
-3. Click on the record after finding it, you will now be able to access it.
+3. Click the record to open it.
 
 > [!TIP]
 > Most tables hold records for every journal on the press. If the list has a journal filter, use it first.
