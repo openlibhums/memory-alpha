@@ -27,7 +27,7 @@ For section editors, the workflow will look like this:
 
 1. Go to the **Decision helper** page
 2. Select the draft decision.
-3. Complete the form, following the onscreen instructions and fill in the following details:
+3. Complete the form, following the on-screen instructions and fill in the following details:
    - Decision type
    - Editor
    - If required: revision request due date

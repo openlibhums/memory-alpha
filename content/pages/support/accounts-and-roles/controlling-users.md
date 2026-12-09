@@ -34,7 +34,7 @@ If you only need to change a user's details or roles, edit their account instead
 3. Click **Control**.
    ![The Journal users list, with the Control button highlighted ](../images/control-user-button.png)
 
-Janeway will then open the user's dashboard. A banner at the top of each back-office page shows **You are currently working on behalf of** followed by the user's name. Click the **Release** button to stop controlling the user. If you click the **Release** button on a page the controlling account does not have access to (e.g. an author's revision request) you will be presented with a server error. Going to any other page you would normally have access to will resolve this. If you leave the website without releasing the user you are controlling, you may be faced with an error when returning accompanied with an **Abort** button. Click this button and return to a page you would normally have access to to resolve this.
+Janeway will then open the user's dashboard. A banner at the top of each back-office page shows **You are currently working on behalf of** followed by the user's name. Click the **Release** button to stop controlling the user. If you click the **Release** button on a page the controlling account does not have access to (e.g. an author's revision request) you will be presented with a server error. Going to any other page you would normally have access to will resolve this. If you leave the website without releasing the user you are controlling, you may be faced with an error when returning accompanied with an **Abort** button. Click this button and return to a page you would normally have access to resolve this.
 
 ![The banner reading 'You are currently working on behalf of' a user.](../images/control-user-banner.png)
 

@@ -27,7 +27,7 @@ Optional information that may be helpful to keep on hand:
 
 - A postal address; certain indexers require them.
 - The names and email addresses of your editorial board.
-- A list of the licenses used for the journal.
+- A list of the licences used for the journal.
 
 ## Stage 1 Creating and designing the journal
 
@@ -135,15 +135,15 @@ By default, Janeway has the following stages:
 4. Typesetting
 5. Prepublication
 
-These can be edited, reordered and removed by someone with the staff permission through the **Workflow** page, which is accessible through the left-hand side menu. If you are a hosted client, this will usually have been setup for you and you won't need to make any changes. If you are on version 1.8 or higher, or 1.5 - 1.7 and have typesetting installed, you should remove the proofing and production stages. It is best to do this before articles enter the stages as a workflow stage can only be removed once no articles remain in it.
-![The workflow button highlighted in the sidemenu](../images/sidemenu-workflow.png)
+These can be edited, reordered and removed by someone with the staff permission through the **Workflow** page, which is accessible through the left-hand side menu. If you are a hosted client, this will usually have been set up for you and you won't need to make any changes. If you are on version 1.8 or higher, or 1.5 - 1.7 and have typesetting installed, you should remove the proofing and production stages. It is best to do this before articles enter the stages as a workflow stage can only be removed once no articles remain in it.
+![The workflow button highlighted in the side menu](../images/sidemenu-workflow.png)
 
 > [!WARNING]
 > Removing stages may have unintended consequences, only do this if you are comfortable doing this. Otherwise, contact your system administrator.
 
 ### Setting up article types (sections)
 
-Article types (sections) are used to categorise articles by content type, e.g., research articles, book reviews and editorials. You can configure these by clicking **Sections (Article types)** on the manager dashboard.
+Article types (sections) are used to categorize articles by content type, e.g., research articles, book reviews and editorials. You can configure these by clicking **Sections (Article types)** on the manager dashboard.
 
 ![The sections button highlighted on the manager dashboard](../images/manager-sections.png)
 
@@ -154,22 +154,22 @@ If your journal only publishes one article type, you can hide the section field 
 
 For more information on configuring sections, see the documentation on [Article sections](../article-management/article-sections.md)
 
-### Setting up licenses
+### Setting up licences
 
 Authors can choose a licence when they submit, so the licence list needs to be right before submissions open. Janeway lists the CC 4.0 licences and the All Rights Reserved licence by default. Edit this list from the **Licence manager** which can be found on the manager dashboard.
 ![The licence manager button highlighted on the manager dashboard](../images/manager-licence-manager.png)
 
-Similarly to sections, if journal only publishes with a single licence, you can hide the submission selection field during submission<!-- mising hyperlink-->. If you do, set a default licence so the information still reaches the article metadata.
+Similarly to sections, if journal only publishes with a single licence, you can [hide the submission selection field during submission](../submission/managing-submission-fields.md)<!-- missing hyperlink-->. If you do, set a default licence so the information still reaches the article metadata.
 
 For more information on configuring licences, see the [Licence manager](../submission/licence-manager.md)
 
 ### Setting up submissions
 
-The submission process setup has four parts, all reached from the manager dashboard.
+The submission process set-up has four parts, all reached from the manager dashboard.
 ![The Manager dashboard, with the Submission panel and the Submission page items button in the Content panel highlighted.](../images/manager-submission.png)
 
 1. Submission settings  
-   This controls the process itself; whether submissions are open, who is notified upon submission, whether to limit filetypes, etc.
+   This controls the process itself; whether submissions are open, who is notified upon submission, whether to limit , etc.
 
 2. Submission page items  
    This controls various blocks on the public submission page (the page with information before starting a submission) which are also visible during the submission itself. E.g., the submission checklist, focus and scope and licences will all appear before as well as during submission.
@@ -181,7 +181,7 @@ The submission process setup has four parts, all reached from the manager dashbo
    This lets you set up additional submission fields and questions.
 
 > [!TIP]
-> You may wish to leave submissions disabled until your sections, licences, review settings, and editor accounts are setup. It is easier handling submissions when all is ready, though this is not necessary.
+> You may wish to leave submissions disabled until your sections, licences, review settings, and editor accounts are set up. It is easier handling submissions when all is ready, though this is not necessary.
 
 For more information, see: [Submissions](../submission/index.md)
 
@@ -262,7 +262,7 @@ For more information, see: [Contacts page](../journal-management/journal-contact
 
 Janeway can register DOIs with either Crossref or DataCite. It will initially register the DOI for an article once it is accepted and update its metadata with a second deposit once the article is published.
 
-You will require a DataCite or Crossref membership, a DOI prefix (e.g. 10.xxxx) and the account credentials. These will be provided by Crossref or Datacite, not Janeway. For more information see: [Identifiers](../identifiers/index.md)
+You will require a DataCite or Crossref membership, a DOI prefix (e.g. 10.xxxx) and the account credentials. These will be provided by Crossref or DataCite, not Janeway. For more information see: [Identifiers](../identifiers/index.md)
 
 If you run several journals, Crossref settings can be set once at press level and overridden per journal. See [DOI management at press level](../press-management/doi-management-at-press-level.md)
 
@@ -287,7 +287,7 @@ You may wish to add additional pages with information to your website, such as j
 
 - To read more about adding pages, see: [Content manager](../journal-management/janeway-content-manager.md)
 - To read more about editing the navbar, see: [Navigation](../journal-management/navigation.md)
-- To read more about configuring the journal homepage, see: [Journal homepage customisation](../journal-management/homepage-customisation.md)
+- To read more about configuring the journal homepage, see: [Journal homepage customization](../journal-management/homepage-customization.md)
 - To read more about adding news items, see: [News manager](../journal-management/news-manager.md)
 
 > [!TIP]
@@ -309,12 +309,12 @@ You may wish to confirm the following are all in place, before turning on submis
 - Submission page text is written: focus and scope, checklist, copyright notice, fees, and acceptance criteria. If fields are not used, make sure they are turned off.
 - Review settings are configured; including visibility, review days, and the default review form.
 - Your editorial team and contacts pages are populated.
-- If using DOIs: make sure that Crossref or Datacite is setup.
+- If using DOIs: make sure that Crossref or DataCite is set up.
 
 You can turn submissions on by unchecking the **Disable submissions** box on the **Submission settings** page.
 
 > [!TIP]
-> You may wish to create a test submission yourself, before publicising the journal. Going through the submission process yourself is the easiest way to check if all looks correct. You can archive the submission once you are done. See [Article management - Archiving an article](../article-management/articles-management.md#archiving-an-article) for more information.
+> You may wish to create a test submission yourself, before publicizing the journal. Going through the submission process yourself is the easiest way to check if all looks correct. You can archive the submission once you are done. See [Article management - Archiving an article](../article-management/articles-management.md#archiving-an-article) for more information.
 
 ## What to read next
 

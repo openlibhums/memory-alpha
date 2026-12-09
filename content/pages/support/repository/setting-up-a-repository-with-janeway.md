@@ -20,8 +20,8 @@ A Janeway repository has its own website, settings and moderators, separate from
 - Reader comments and invited reviews  
   Readers can comment on published items, and moderators can invite reviewers to comment. Comments and reviews appear publicly only after a moderator approves them.
 
-<!-- - Subjects and organisational units
-  Subjects group items by topic, and organisational units group them by part of an organisation, for example "Research" or "Publications". Both can be hierarchical. This is also 1.9, based on my notes-->
+<!-- - Subjects and organizational units
+  Subjects group items by topic, and organizational units group them by part of an organization, for example "Research" or "Publications". Both can be hierarchical. This is also 1.9, based on my notes-->
 
 - Links to journals  
   Moderators can send an item to a journal on the same press. See [Linking a repository and journal](./linking-repository-journal.md).

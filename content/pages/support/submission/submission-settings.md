@@ -55,7 +55,7 @@ Staff members will also be able to see and process access requests in the platfo
    If enabled, submitters will be asked to provide a brief, non-technical lay summary of their paper.
 
 - **Copyright submission label**  
-   This label appears on the **Submission** page and this setting allows you to customise the copyright text. For example: “Author(s) agree to the copyright notice, which will apply to this submission if accepted.”
+   This label appears on the **Submission** page and this setting allows you to customize the copyright text. For example: “Author(s) agree to the copyright notice, which will apply to this submission if accepted.”
 
 ## Submission page text
 
@@ -88,10 +88,10 @@ These settings make up the **Submission** page as well as the **Submission agree
    This describes what files you expect at the time of submission.
 
 - **Manuscript file submission instructions**  
-   Here, you can provide specific instructions for uploading and submitting manuscripts, which will appear on the manuscript upload pop-up.
+   Here, you can provide specific instructions for uploading and submitting manuscripts, which will appear on the manuscript upload dialog window.
 
 - **Limit manuscript types**  
    If you enable this setting, only DOC, DOCX, RTF and ODT files will be accepted as manuscript files during submission.
 
 - **Data and figure file submission instructions**  
-   Here, you can provide specific instructions for uploading and submitting figures and data files, which will appear on the figure and data upload pop-up.
+   Here, you can provide specific instructions for uploading and submitting figures and data files, which will appear on the figure and data upload dialog window.

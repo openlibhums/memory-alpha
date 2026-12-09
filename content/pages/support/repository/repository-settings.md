@@ -1,6 +1,6 @@
 # Repository settings
 
-Clicking **Repository settings** opens the repository setup wizard, which is used for both configuring a new repository and editing the settings of an existing one.
+Clicking **Repository settings** opens the repository set-up wizard, which is used for both configuring a new repository and editing the settings of an existing one.
 
 The wizard has five steps:
 
@@ -33,7 +33,7 @@ Subjects are the topics that preprints can fall into. You can organize them hier
 
 ![A list of repository subjects (Biology, Biochemistry and Marine biology), with Enabled, Delete and Add child columns.](../images/repositories/repo-parent-child-subject.png)
 
-For each subject, you can also select editors who will be notified of submissions made to this subject. To hide a subject from the public site without deleting it, clear the **Enabled** tickbox.
+For each subject, you can also select editors who will be notified of submissions made to this subject. To hide a subject from the public site without deleting it, clear the **Enabled** checkbox.
 
 > [!WARNING]
 > If you delete a subject, preprints in that subject lose it and if this is the only subject they have, become orphaned. Moderators can find them under **Orphaned preprints**. See [Moderator guide](./moderator-guide.md#rejected-and-orphaned-preprints).
@@ -42,7 +42,7 @@ For each subject, you can also select editors who will be notified of submission
 
 ![The repository licences page.](../images/repositories/repo-licences.png)
 
-This page lets you choose which licences are made available for preprints in this repository. Select the licences, then select **Save active licenses**. The available licences are all of those made available on the Janeway press, which is why you may see duplicates.
+This page lets you choose which licences are made available for preprints in this repository. Select the licences, then select **Save active licences**. The available licences are all of those made available on the Janeway press, which is why you may see duplicates.
 
 ### Additional fields
 
@@ -54,7 +54,7 @@ You can set up additional, custom submission fields for your repository on this 
 - The type of input, such as a text box or a drop-down list. For a list, separate the choices with the "|" character.
 - Whether the field is required.
 - The order in which any additional fields should display. They can also be reordered using the drag-and-drop list at the top of the page.
-- The field's helptext, to help authors when providing information for it.
+- The field's help text, to help authors when providing information for it.
 - Whether its answer is displayed on the preprint's page.
 - Dublin Core (DC) metadata type, if the field is to be output as a DC metadata field, its type can be specified here.
 
@@ -66,4 +66,4 @@ Recommendations are the options invited reviewers choose from when they submit a
 
 ### Settings
 
-Opens the repository setup wizard, described at the top of this page.
+Opens the repository set-up wizard, described at the top of this page.

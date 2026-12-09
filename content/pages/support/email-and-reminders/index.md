@@ -5,7 +5,7 @@ Janeway uses email to support many key editorial and publishing workflows, inclu
 This section explains:
 
 - [How to check what emails were sent and when](./email-logs.md).
-- [How to customise email content through templates](./email-templates.md) and [how to work with email template variables](./email-template-variables.md).
+- [How to customize email content through templates](./email-templates.md) and [how to work with email template variables](./email-template-variables.md).
 - [How to set up automated reminders](./scheduling-reminders.md).
 - [How to set up publication notifications](./publication-notifications.md).
 - [How to set the reply-to address, from-address and a journal-wide email signature](./email-settings.md).
@@ -20,7 +20,7 @@ The pages to control these are found through the **Manager dashboard**, under **
 - All outgoing emails related to an article are logged.
 - Depending on your email service, delivery status information is available through the email log as well.
 - Some emails (such as reminders and notifications) are sent automatically based on dates or events.
-- Email content can be customised per journal using templates.
+- Email content can be customized per journal using templates.
 
 > [!NOTE]
 > Due to GDPR restrictions, Janeway does not offer any options for email campaigns.

@@ -1,6 +1,6 @@
 # Journal management
 
-This section brings together the tools and settings used to manage your journal's website, content, and configuration in Janeway From here you can customise the appearance of your journal site, manage editorial information, create pages and news items, and adjust system settings.
+This section brings together the tools and settings used to manage your journal's website, content, and configuration in Janeway From here you can customize the appearance of your journal site, manage editorial information, create pages and news items, and adjust system settings.
 
 Most of these tools are available from the Manager dashboard under **Content** or **Journal settings**.
 
@@ -26,11 +26,11 @@ These interfaces help you create and maintain the content that appears on your j
 - [Managing rich-text fields](./rich-text.md)  
    Learn how Janeway's rich-text editor works and how to avoid formatting issues when copying and pasting text from other applications.
 
-## Homepage customisation
+## Homepage customization
 
 These settings control how your journal's homepage elements are displayed.
 
-- [Homepage elements](./homepage-customisation.md)  
+- [Homepage elements](./homepage-customization.md)  
    Configure homepage features such as the carousel, featured articles, popular articles, and other homepage components.
 
 - [Carousel configuration](./carousel.md)  

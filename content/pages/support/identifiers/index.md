@@ -11,7 +11,7 @@ Janeway supports minting Digital Object Identifiers (DOIs) for articles and issu
 
 ## Google Scholar
 
-Google Scholar indexing is automatic; they use a webcrawler that looks for relevant materials (articles, monographs, preprints, reports, etc). It takes some time for new journals to appear on Google Scholar and for changes to existing content to show. [Google Scholar advises](https://scholar.google.com/intl/en/scholar/inclusion.html#troubleshooting) it may take 6-9 months for changes to appear.
+Google Scholar indexing is automatic; they use a web crawler that looks for relevant materials (articles, monographs, preprints, reports, etc). It takes some time for new journals to appear on Google Scholar and for changes to existing content to show. [Google Scholar advises](https://scholar.google.com/intl/en/scholar/inclusion.html#troubleshooting) it may take 6-9 months for changes to appear.
 
 If your journal is not properly indexed contact your system administrator or Janeway support.
 

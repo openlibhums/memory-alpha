@@ -6,9 +6,9 @@ Most of the time, it is straightforward to use the toolbar of formatting options
 
 ## Copy-pasting from Word or another app
 
-If you copy-paste from another rich-text environment like a DOCX document, Janeway tries to help you manage how much formatting comes over. You will see a pop-up asking whether you wish to keep the text's original formatting or remove it.
+If you copy-paste from another rich-text environment like a DOCX document, Janeway tries to help you manage how much formatting comes over. You will see a dialog asking whether you wish to keep the text's original formatting or remove it.
 
-![A popup with the following text: "Formatted paste detected. Click ‘OK’ to paste as text or ‘Cancel’ to keep the formatting."](../images/rich-text-paste-warning.png)
+![A dialog window with the following text: "Formatted paste detected. Click ‘OK’ to paste as text or ‘Cancel’ to keep the formatting."](../images/rich-text-paste-warning.png)
 
 Selecting **OK** will remove all the formatting (markup) in the source text. You will have to reformat bold, italic, and lists, re-enter links, and make sure any headings are marked up with the right level.
 

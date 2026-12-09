@@ -21,7 +21,7 @@ Here are the most common ways an article is viewed.
 - XML  
   A view of a webpage for an article that has been marked up as JATS-XML and uploaded with an XML galley. The XML galley has been converted to HTML and the full text of the article has been rendered in the webpage for the user to read in their browser.
 - HTML  
-  A view of a webpage for an article that has been marked up as HTML, sometimes via pandoc conversion from Word. The HTML galley has been rendered in the webpage for the user to read in their browser.
+  A view of a webpage for an article that has been marked up as HTML, sometimes via Pandoc conversion from Word. The HTML galley has been rendered in the webpage for the user to read in their browser.
 - PDF  
   A view of a PDF loaded in the user’s browser or other window (depending on user preferences outside of Janeway), after they’ve clicked **View PDF** on the article webpage. This link only appears if the journal has ticked **View PDF button** on the **Article settings** page.
 
@@ -74,7 +74,7 @@ It is up to server administrators who install and run Janeway to make sure that 
 
 With OLH-managed installations, we currently use two methods:
 
-- Since 2025, after a sharp rise in extractive LLM-related traffic, we are trialling using a web firewall utility like Anubis, which poses an algorithmic challenge that makes it computationally expensive for most extractive crawlers to continue. Recognized traditional search and archive indexers like Google Scholar, Crossref, Web of Science, EBSCO, and Proquest are able to pass through this firewall. Other indexers like DOAJ receive content by direct deposit and so are not affected.
+- Since 2025, after a sharp rise in extractive LLM-related traffic, we are trialling using a web firewall utility like Anubis, which poses an algorithmic challenge that makes it computationally expensive for most extractive crawlers to continue. Recognized traditional search and archive indexers like Google Scholar, Crossref, Web of Science, EBSCO, and ProQuest are able to pass through this firewall. Other indexers like DOAJ receive content by direct deposit and so are not affected.
 - We limit the rate of lots of traffic that comes in rapid succession from the same actor.
 
 ## COUNTER and Janeway

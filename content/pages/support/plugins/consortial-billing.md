@@ -34,7 +34,7 @@ The plugin currently supports three currency regions:
 - United Kingdom (GBR)
 - United States (USA)
 
-Here are example currency setups for these three regions.
+Here are example currency set-ups for these three regions.
 
 | Code | Symbol | Region         |
 | ---- | ------ | -------------- |
@@ -70,7 +70,7 @@ Create at least one billing agent. You can designate local billing agents for
 one country each. There also must be one default agent, which will be assigned
 to supporters in all countries not covered by a local billing agent.
 
-The redirect URL controls whether the user who fills out the signup form will
+The redirect URL controls whether the user who fills out the sign-up form will
 be redirected to the billing agent's website to complete the process.
 
 | Name    | Country | Redirect URL        | Default |
@@ -95,19 +95,19 @@ institute will see a smaller fee.
 
 ### Base bands
 
-The base bands are the trickiest part of the setup, because each one
+The base bands are the trickiest part of the set-up, because each one
 depends on a handful of data points.
 
 There should be one base band for each combination of these dimensions of the
 data model:
 
 - Support level
-- Billing setup
+- Billing set-up
 
 Let's say there are 5 support levels, ranging from standard to platinum.
-And let's say there are 4 billing setups, including 1 default setup where
+And let's say there are 4 billing set-ups, including 1 default set-up where
 you as publisher are the billing agent for most supporters in most
-countries, plus 3 other setups where an external billing agent is in
+countries, plus 3 other set-ups where an external billing agent is in
 charge of all the supporters in a particular country.
 
 Then you should have 4 \* 5 = 20 base bands:
@@ -123,6 +123,6 @@ For how the size affects the fee, see **Supporter sizes**.
 
 GNI per capita is another important variable that will come into play with fees
 calculated from base bands, especially with the default billing agent and
-countries around the world. In the example above, the default billing setup
+countries around the world. In the example above, the default billing set-up
 is tied to Germany as a relatively stable base from which fees can be calculated
 around the world.

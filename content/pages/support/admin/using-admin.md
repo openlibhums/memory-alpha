@@ -2,7 +2,7 @@
 
 ## Getting started with the admin area
 
-Generally, you should only use the admin area when there is no way of achieving your goal through the backoffice, when you have received specific instructions to do so, and are confident in what you are doing. It is recommended to only access this part of Janeway if you are generally confident with advanced functions of software and software as a service.
+Generally, you should only use the admin area when there is no way of achieving your goal through the back office, when you have received specific instructions to do so, and are confident in what you are doing. It is recommended to only access this part of Janeway if you are generally confident with advanced functions of software and software as a service.
 
 ## Who can access admin
 
@@ -12,7 +12,7 @@ If you can open the admin area but can't see a table or a record you need, conta
 
 ## Navigating admin
 
-The admin homepage lists tables in sections (Janeway data is organised in tables). The order of sections and tables comes from Janeway's source code and can't be changed. Each section is the part of Janeway the records belong to, installed plugins usually appear in their own sections.
+The admin homepage lists tables in sections (Janeway data is organized in tables). The order of sections and tables comes from Janeway's source code and can't be changed. Each section is the part of Janeway the records belong to, installed plugins usually appear in their own sections.
 
 ![The admin homepage.](../images/admin-homepage.png)
 
@@ -52,7 +52,7 @@ Within a table or section, there will be two types of pages: list pages and reco
 - **Action** menu  
   Applies an action to every record you tick in the list. In most tables, the only action is to delete the selected records.
 
-![A list page in the admin area.]()
+![A list page in the admin area.](../images/admin-list.png)
 
 > [!WARNING]
 > Deleting records from a list page deletes every ticked record, and any records that depend on them. Janeway shows a summary before you confirm, but the deletion can't be undone.
@@ -64,7 +64,7 @@ Janeway objects such as an article, account, review assignment or journal will h
 1. On the admin home page, find the table you need. For example, under **Core** click on **Accounts**.
 2. You will now see a list of records. You will need to narrow them down in one of the following ways:
    - Use the search box at the top of the page. What fields are searchable will depend on the information held in the record.
-   - Use the filters on the righthand side of the page. The filters are preset and it is not possible to add additional filters.
+   - Use the filters on the right-hand side of the page. The filters are preset and it is not possible to add additional filters.
 3. Click on the record after finding it, you will now be able to access it.
 
 > [!TIP]

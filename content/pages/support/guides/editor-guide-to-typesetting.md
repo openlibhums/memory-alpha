@@ -53,7 +53,7 @@ When uploading typeset files, Janeway will ask you to set a label. The label wil
 
 Labels can also be used to denote the language of a file to readers. For instance, labelling a PDF file as 'PDF (EN)' and another as 'PDF (ES)' will allow readers to download the correct PDF for their language.
 
-For PDF, XML and HTML files, Janeway can automatically set the label to the file type if left blank. For other filetypes, it will default to 'OTHER' if left blank.
+For PDF, XML and HTML files, Janeway can automatically set the label to the file type if left blank. For other file types, it will default to 'OTHER' if left blank.
 
 ## Supplementary files
 
@@ -99,7 +99,7 @@ You can now do the following:
 5. Send a notification email to the typesetter (or skip this step).
 
 > [!TIP]
-> You can customise the typesetting instructions through the [typesetting guidelines setting](#typesetting-guidelines-setting), in order to avoid having to repeat instructions in the notes box on every typesetting assignment.
+> You can customize the typesetting instructions through the [typesetting guidelines setting](#typesetting-guidelines-setting), in order to avoid having to repeat instructions in the notes box on every typesetting assignment.
 
 If no issue has been set yet for this article, you can do this now. Typesetters may need this information (especially if working with JATS-XML).
 

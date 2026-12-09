@@ -24,11 +24,11 @@ First, begin from the drop-down menu in the top right-hand corner of the page. T
 
 This is an example of how this will appear on the journal website:
 
-![The dropdown menu on the journal website.](../images/workflow/author-submission-dropdown-website.png)
+![The drop-down menu on the journal website.](../images/workflow/author-submission-dropdown-website.png)
 
 This is an example of how this will appear on the Janeway journal platform:
 
-![The dropdown menu on the submission platform](../images/workflow/author-submission-dropdown-loggedin.png)
+![The drop-down menu on the submission platform](../images/workflow/author-submission-dropdown-loggedin.png)
 
 This is an example of how this will appear from the author dashboard within Janeway.
 
@@ -127,7 +127,7 @@ Even if they have already been inserted into the manuscript file, you need to ad
 
 ![The Article Files page.](../images/workflow/author-article-files.png)
 
-To add a file, click the **Upload** button under either **Manuscript file** or **Figures and data files**, and a popup will appear. You can select the file from here using the **Choose file** button.
+To add a file, click the **Upload** button under either **Manuscript file** or **Figures and data files**, and a dialog window will appear. You can select the file from here using the **Choose file** button.
 
 You are required to add a label to any file uploaded, but the description field is optional. For manuscript files, it is recommended to use something along the lines of "submitted manuscript". For figure files, this label should correspond with the information in the manuscript (e.g. the "Figure 1" in your manuscript should be labelled as "Figure 1" when you upload it here).
 
@@ -144,7 +144,7 @@ If you do not have any funders to add, you can skip this page by clicking **Save
 
 ### Review
 
-The **Review** page displays a run-down of the article you've submitted, metadata, files and authors. From here, you can click **Complete** to submit or jump back to other stages to make changes. Once you have finalised your submission, you cannot make any changes until editors request revisions (if applicable).
+The **Review** page displays a run-down of the article you've submitted, metadata, files and authors. From here, you can click **Complete** to submit or jump back to other stages to make changes. Once you have finalized your submission, you cannot make any changes until editors request revisions (if applicable).
 
 !["The submission confirmation page."](../images/workflow/author-submission-review.png)
 

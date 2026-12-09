@@ -12,7 +12,7 @@ You create collections in the **Issue manager**, the same way as issues.
 
 1. Open the **Issue manager** from **Issues** in the sidebar, or from the manager dashboard.
 2. Click **Create issue**.
-3. Set issue type to 'Collection' by selecting it in the dropdown.
+3. Set issue type to 'Collection' by selecting it in the drop-down list.
 4. Enter a title Readers see this title on the collection's page.
 5. Enter a volume and issue number. See [Setting a volume and issue number](#setting-a-volume-and-issue-number) for more information.
 6. Set the date. The collection will appear on the journal website from this date forwards.
@@ -24,7 +24,7 @@ You create collections in the **Issue manager**, the same way as issues.
    - **DOI** or **ISBN**. See [Crossref issue DOIs](../identifiers/crossref-issue-doi.md) for information on issue DOIs. Only use the ISBN if this collection has an ISBN, such as a conference proceeding.
 8. Click **Add issue** to save the collection.
 
-<!-- Insert iumage: the create issue form with issue type set to collection.
+<!-- Insert image: the create issue form with issue type set to collection.
 ![The Create issue form, with the issue type field set to Collection](../images/create-collection.png) -->
 
 ### Adding articles to a collection
@@ -64,7 +64,7 @@ If you enter a **Code**, such as `pynchon`, readers can reach the collection at 
 
 Make sure each article in a collection also has a regular issue as its primary issue. The primary issue is the one deposited with the article's metadata, shared with indexing services and used in its citation. An article whose only issue is a collection is cited and indexed under that collection.
 
-To check or change an article's primary issue, open the article's **Edit metadata** page and select an issue from the**Primary issue** dropdown. You can only choose an issue the article already belongs to. See [Article metadata](../article-management/article-metadata.md).
+To check or change an article's primary issue, open the article's **Edit metadata** page and select an issue from the**Primary issue** drop-down list. You can only choose an issue the article already belongs to. See [Article metadata](../article-management/article-metadata.md).
 
 ## Displaying collections
 

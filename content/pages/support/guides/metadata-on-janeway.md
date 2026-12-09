@@ -12,7 +12,7 @@ The fields authors see depend on how the journal is set up, see the following pa
 - [Article sections](../article-management/article-sections.md) explains how to set up the article types authors choose from.
 - [Licence manager](../submission/licence-manager.md) explains how to set up the licences available to authors.
 
-For informaiton on managing metadata after the article has been submitted:
+For information on managing metadata after the article has been submitted:
 
 [Article metadata](../article-management/article-metadata.md) explains how to view and edit an article's metadata, for both unpublished and published articles.
 
@@ -97,14 +97,14 @@ Most services need an account or agreement with them before you can sent content
 
 ## Archiving
 
-Archiving services keep copies of your content, so it stays available if your journal's website changes or shuts down. Similary to discovery functionalities, Janeway has built-in archiving functionalities as well as various plugins. Certain services needs a membership or agreement with it.
+Archiving services keep copies of your content, so it stays available if your journal's website changes or shuts down. Similarly to discovery functionalities, Janeway has built-in archiving functionalities as well as various plugins. Certain services needs a membership or agreement with it.
 
 Archiving plugins include:
 
 - [Portico](../plugins/portico.md)  
   These are deposited automatically, but an editor can also send issues manually from the plugin page. The Portico plugin can also be used to retrieve copies of issues for download.
 - [CLOCKSS](../plugins/clockss.md)  
-  CLOCKSS collects pulbished content automatically from the journal website.
+  CLOCKSS collects published content automatically from the journal website.
 - [Library of Congress](../plugins/library-of-congress.md)  
   The plugin will deposit automatically, but an editor can also manually send issues manually from the plugin page.
 
@@ -124,8 +124,8 @@ You can add articles and their metadata to Janeway in bulk, instead of through t
 | CSV - metadata template         | Import new articles to any stage, or update existing ones | [Import, export, update](../plugins/import-export-update.md) |
 | JATS XML 1.2                    | Import published articles, with their figures             | [JATS import](../plugins/imports-jats.md)                    |
 | OJS export - custom JSON format | Migrate a journal from OJS                                | [OJS import & export](../plugins/migrations-overview.md)     |
-| ePrints                         | Migrate content from ePrints                              | [ePrints plugin](../plugins/migrations-overview.md)          |
-| bePress Digital Commons export  | Migrate content from bePress                              | [bePress plugin](../plugins/migrations-overview.md)          |
+| EPrints                         | Migrate content from EPrints                              | [EPrints plugin](../plugins/migrations-overview.md)          |
+| Bepress Digital Commons export  | Migrate content from Bepress                              | [Bepress plugin](../plugins/migrations-overview.md)          |
 
 The CSV template has one row per author, and a column for each metadata field. For every field, see the [Metadata field reference](../plugins/import-export-update.md#metadata-field-reference). Download the [metadata template](../downloadables/metadata-template.csv) and the [sample import](../downloadables/sample-import.csv) to get started.
 
@@ -161,7 +161,7 @@ ROR data is available from Janeway in these places:
   - the repository system
   - reports (via the **Reporting** plugin)
   - metadata imports and exports (via the **Imports** plugin)
-  - Datacite deposits (via the **Datacite** plugin)
+  - DataCite deposits (via the **DataCite** plugin)
   - the **Supporters** plugin
 -->
 
@@ -169,7 +169,7 @@ Typesetters have access to ROR data and are encouraged to encode it in any JATS 
 
 ### Contributor Role Taxonomy (CRediT)
 
-What does an author do? What do coauthors do? Many things, and not always the same ones. How do you represent this in metadata?
+What does an author do? What do co-authors do? Many things, and not always the same ones. How do you represent this in metadata?
 
 The [CRediT system](https://credit.niso.org/) standardizes fourteen roles that are common in collaborative research and authorship, with names like "Conceptualization" and "Writing - original draft." If a journal chooses to turn this system on, each contributor's effort can be described with one or more of these terms.
 
@@ -187,7 +187,7 @@ CRediT data is distributed by Janeway in these places:
   - in Crossref deposits (XML)
   - metadata imports and exports (via the **Imports** plugin)
   - the repository system
-  - Datacite deposits (via the **Datacite** plugin)
+  -  deposits (via the **** plugin)
 -->
 
 Typesetters have access to CRediT data and are encouraged to encode it in any JATS XML they produce for Janeway.

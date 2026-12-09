@@ -12,7 +12,7 @@ All the pages of the support site are generated from text files stored under
 `content/pages/support/` in this repository. Old documentation can be found at
 `content/old-docs/` while the support site is being built.
 
-Pages for the support site should be written in GitHub-flavored Markdown (GFM).
+Pages for the support site should be written in GitHub-flavoured Markdown (GFM).
 Image files should be added under `content/pages/support/images/`. All the content
 can be edited on GitHub, so that you can make use of the Preview tab in GitHub.
 

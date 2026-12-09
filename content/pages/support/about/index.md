@@ -6,7 +6,7 @@ The Janeway documentation is maintained by the core team at the Open Library of 
 
 We welcome contributions ranging from small edits to full pages. To get started, see our style guide and a contribution guide.
 
-- [The documentation styleguide](../about/janeway-styleguide.md)
+- [The documentation style guide](../about/janeway-styleguide.md)
 - [Contributing to the documentation](../about/contributing-guide.md)
 
 ## For developers

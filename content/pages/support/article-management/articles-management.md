@@ -1,13 +1,13 @@
 # Articles
 
-Once an article is published, you may need to change it — for example, to upload a new galley or correct a metadata error. All published articles can be found on the **Published articles** page under **Back content** in the left-hand sidemenu.
+Once an article is published, you may need to change it — for example, to upload a new galley or correct a metadata error. All published articles can be found on the **Published articles** page under **Back content** in the left-hand side menu.
 
-![The back content section of the left-hand sidemenu in the Janeway back office.](../images/backcontent.png)
+![The back content section of the left-hand side menu in the Janeway back office.](../images/backcontent.png)
 
 Archived and rejected articles can be found under **Archived articles**. On either page, you can search and then select an article to edit.
 
 > [!TIP]
-> You can also edit a published article by going to its page on the journal front end and selecting **Edit article** from the account dropdown.
+> You can also edit a published article by going to its page on the journal front end and selecting **Edit article** from the account drop-down menu.
 >
 > ![Showing the edit metadata option on the front end.](../images/front-end-metadata.png)
 

@@ -2,7 +2,7 @@
 
 Janeway has two built-in issue types: "Issue" and "Collection". You can add your own custom types, such as "Special issue" or "Dossier", to group content in a way that suits your journal. A custom type works in the same way as a collection. It has its own list page, and you can add a link to it in the navigation bar. Issue types belong to one journal. To use a type on several journals, create it for each one.
 
-## Chosing custom issue codes
+## Choosing custom issue codes
 
 Choose a code for the new type. Janeway uses the code in web addresses and, by default, in issue DOIs:
 

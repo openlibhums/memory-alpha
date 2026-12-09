@@ -12,9 +12,9 @@ For specific services, a system administrator can install a plugin:
 
 | Plugin                                        | How content is sent                                                                              | Record kept in Janeway |
 | --------------------------------------------- | ------------------------------------------------------------------------------------------------ | ---------------------- |
-| [Portico](portico.md)                         | The plugin can auto-desposit (PDF & XML) or an editor can send issues from the plugin page.      | In the admin area      |
+| [Portico](portico.md)                         | The plugin can auto-deposit (PDF & XML) or an editor can send issues from the plugin page.       | In the admin area      |
 | [CLOCKSS](clockss.md)                         | CLOCKSS collects publicly available content (article and its metadata) from the journal website. | No                     |
-| [Library of Congress](library-of-congress.md) | The plugin can auto-desposit (PDF & XML) or an editor can send issues from the plugin page.      | No                     |
+| [Library of Congress](library-of-congress.md) | The plugin can auto-deposit (PDF & XML) or an editor can send issues from the plugin page.       | No                     |
 
 If an article has no XML galley, the Portico and Library of Congress plugins send a JATS XML stub instead.
 

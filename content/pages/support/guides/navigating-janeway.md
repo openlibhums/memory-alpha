@@ -66,12 +66,12 @@ Footer navigation is configured at press level and applies across all journals. 
 
 When you are signed in, an account icon appears in the top-right corner of the page. It shows either your initials or your profile picture(if you have set one).
 
-1. Select **Account**, or the circular icon showing your initials/profile picture.
-2. From the dropdown, select where you want to go.
+1. Click **Account**, or the circular icon showing your initials/profile picture.
+2. From the drop-down menu, select where you want to go.
 
-   ![The account dropdown menu open in the top-right corner of a journal website](../images/account-dropdown.png)
+   ![The account drop-down menu open in the top-right corner of a journal website](../images/account-dropdown.png)
 
-The dropdown can display options for the dashboard, the manager interface, your profile, the submission portal, and the admin area. Which of these are visible to you will depend on your roles and permissions.
+The drop-down menu can display options for the dashboard, the manager interface, your profile, the submission portal, and the admin area. Which of these are visible to you will depend on your roles and permissions.
 
 > [!TIP]
 > To return to the public website from anywhere in the back office, select the journal name or logo at the top of the page.
@@ -162,7 +162,7 @@ The **Manager** dashboard lists the settings used to configure the journal. It i
 Settings are grouped into panels by what they control. See also [Journal management](../journal-management/index.md) for further documentation on this area.
 
 - Journal settings  
-  [General settings](../journal-management/journal-settings.md), [homepage layout and elements](../journal-management/homepage-customisation.md), [journal default images](../journal-management/image-guidelines.md), and **All settings**, which searches every setting available on the journal.
+  [General settings](../journal-management/journal-settings.md), [homepage layout and elements](../journal-management/homepage-customization.md), [journal default images](../journal-management/image-guidelines.md), and **All settings**, which searches every setting available on the journal.
 
 - Review  
   Settings related to configuring the review process. See also [Review](../review/index.md).
@@ -224,8 +224,8 @@ The admin area is Janeway's underlying database interface. To open it, select th
 
 There are two key things to consider when using the admin area:
 
-- It is organised into tables that mirror the database structure, grouped by the part of Janeway they belong to. This ordering comes from the software architecture itself and cannot be rearranged. For more information on the technical aspects of the admin interface and how it works, see the [Django admin site documentation](https://docs.djangoproject.com/en/6.0/ref/contrib/admin/).
-- It edits records directly. The validation, permission checks, and email prompts built into the back office do not apply here. It also does NOT have an option to undo work and deletions from the admin are are permanent. Most editorial work never requires the admin area, but there examples of tasks done through admin include:
+- It is organized into tables that mirror the database structure, grouped by the part of Janeway they belong to. This ordering comes from the software architecture itself and cannot be rearranged. For more information on the technical aspects of the admin interface and how it works, see the [Django admin site documentation](https://docs.djangoproject.com/en/6.0/ref/contrib/admin/).
+- It edits records directly. The validation, permission checks, and email prompts built into the back office do not apply here. It also does NOT have an option to undo work and deletions from the admin are permanent. Most editorial work never requires the admin area, but there examples of tasks done through admin include:
 
 - Core \> Settings  
   Adjust which roles can view and edit an individual setting, using the `editable_by` field. See [Granular settings permissions](../accounts-and-roles/roles-and-permissions-on-janeway.md#granular-settings-permissions-advanced).
