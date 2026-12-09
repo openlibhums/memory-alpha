@@ -1,6 +1,6 @@
 # Navigation
 
-A journal's navigation bar (navbar) is customised through the **Content manager**.
+A journal's navigation bar (navbar) is customized through the **Content manager**.
 
 The navbar is made up of two types of items:
 
@@ -38,7 +38,7 @@ This interface has multiple fields:
   For internal pages hosted on Janeway, compare the URL of your home page with the URL of the page you wish to link to. Copy anything that comes after the main home page URL here. For page options which are provided by Janeway, this will likely be "/page-name" or "journalcode/page-name" (e.g. "/articles" or "journalcode/articles"). For custom pages you have created, this will likely be "/site/page-name" or "journalcode/site/page-name".
 
   For external pages, this will be the full URL of the site or page you want to link to.
-  If you want to create a header for a dropdown on your navigation bar that doesn't also appear as a link in that dropdown, leave this field blank.
+  If you want to create a header for a drop-down menu on your navigation bar that doesn't also appear as a link in that drop-down menu, leave this field blank.
 
 - Is external  
   Tick this box if you want to link to an external web page.
@@ -51,7 +51,7 @@ This interface has multiple fields:
 
 <!-- ![Editing a custom nav item in the content management system](../../nstatic/content-edit-nav.png) -->
 
-The built-in page options provided by Janeway cannot be reordered directly. To reorder these pages, use 'Create a new nav item' to create a more customisable link to that page, following the same steps as you would for adding other pages to your nav bar, and disable the Janeway default version."
+The built-in page options provided by Janeway cannot be reordered directly. To reorder these pages, use 'Create a new nav item' to create a more customizable link to that page, following the same steps as you would for adding other pages to your nav bar, and disable the Janeway default version."
 
   <!-- add the general navbar styling shenanigans -->
 

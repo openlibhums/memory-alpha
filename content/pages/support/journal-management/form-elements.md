@@ -7,10 +7,10 @@ Custom forms in Janeway have the following aspects to them:
   In case of a short question, you could put a question in this field. If using a longer question, you may wish to use a more generic description and provide further guidance in the help text.
 
 - Kind  
-  This determines the type of element, e.g., text field, checkbox, dropdown etc. For an overview of element types available, see [Element types](#element-types-kind).
+  This determines the type of element, e.g., text field, checkbox, drop-down list etc. For an overview of element types available, see [Element types](#element-types-kind).
 
 - Choices  
-   The **Choices** field is used in the 'Select(dropdown)' element. It will, however, always appear. If you are not using the 'Select(dropdown)' element, you should ignore it.
+   The **Choices** field is used in the 'Select(drop-down)' element. It will, however, always appear. If you are not using the 'Select(drop-down)' element, you should ignore it.
 
 - Required  
    Checking this box will make it obligatory for users to complete that specific field. This means that they cannot submit the form without doing so. Unchecking it means that it will become optional.
@@ -45,12 +45,12 @@ A form element can be one of the following kinds:
 
   ![Example checkbox](../../support/images/element-check-box.png)
 
-- **Select (dropdown)**  
-   This lets you provide a set of options to be displayed in a dropdown list, allowing users to select one.
+- **Select (drop-down)**  
+   This lets you provide a set of options to be displayed in a drop-down list, allowing users to select one.
 
   To add these options, use the **Choices** field. The options must be separated by the bar (" | ") character. This will look like this: "choice 1|choice 2|choice 2".
 
-  ![Example dropdown](../../support/images/element-select.png)
+  ![Example drop-down list](../../support/images/element-select.png)
 
 - **Email**  
    This is a specific text field for emails. It checks if an email address is correctly formatted before a user submits the form and prompts them to edit it, if it is not.

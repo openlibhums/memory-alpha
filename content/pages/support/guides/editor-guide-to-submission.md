@@ -11,7 +11,7 @@ By default, editors are notified by email once a new article has been submitted.
 
 ## Projected issues
 
-You can also assign a submission to a [projected issue](../issues-volumes-and-collections/issues-and-volumes.md). This can be set or changed at any point in the publication workflow. To set a projected issue, click **Assign projected issue** on the article page and select the chosen issue from the dropdown, and click **Save**. This article's projected issue will now be set. You can unset a projected issue by selecting the blank option.
+You can also assign a submission to a [projected issue](../issues-volumes-and-collections/issues-and-volumes.md). This can be set or changed at any point in the publication workflow. To set a projected issue, click **Assign projected issue** on the article page and select the chosen issue from the drop-down list, and click **Save**. This article's projected issue will now be set. You can unset a projected issue by selecting the blank option.
 
 The projected issue functionality can be used internally to keep track of plans and communicate with typesetters, without affecting issue assignment or displaying information publicly. It is helpful for journals that add articles to issues on a rolling basis and publish them individually.
 

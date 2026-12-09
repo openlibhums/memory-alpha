@@ -10,7 +10,7 @@ You can configure the carousel from the **Manager dashboard**:
 
 To remove the carousel from your homepage, click the **Delete** icon next to it.
 
-## Customising carousel content
+## Customizing carousel content
 
 The carousel can display three types of content articles, news items, and issues and collections. All of these can appear together in the same carousel. The carousel does not enforce a fixed display order. It cycles through the selected items continuously. For usability reasons, it is best to limit the total number of items to 5-6, and avoid more than 10.
 
@@ -27,7 +27,7 @@ For best results, ensure items included in the carousel have suitable large imag
 
 ## Exclude option
 
-The **Exclude** tickbox changes how the selection lists behave.
+The **Exclude** checkbox changes how the selection lists behave.
 
 - **Disabled (default):**  
   The selected items are _included_ in the carousel.
@@ -73,7 +73,7 @@ Issues and collections behave the same as articles and news in the carousel. How
 
 In the carousel, Janeway will display a low-opacity grey overlay on top of the image. This is used to improve the contrast between the image and the text displayed over it (such as the article or news title).
 
-As a result, the image may appear darker than the original file and/or less vivid than expected. This does _not_ necessarily mean there is a problem with the uploaded image, but may cause issues if you have a strict housestyle.
+As a result, the image may appear darker than the original file and/or less vivid than expected. This does _not_ necessarily mean there is a problem with the uploaded image, but may cause issues if you have a strict house style.
 
 ### Removing the overlay
 

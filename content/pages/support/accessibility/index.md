@@ -11,7 +11,7 @@ What Janeway provides:
 
 Accessibility configuration:
 
-- Accessiblity statements
+- Accessibility statements
 - Alt-text
 
 Reader features:

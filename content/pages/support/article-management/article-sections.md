@@ -13,7 +13,7 @@ For each section, you can provide the following information and settings:
 - Name
 
 - Plural
-  This determines the pluralised name for the section, e.g. 'article' and 'articles'.
+  This determines the pluralized name for the section, e.g. 'article' and 'articles'.
 
 - Number of reviewers
   This determines the number of reviewers generally required for this article type. It can be set to 0 for editorials and other non-peer reviewed content.

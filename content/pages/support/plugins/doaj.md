@@ -26,7 +26,7 @@ Select **Configure** to see the API token and push settings.
 
 The **DOAJ API key** should be put in here only if no press-wide default has already been set, using **Edit journal default settings** from the press-level manager.
 
-The tickbox **Automatically push article metadata when an article is published** controls auto-deposit.
+The checkbox **Automatically push article metadata when an article is published** controls auto-deposit.
 
 ## Depositing metadata
 
@@ -55,4 +55,4 @@ It is also a good idea to check records on DOAJ.
 
 ## Sending all the articles in a journal
 
-System administrators can send bulk deposits and do other backlist synching for you, using the command line.
+System administrators can send bulk deposits and do other backlist syncing for you, using the command line.

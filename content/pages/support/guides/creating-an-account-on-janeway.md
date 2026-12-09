@@ -28,7 +28,7 @@ On this page, you can do the following:
 - Update personal details, such as name, ORCID, social media links, biography, and signature.
 - Set a profile picture.
 - Set review interests.
-- Set your timezone.
+- Set your time zone.
 - Set your profile visibility.
 
 > [!IMPORTANT]

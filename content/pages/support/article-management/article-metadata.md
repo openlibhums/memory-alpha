@@ -26,21 +26,21 @@ Using the workflow bar:
 ### Published articles
 
 1. Find the published article on the journal front end.
-2. Click the **Account** dropdown in the top-right corner (make sure you are logged in).
+2. Click the **Account** drop-down menu in the top-right corner (make sure you are logged in).
 3. Click **Edit article**. This opens the **Article archive** page.
 
-   ![Account dropdown on the journal front end, showing the Edit article option](../images/front-end-metadata.png)
+   ![Account drop-down menu on the journal front end, showing the Edit article option](../images/front-end-metadata.png)
 
 4. From the **Article archive** page, you can:
    - Click **Edit publication information**.
    - Click **Edit metadata**.
    - Scroll to the author section and click **Edit author metadata**.
 
-   Alternatively, click **Logs, docs and more** to access these options from the dropdown menu.
+   Alternatively, click **Logs, docs and more** to access these options from the drop-down menu.
 
 ## Editing metadata
 
-![Logs, documents and more dropdown menu open, showing the Article archive and Edit metadata options](../images/logs-edit-metadata.png)
+![Logs, documents and more drop-down menu open, showing the Article archive and Edit metadata options](../images/logs-edit-metadata.png)
 
 The first block of the **Article archive** page lists most of the article's metadata. Click **Edit**.
 
@@ -58,14 +58,14 @@ Below the article metadata block, you can also edit author metadata and funder i
 
 ## Identifiers
 
-Janeway can mint [CrossRef](../identifiers/crossref-article-doi.md) and [DataCite](../plugins/datacite.md) DOIs and, if working with data imported from other platforms, can also maintain existing publisher IDs such as an OJS ID. Identifiers can be managed on an individual basis or, for CrossRef DOIs, in bulk.
+Janeway can mint [Crossref](../identifiers/crossref-article-doi.md) and [DataCite](../plugins/datacite.md) DOIs and, if working with data imported from other platforms, can also maintain existing publisher IDs such as an OJS ID. Identifiers can be managed on an individual basis or, for Crossref DOIs, in bulk.
 
 Identifiers associated with an article can be found through **Identifiers** under **Logs, documents and more**.
 
 ![The identifiers page, displaying a list of identifiers associated with the article, including a DOI, OJS ID, and DOAJ ID. For DOIs, there are options to register, poll, deposit, and view the response XML. Delete buttons are available for all identifiers.](../images/article-identifiers.png)
 
 > [!TIP]
-> **Advanced:** You can also manage CrossRef DOIs in bulk at the journal level as an editor (and at the press level as a staff user) using the DOI Manager.
+> **Advanced:** You can also manage Crossref DOIs in bulk at the journal level as an editor (and at the press level as a staff user) using the DOI Manager.
 
 > [!NOTE]
 > **Advanced:** DataCite DOIs do not appear on the identifiers page and must be managed through the [DataCite plugin](../plugins/datacite.md).

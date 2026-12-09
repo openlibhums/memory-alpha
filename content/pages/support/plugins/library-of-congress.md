@@ -48,4 +48,4 @@ If there is no XML galley, Janeway generates and sends a JATS XML stub file cont
 
 ## Checking content that was sent
 
-The plugin does not create a record of what was sent, so it’s best to check the content in the LOC catalog.
+The plugin does not create a record of what was sent, so it’s best to check the content in the LOC catalogue.

@@ -1,6 +1,6 @@
 # Issues
 
-On Janeway, issues organise articles for publication. While articles do not have to be part of an issue, some external services (such as Crossref) require that articles be assigned to an issue. As such, it is recommended to use issues where possible. If your journal uses continuous publication, it is recommended to create yearly issues to add articles to.
+On Janeway, issues organize articles for publication. While articles do not have to be part of an issue, some external services (such as Crossref) require that articles be assigned to an issue. As such, it is recommended to use issues where possible. If your journal uses continuous publication, it is recommended to create yearly issues to add articles to.
 
 Articles are typically assigned to issues during the **Pre-publication** stage, but can be assigned a projected issue at any point in the publication workflow. Issues can also be managed independently through the **Issue manager**, available from both the **Manager** page and the main sidebar.
 

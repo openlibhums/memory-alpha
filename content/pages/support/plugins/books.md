@@ -71,26 +71,26 @@ When adding a new category, the following fields are available:
 
 - Chapter name plural  
   This is where the plural for the 'Chapter' label can be edited
-  to ensure the label is pluralised correctly. This is a required
+  to ensure the label is pluralized correctly. This is a required
   field.
 
 - Buy button text  
   This defaults to “Buy this Book”. If the item is not a book, you
   will need to update this field. This is a required field.
 
-![An example of how changing the 'Chapter name' fields results in a change on the website. Instead of 'Chapters' it reads 'Assignment Sets' on the dropdown. The text in the dropdown now reads 'Introduction to Open Access - workbook (the title) has the following Assignment Sets:'. It then goes on to list these.](../images/books-category-display.png)
+![An example of how changing the 'Chapter name' fields results in a change on the website. Instead of 'Chapters' it reads 'Assignment sets' on the drop-down header. The text in the drop-down menu now reads 'Introduction to Open Access - workbook (the title) has the following Assignment Sets:'. It then goes on to list these.](../images/books-category-display.png)
 
 > [!NOTE]
 > This field is case-sensitive. If you do not wish for these words to be
-> capitalised by default (and thus mid-sentence), you need to enter them
+> capitalized by default (and thus mid-sentence), you need to enter them
 > in lowercase. See the image above for an example of how this label
-> displays when it is capitalised. Janeway will automatically capitalise
+> displays when it is capitalized. Janeway will automatically capitalize
 > the words when they appear at the start of a sentence.
 
 ## Adding a new book
 
 New monographs are added by clicking **Add new book**, which is
-positioned rightmost in the topbar of the main dashboard.
+positioned rightmost in the top bar of the main dashboard.
 
 ![The 'Add a new book' page. On the left, the book details can be filled into various text boxes. On the right are sections for 'Contributors', 'Formats' and 'Chapters'. These are currently blocked, which is indicated for each of them with a red bar and the text “Save book before adding contributors/formats/chapters”.](../images/books-addbook-dashboard.png)
 
@@ -223,14 +223,14 @@ This page contains the following fields:
   The title field is where you specify the format. This will be
   displayed on the website as 'Download \[title\]' (see image
   below). This field is case-sensitive, so you may wish to be
-  consistent with capitalisation. This is a required field.
+  consistent with capitalization. This is a required field.
 
 - Sequence  
   The sequence field will determine in what order the respective
   **Read** and **Download** options will be displayed. This is useful
   to ensure consistency in order of the options across books.
 
-When an .ePub is uploaded, Janeway will generate a **Read this book**
+When an EPUB is uploaded, Janeway will generate a **Read this book**
 option on the book page. This allows users to read the book using an
 online reader, without requiring a download. This can be disabled on
 request.
@@ -247,7 +247,7 @@ filename in its reader toolbar, as displayed in the image below.
 ![The toolbar of a PDF reader in a web browser.](../images/books-final-manuscript.png)
 
 > [!NOTE]
-> **Read this book** will always follow the ePub download option and **Buy
+> **Read this book** will always follow the EPUB download option and **Buy
 > this book** will always be the last one in the sequence.
 
 ### Chapters
@@ -308,7 +308,7 @@ This page contains the following fields:
 You can import the metadata for multiple monographs into Janeway at once
 using the **Import books** option. This is commonly used for migrations.
 
-Metadata can be imported using a .csv file encoded in UTF-8 [^1] with
+Metadata can be imported using a CSV file encoded in UTF-8 [^1] with
 certain headers. An example import with pre-prepared headers is coming soon.
 
 These headers are:
@@ -331,13 +331,13 @@ These headers are:
 Books import headers
 
 > [!WARNING]
-> Due to a bug, UTF-8 does not seem to be properly recognised when specific browser-editor combinations are used. If the file is not properly read upon upload, you may also wish to try a regular .csv file (not UTF-8 encoded). If you still encounter an error, contact Support.
+> Due to a bug, UTF-8 does not seem to be properly recognized when specific browser-editor combinations are used. If the file is not properly read upon upload, you may also wish to try a regular CSV file (not UTF-8 encoded). If you still encounter an error, contact Support.
 
 Once the import file has successfully been uploaded, the imported books
 will show on the main dashboard. You can now click on these to upload
 the files themselves and to make any further edits.
 
-[^1]: Using a character encoding other than UTF-8 can cause bugs during imports or updates. See “[What is character encoding?](https://www.w3.org/International/questions/qa-what-is-encoding)” These apps save .csvs with UTF-8 by default: OpenRefine, LibreOffice, Google Sheets, and Apple Numbers. However! If you use Microsoft Excel, keep in mind some versions don't automatically create .csv files with UTF-8 character encoding. This may cause punctuation and special characters to be garbled on import. So, when saving, look for the '.csv (UTF-8)' option in the drop-down box.
+[^1]: Using a character encoding other than UTF-8 can cause bugs during imports or updates. See “[What is character encoding?](https://www.w3.org/International/questions/qa-what-is-encoding)” These apps save CSVs with UTF-8 by default: OpenRefine, LibreOffice, Google Sheets, and Apple Numbers. However, if you use Microsoft Excel, keep in mind some versions don't automatically create CSVs files with UTF-8 character encoding. This may cause punctuation and special characters to be garbled on import. So, when saving, look for the '.csv (UTF-8)' option in the drop-down box.
 
 [^2]: Required due to a bug.
 
@@ -378,4 +378,4 @@ title, views and downloads.
 > [!NOTE]
 > The total views and downloads in this report may differ slightly from
 > the amounts listed in the monthly report discussed above. This is due to
-> an issue with time zones and the cutoff points used for the calculation.
+> an issue with time zones and the cut-off points used for the calculation.

@@ -19,7 +19,7 @@ Change only **Comments to the editor**. Leave the article's other fields as they
 
 ## Add a workflow stage to an imported article
 
-Articles brought in with the imports plugin or the backcontent plugin don't go through the workflow. Their workflow bar, the blue bar at the top of the article's pages, will not include any stages before the one they were imported into (none if using the backcontent plugin). If you need to do work at one of those stages, you can add it to the bar.
+Articles brought in with the imports plugin or the back content plugin don't go through the workflow. Their workflow bar, the blue bar at the top of the article's pages, will not include any stages before the one they were imported into (none if using the back content plugin). If you need to do work at one of those stages, you can add it to the bar.
 
 For example, to generate an HTML galley for an imported article with Pandoc, add the **Typesetting** stage. You can then open the article's typesetting page and use Pandoc, without moving the article out of its current stage.
 
@@ -28,7 +28,7 @@ For example, to generate an HTML galley for an imported article with Pandoc, add
 3. Find the article in question, by searching for the title or article ID.
 
    > [!TIP]
-   > You can use the _Is import_ filter on the right-hand side to narrow the list, if the article you are looking for has entered Janeway using the import or backcontent plugin.
+   > You can use the _Is import_ filter on the right-hand side to narrow the list, if the article you are looking for has entered Janeway using the import or back content plugin.
 
 4. Select the article and scroll down to **Workflow logs**
 5. Select **Add another workflow log**

@@ -2,7 +2,7 @@
 
 - Wordpress (active)
   - [GitHub repository](https://github.com/openlibhums/imports)
-  - This tool allows you to import posts from a Wordpress site into a Janeway journal's news system. See [WordPress imports](./imports-wordpress.md).
+  - This tool allows you to import posts from a WordPress site into a Janeway journal's news system. See [WordPress imports](./imports-wordpress.md).
 - JATS (active)
   - [GitHub repository](https://github.com/openlibhums/imports)
   - See [JATS import documentation](./imports-jats.md)
@@ -12,12 +12,12 @@
 - OJS export
   - [GitHub repository](https://github.com/openlibhums/ojs-janeway)
   - An OJS plugin for exporting data for ingest into Janeway, in a custom JSON format.
-- ePrints (active)
+- EPrints (active)
   - [GitHub repository](https://github.com/openlibhums/eprints)
-  - This is a plugin for importing ePrints articles into Janeway.
-- BePress (active)
+  - This is a plugin for importing EPrints articles into Janeway.
+- Bepress (active)
   - [GitHub repository](https://github.com/openlibhums/bepress)
-  - This plugin allows you to import an export of a bepress Digital Commons publication into a Janeway instance.
+  - This plugin allows you to import an export of a Bepress Digital Commons publication into a Janeway instance.
 - Ingenta (active)
   - [GitHub repository](https://github.com/openlibhums/ingenta)
   - This is a plugin for ingesting back content from the Ingenta platform into Janeway It requires an SGML dump from the publication to be migrated.

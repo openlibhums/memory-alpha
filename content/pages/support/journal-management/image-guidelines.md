@@ -1,6 +1,6 @@
 # Image guidelines
 
-This section describes the different images that can be uploaded in Janeway to customise the look and feel of your journal, as well as the recommended sizes and aspect ratios.
+This section describes the different images that can be uploaded in Janeway to customize the look and feel of your journal, as well as the recommended sizes and aspect ratios.
 
 ## Recommended sizes at a glance
 
@@ -26,13 +26,13 @@ The maximum height of the image is 90px, but the width is not limited, making it
 SVG format is ideal so that the logo stays sharp at any size. PNG is the next best format.
 
 > [!TIP]
-> Ensure accessible color contrast in your logo between the color used for text and the color behind them. The contrast ratio should be at least 4.5:1.
+> Ensure accessible colour contrast in your logo between the colour used for text and the colour behind them. The contrast ratio should be at least 4.5:1.
 
 > [!TIP]
 > Avoid small text or detail in your logo, as it may be difficult to read when the logo is displayed at 90px high.
 
 > [!WARNING]
-> In the Material theme, the navigation buttons and the header image are rendered within the same line, competing for space. If a very wide image is combined with a large number of navigation items, the two may overlap on narrow screens. If your journal has a large number of navigation links (5 or more), it is recommended to use a dropdown menu grouping similar items.
+> In the Material theme, the navigation buttons and the header image are rendered within the same line, competing for space. If a very wide image is combined with a large number of navigation items, the two may overlap on narrow screens. If your journal has a large number of navigation links (5 or more), it is recommended to use a drop-down menu grouping similar items.
 
 ## Press override image
 
@@ -51,7 +51,7 @@ Cover images are used for issue covers, as displayed on the **Issues** page. The
 We recommend an A5 size and aspect ratio for cover images. This translates to pixel dimensions of 742px by 1050px.
 
 > [!TIP]
-> Ensure accessible color contrast between text and backgrounds within cover images. The contrast ratio should be at least 4.5:1.
+> Ensure accessible colour contrast between text and backgrounds within cover images. The contrast ratio should be at least 4.5:1.
 
 ## Large image
 
@@ -84,7 +84,7 @@ These images should be roughly square. Dimensions of 432px by 432px are recommen
 
 ## Favicon
 
-This favorite icon or favicon appears in the browser tab alongside the name of the journal website, as well as in search results, browser bookmarks, and other places.
+This favourite icon or favicon appears in the browser tab alongside the name of the journal website, as well as in search results, browser bookmarks, and other places.
 
 We recommend using a square icon of up to 100px by 100px, as this should fit most use cases.
 

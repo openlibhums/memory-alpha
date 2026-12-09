@@ -12,7 +12,7 @@ If this is not the first round of review, you will need to open a new review rou
 
 After the appropriate files have been selected, you can add the reviewers. You do this by clicking **Add new reviewer**.
 
-!["The peer review page."](../images/workflow/editor-review-setup.png)
+![The peer review page.](../images/workflow/editor-review-setup.png)
 
 Now, you can either select a reviewer from the list presented to you, select an existing user who does not yet have the reviewer role (**Enrol existing user**) or invite a new reviewer who does not yet have an account (**Add new reviewer**).
 
@@ -21,7 +21,7 @@ Now, you can either select a reviewer from the list presented to you, select an 
 
 !["The add review assignment page, focussed on the select reviewer block."](../images/workflow/editor-review-add-reviewer.png)
 
-When assigning the reviewer, you can also select the review form, review type (open, single or double anonymous) and set the due date. You can set defaults for these in [review settings](../review/review-settings.md) to minimise the customisation needed here. Once you have selected a reviewer and are happy with the review settings, click **Add reviewer** at the bottom of the page to confirm. You will then be shown the outgoing email on the next page, which you can edit or select the option to skip sending this email.
+When assigning the reviewer, you can also select the review form, review type (open, single or double anonymous) and set the due date. You can set defaults for these in [review settings](../review/review-settings.md) to minimize the customization needed here. Once you have selected a reviewer and are happy with the review settings, click **Add reviewer** at the bottom of the page to confirm. You will then be shown the outgoing email on the next page, which you can edit or select the option to skip sending this email.
 
 Once the reviewer has been assigned, they can access the system to accept or decline the review, and (if accepted) do the review.
 
@@ -37,7 +37,7 @@ Once a review has been requested, you can do one of the following:
 
 - See the review by clicking on the **View** button (though no meaningful information will be available until the review is completed).
 
-Or by clicking on the ⏷ **dropdown** icon, the following options will also become available:
+Or by clicking on the ⏷ **drop-down** menu icon, the following options will also become available:
 
 - You can click **Reset** to return the review status to “Awaiting acknowledgement” if the reviewer mistakenly withdraws or declines the review.
 - Edit the review settings (due date, review type, review form).

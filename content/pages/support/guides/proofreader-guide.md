@@ -34,7 +34,7 @@ Janeway has a **Preview** button that opens a preview on a separate browser wind
 ![The Files for proofreading block, listing XML, PDF and HTML files. The View file and Download file links for the first file are highlighted.](../images/workflow/proofing-task.png)
 
 > [!NOTE]
-> It is unusual to see both XML and HTML files for proofing, as XML itself is a source from which HTML is generated (thus not requiring a separate HTML file). What filetypes are available will depend on your publisher.
+> It is unusual to see both XML and HTML files for proofing, as XML itself is a source from which HTML is generated (thus not requiring a separate HTML file). What file types are available will depend on your publisher.
 
 ### Annotated files upload
 

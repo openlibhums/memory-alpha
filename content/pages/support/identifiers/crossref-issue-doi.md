@@ -23,7 +23,7 @@ Here are a few examples of how the default pattern works:
 - A collection with ID `2` will be assigned the DOI:  
   `10.0001/abcd.collection.2`
 
-An auto-generated issue DOI can be edited afterward if needed, though this can cause problems if the DOI is already registered and the registration is not subsequently updated.
+An auto-generated issue DOI can be edited afterwards if needed, though this can cause problems if the DOI is already registered and the registration is not subsequently updated.
 
 > [!TIP]
 > Janeway never overwrites manually input DOIs, and what it sends for registration always matches the value you see in the DOI field.

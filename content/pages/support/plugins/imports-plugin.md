@@ -26,4 +26,4 @@ The Imports plugin contains several toolsets for getting content into and out of
 - [Article images import](./imports-article-images.md)
   - Metadata field reference
 - [JATS import](./imports-jats.md)
-- [Wordpress import](./imports-wordpress.md)
+- [WordPress import](./imports-wordpress.md)

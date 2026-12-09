@@ -14,13 +14,13 @@ This plugin supports the [Hypothes.is](https://web.hypothes.is/) annotator. It e
 
 This plugin imports previously published content into Janeway without going through the full workflow. This is similar to 'Quick submit' on OJS.
 
-## BePress migration
+## Bepress migration
 
-This plugin imports content from [BePress](https://bepress.com/) into Janeway. It is used for migrations between platforms.
+This plugin imports content from [Bepress](https://bepress.com/) into Janeway. It is used for migrations between platforms.
 
 ## Books / Multimedia
 
-This plugin enables the publication eBooks as well as other multimedia files such as music on Janeway. It includes access metrics and content can be organised in collections.
+This plugin enables the publication of eBooks as well as other multimedia files such as music on Janeway. It includes access metrics and content can be organized in collections.
 
 ## CLOCKSS
 
@@ -38,7 +38,7 @@ This plugin helps you manage supporter records for a diamond OA funding model. Y
 
 ## Custom CSS styling
 
-This plugin enables customisable CSS for the press website. You can add stylesheets for single journals, add them at press level or combine both. It also works with repositories.
+This plugin enables customizable CSS for the press website. You can add stylesheets for single journals, add them at press level or combine both. It also works with repositories.
 
 ## DataCite
 
@@ -52,9 +52,9 @@ This plugin sends metadata to the [Directory of Open Access Journals DOAJ](https
 
 More details on the [DOAJ plugin](doaj.md).
 
-## ePrints migration
+## EPrints migration
 
-This plugin imports content from [ePrints](https://www.eprints.org/uk/) into Janeway. It is used for migrations between platforms.
+This plugin imports content from [EPrints](https://www.eprints.org/uk/) into Janeway. It is used for migrations between platforms.
 
 ## Exports (Janeway integrator)
 
@@ -62,7 +62,7 @@ This plugin is used if Janeway is only used for part of the workflow. Most commo
 
 ## Imports
 
-This plugin can be used to import articles, metadata and editorial teams into Janeway. It can also export all of these as .csv files. Additionally, this can be used to batch edit metadata by exporting it, editing the .csv and reuploading it.
+This plugin can be used to import articles, metadata and editorial teams into Janeway. It can also export all of these as CSV files. Additionally, this can be used to batch edit metadata by exporting it, editing the CSV and reuploading it.
 
 ## Ingenta migration
 
@@ -127,4 +127,4 @@ This plugin imports content from [Open Journal Systems](https://openjournalsyste
 This plugin enables the Disqus discussion platform for journal. It is used to add a comment section feature.
 
 > [!NOTE]
-> DisQus is not GDPR compliant. If you require GDPR compliance, it is recommended to consider Hypothes.is instead.
+> Disqus is not GDPR compliant. If you require GDPR compliance, it is recommended to consider Hypothes.is instead.

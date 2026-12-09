@@ -22,7 +22,7 @@ This plugin produces a range of reports for analytics within Janeway. These repo
 
 ## Press report
 
-This report summarises the overall performance of the press, including analytics around the number of publications and usage data across journals. This report uses the dates specified in the filter when retrieving data.
+This report summarizes the overall performance of the press, including analytics around the number of publications and usage data across journals. This report uses the dates specified in the filter when retrieving data.
 
 > [!TIP]
 > If you wish to review statistics over a year, it is recommended to set the end date not on 31/12/yy but on 01/01/yy of the year following.

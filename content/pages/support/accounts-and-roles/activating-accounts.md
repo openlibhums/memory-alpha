@@ -29,7 +29,7 @@ The **Inactive users** page lists all inactive users across the press who have n
 Once you have identified an inactive account through either **Journal users** or **Inactive users**:
 
 1. Go to **Journal users** on the **Manager** interface.
-2. Find the user in question through the searchbox and/or filter by account activation status.
+2. Find the user in question through the search box and/or filter by account activation status.
    !["A screenshot of the search options for the user search. Including a text field and various filters."](../images/search-inactive.png)
 3. Click **Edit** for the appropriate user.
    ![A user's entry in the journal users list, showing their name, email, roles and an Inactive label. Under Actions, the Edit button is highlighted.](../images/edit-user.png)

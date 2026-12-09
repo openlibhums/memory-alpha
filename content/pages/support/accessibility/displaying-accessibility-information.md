@@ -33,7 +33,7 @@ Journal accessibility information may be entered through the **Journal manager**
 
 ## Tabular summary
 
-This table summarises the information already provided within this document.
+This table summarizes the information already provided within this document.
 
 | Custom press text | Press setting to allow journal text | Custom journal text | What is displayed                    |
 | ----------------- | ----------------------------------- | ------------------- | ------------------------------------ |

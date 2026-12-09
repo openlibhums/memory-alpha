@@ -130,7 +130,7 @@ Here is an example in JATS XML of an isolated bit of Arabic text in a
 document that is otherwise left-to-right:
 ![JATS XML in a code editor: a disp-quote containing a styled-content element, styled "text-align: right; display: block;", that wraps a line of Arabic text. The highlighted U+2067 character starts the line.](../../support/images/workflow/typesetting-arabic-rtl-jats-xml.png)
 
-Make sure you use a text editor that shows zero-width unicode
+Make sure you use a text editor that shows zero-width Unicode
 characters, like U-2067. The above screenshot is an XML file opened in
 VS Code.
 
@@ -139,7 +139,7 @@ Here is the rendered output:
 
 Notice the following about the code sample:
 
-1.  On each line, begin with the [RLI unicode character
+1.  On each line, begin with the [RLI Unicode character
     (U+2067)](https://www.unicode.org/reports/tr9/#Explicit_Directional_Isolates)
     at the beginning of the line to explicitly trigger right-to-left
     rendering for the remainder of the line, including symbols like
@@ -156,9 +156,9 @@ Notice the following about the code sample:
 3.  When working with long lines of text, make sure not to introduce
     arbitrary line breaks.
 
-### Center alignment
+### Centre alignment
 
-In some cases you might need to center-align text:
+In some cases you might need to centre-align text:
 
 <!-- prettier-ignore-start -->
 ```xml
@@ -171,4 +171,4 @@ In some cases you might need to center-align text:
 The output is:
 ![The rendered output: an introductory sentence, followed by an indented, centred quote.](../../support/images/workflow/typesetting-text-align-center.png)
 
-This is accomplished with the the [styled-content JATS element](https://jats.nlm.nih.gov/publishing/tag-library/1.3/element/styled-content.html) and a [style attribute](https://jats.nlm.nih.gov/publishing/tag-library/1.3/attribute/style.html) specifying CSS for center text alignment and block display.
+This is accomplished with the [styled-content JATS element](https://jats.nlm.nih.gov/publishing/tag-library/1.3/element/styled-content.html) and a [style attribute](https://jats.nlm.nih.gov/publishing/tag-library/1.3/attribute/style.html) specifying CSS for center text alignment and block display.

@@ -1,6 +1,6 @@
 # Submission notifications
 
-Janeway notifies both correspondence authors and editors when submissions are completed. It is possible to configure this by submission section (e.g. notifying book review editors only for submissions in the book review section) or by individual editors. If no editors are selected to receive submission notifications, all editors will receive notifications. This excludes section editors, as they will will receive no submission notifications if not manually assigned to relevant sections.
+Janeway notifies both correspondence authors and editors when submissions are completed. It is possible to configure this by submission section (e.g. notifying book review editors only for submissions in the book review section) or by individual editors. If no editors are selected to receive submission notifications, all editors will receive notifications. This excludes section editors, as they will receive no submission notifications if not manually assigned to relevant sections.
 
 ## Setting up general submission notifications
 
@@ -10,7 +10,7 @@ No editors are selected by default, so every editor is notified until you select
 
 ### Setting up submission notifications by section
 
-You can use sections (also referred to as article types) to notify editors responsible for specific types of content. For example, you could notify your book reviews editor only about submissions to the Book reviews section. To do this, you must first set up the submission sections. See [sections](../article-management/article-sections.md) for more information on these setting up. Once the required sections are setup, complete the following steps to set up editor notifcations for them:
+You can use sections (also referred to as article types) to notify editors responsible for specific types of content. For example, you could notify your book reviews editor only about submissions to the Book reviews section. To do this, you must first set up the submission sections. See [sections](../article-management/article-sections.md) for more information on these setting up. Once the required sections are set up, complete the following steps to set up editor notifcations for them:
 
 1. If not already open, open the **Sections (article types)** page from the manager dashboard.
 2. Click **Edit** next to the section.

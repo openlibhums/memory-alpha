@@ -38,7 +38,7 @@ Articles usually have a DOI (Digital Object Identifier) automatically assigned a
 
 DOI links should redirect to the article, without intermediate steps. To ensure the redirect is working properly, you can check the number of "hops" shown in the bulleted list. There should be no more than two. See the image below for example.
 
-![The DOI data popup for an article, showing the DOI, the address it resolves to, its status and two hops: the doi.org link and the article page.](../images/workflow/prepub_doi.png)
+![The DOI data dialog for an article, showing the DOI, the address it resolves to, its status and two hops: the doi.org link and the article page.](../images/workflow/prepub_doi.png)
 
 If the DOI has more than two hops, or you see something else, you need to look more closely at the DOI's details. Select **Edit** and check the **Status** column for an indication of what to do next. See [Interpreting DOI status](../identifiers/crossref-article-doi.md#interpreting-registration-status) for more information.
 Check the **Mark as complete** box to move on to the next step.
@@ -65,7 +65,7 @@ Check the **Mark as complete** box to move on to the next step.
 
 ## Select the article image
 
-Upload an image (JPG, PNG or GIF formats are accepted; do not use PDFs) in the pop-up window. Rectangular or landscape images work best, as this image will usually sit at the top of an article.
+Upload an image (JPG, PNG or GIF formats are accepted; do not use PDFs) in the dialog window. Rectangular or landscape images work best, as this image will usually sit at the top of an article.
 
 You can also set an article thumbnail through the **Article image manager**, which is accessible through the Manager dashboard or the Article archive page. More information on managing article images and their recommended dimensions is [available here](../article-management/article-images.md).
 
@@ -79,7 +79,7 @@ Check the **Mark as complete** box to move on to the next step.
 The last step before publishing the article is setting the publication notifications. This is an optional step that allows you to notify authors, co-authors, section editors or others of publication. You can add people in either the CC or BCC fields.
 You can also amend the subject line, email body, and add attachments.
 
-The dates/times you see in the email correspond to the timezone set in your user profile or the default timezone (UTC) if none has been set.
+The dates/times you see in the email correspond to the time zone set in your user profile or the default time zone (UTC) if none has been set.
 
 Check the **Mark as complete** box to move on to the next step.
 

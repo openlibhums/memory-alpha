@@ -48,9 +48,9 @@ All three of these will need to be approved by one of the repository managers, c
 You will be able to read the submission requirements by clicking **Review submission requirements** at the bottom of the page after selecting any of these options.
 
 > [!NOTE]
-> Clicking **Upload new version** in the **Pending updates** section will open the same pop-up with these three options.
+> Clicking **Upload new version** in the **Pending updates** section will open the same dialog window with these three options.
 
-You can also download any previously (approved and unapproved) manuscript files in the Files section, by clicking the <!-- ../../support/images/download-icon.png --> **Download** icon.
+You can also download any previously (approved and unapproved) manuscript files in the **Files** section, by clicking the <!-- ../../support/images/download-icon.png --> **Download** icon.
 
 ### Supplementary files
 

@@ -24,7 +24,7 @@ This page lists the guides for using Janeway. Guides are grouped by theme and wh
   - [Creating an account](../guides/creating-an-account-on-janeway.md) - how to register an account on Janeway.
   - [Navigating Janeway](../guides/navigating-janeway.md) - how to navigate the various parts of a Janeway website.
 - [Setting up a journal](../guides/journal-setup.md) - creating a journal, configuring it and opening it for submissions.
-<!-- - [Journal design (_in progress_)](../guides/journal-design.md) This needs to be finalised post 1.9 for Clarity-->
+- [Journal design (_in progress_)](../guides/journal-design.md) - how to style your journal.
 - [Metadata on Janeway](../guides/metadata-on-janeway.md) - a guide to metadata fields and how author, issue and article metadata are managed.
 
 ## Repositories

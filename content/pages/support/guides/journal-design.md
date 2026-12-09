@@ -74,7 +74,7 @@ For recommended sizes and more information on where each image appears, see [Ima
 
 On the **Home page** settings page, you can choose what features appear on the journal homepage and in what order. Features include a carousel, the current issue, featured articles, popular articles and news.
 
-For each feature and its options, see [Homepage customisation](../journal-management/homepage-customisation.md). For the carousel, see [Carousel configuration](../journal-management/carousel.md).
+For each feature and its options, see [Homepage customization](../journal-management/homepage-customization.md). For the carousel, see [Carousel configuration](../journal-management/carousel.md).
 
 ## Seting up navigation and the footer
 

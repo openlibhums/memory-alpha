@@ -37,7 +37,7 @@ If you need a role you do not have yet to access a task (copyeditor, section edi
 
 ## Set up your profile
 
-Your profile holds details such as your name, email address, affiliation, ORCID iD, review interests and timezone. To update it, see [Editing your account](./creating-an-account-on-janeway.md#editing-your-account).
+Your profile holds details such as your name, email address, affiliation, ORCID iD, review interests and time zone. To update it, see [Editing your account](./creating-an-account-on-janeway.md#editing-your-account).
 
 ## Other guides
 
@@ -48,4 +48,4 @@ Your profile holds details such as your name, email address, affiliation, ORCID 
 - [Setting up your journal](./journal-setup.md)  
    Create and configure a new journal, from general settings to opening submissions.
 - [Janeway guides](./index.md)  
-   See every workflow and setup guide in one list.
+   See every workflow and set-up guide in one list.

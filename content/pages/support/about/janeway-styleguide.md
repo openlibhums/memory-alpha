@@ -12,7 +12,7 @@
  <summary>About this guide </summary>
 
 - This style guide is adapted from the [Google style guide](https://developers.google.com/style) (which is available under a CC-BY 4.0 licence) and has been adjusted to meet Janeway’s requirements. It will also follow Google’s structure. This document is **NOT** intended to cover all issues. It currently contains summaries for ease of access while we adopt the guide, and additions, exceptions, and deviations from the Google guide. In the long term, it will serve solely to outline exceptions, deviations, additions, etc. from the Google guide. (Hopefully, there will not be many)
-- This style guide **_does not_** follow OLH or OLHJ style - this is as it a) will have different requirements than OLH(J), b) will make this style guide easier to customise and maintain.
+- This style guide **_does not_** follow OLH or OLHJ style - this is as it a) will have different requirements than OLH(J), b) will make this style guide easier to customize and maintain.
 - This guide uses UK English.
 - This guide uses the [Chicago style (17th edition)](https://www.chicagomanualofstyle.org/book/ed17/frontmatter/toc.html) for citations and referencing (see also [Purdue's Online Writing Lab's guidance for Chicago 17th](https://owl.purdue.edu/owl/research_and_citation/chicago_manual_17th_edition/cmos_formatting_and_style_guide/chicago_manual_of_style_17th_edition.html)).
 
@@ -54,10 +54,10 @@ Other resources that may be helpful (especially when adding to / modifying this 
 
 ## Quick reference
 
-This section provides a brief overview of the content of the Google styleguide, not all sections and issues are covered here. If an issue is not described below, it is likely covered within [the full guide](https://developers.google.com/style/).
+This section provides a brief overview of the content of the Google style guide, not all sections and issues are covered here. If an issue is not described below, it is likely covered within [the full guide](https://developers.google.com/style/).
 
 > [!NOTE]
-> In terms of direct guidance, this document contains summaries and quick overviews. Additional detail and guidance on issues not covered or summarised in this guide are available in the full Google guide.
+> In terms of direct guidance, this document contains summaries and quick overviews. Additional detail and guidance on issues not covered or summarized in this guide are available in the full Google guide.
 
 ### Tone and content
 
@@ -79,9 +79,9 @@ See: [Timeless documentation ](https://developers.google.com/style/timeless-docu
 - Put conditions before instructions, not after.
 - Use [prescriptive documentation](https://developers.google.com/style/prescriptive-documentation) standards. To indicate required or optional user actions or process outcomes, select an appropriate auxiliary verb — for example, _must_, _can_, or _might_. Generally, avoid the word _should_.
 
-### Formatting, punctuation, and organisation
+### Formatting, punctuation, and organization
 
-- Use sentence case for all headings: capitalise the first word, but do not use a period at the end.
+- Use sentence case for all headings: capitalize the first word, but do not use a period at the end.
 - Use serial commas.
 - [Numbers guidance](https://developers.google.com/style/numbers)
 - Use numbered lists for sequences.
@@ -91,16 +91,16 @@ See: [Timeless documentation ](https://developers.google.com/style/timeless-docu
 - Put UI elements in bold.
 - [UI elements and interaction guide](https://developers.google.com/style/ui-elements)
 
-### Capitalisation
+### Capitalization
 
-See: [Capitalisation](https://developers.google.com/style/capitalization)
+See: [Capitalization](https://developers.google.com/style/capitalization)
 
 Divert from Google:
 
-- Use standard capitalisation rules for **UK English.**
+- Use standard capitalization rules for **UK English.**
 
 Janeway-specific guidance:
-Only capitalise Janeway roles when referring to a button / UI element or when explicitly referring to the role. Do not capitalise Janeway roles when referring to people.
+Only capitalize Janeway roles when referring to a button / UI element or when explicitly referring to the role. Do not capitalize Janeway roles when referring to people.
 
 For example:
 
@@ -138,7 +138,7 @@ See: [Write accessible documentation](https://developers.google.com/style/access
 #### Tables
 
 - Avoid tables where possible.
-- Introduce tables in the text preceding the table because not all screen readers preannounce tables.
+- Introduce tables in the text preceding the table because not all screen readers pre-announce tables.
 
 #### Buttons
 

@@ -73,7 +73,7 @@ The sections of this form are:
    You can upload your review here if you prefer to complete it offline (e.g. by writing down your feedback in a Word document). This section may be disabled, in which case, it will not appear.
 
 - **Review form**  
-   This is where you will complete your review. The form may consist of a single text box or be composed of multiple boxes, which can include checkboxes and dropdowns. This will depend on the individual journal, but each part will be accompanied by text that explains what they are looking for.
+   This is where you will complete your review. The form may consist of a single text box or be composed of multiple boxes, which can include checkboxes and drop-down lists. This will depend on the individual journal, but each part will be accompanied by text that explains what they are looking for.
 
 - **Your recommendation**  
    This will be divided into two subsections: **Decision** and **Comments for the editor**.

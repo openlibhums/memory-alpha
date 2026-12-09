@@ -15,9 +15,9 @@ When editing an email template, you will see:
 
 - The default version of the email at the top of the page.
 
-- A rich-text editor below, where you can create a customised version for your journal.
+- A rich-text editor below, where you can create a customized version for your journal.
 
-If your journal has not previously customised a template, the rich-text editor will appear blank.
+If your journal has not previously customized a template, the rich-text editor will appear blank.
 
 To get started, copy the default version into the rich-text box and edit it.
 

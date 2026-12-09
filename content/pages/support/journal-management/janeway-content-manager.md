@@ -6,7 +6,7 @@ The **Content manager** provides access to Janeway's built-in content management
 
 ## Add a new page
 
-To add a new page to your journal website, click **+ Add new page** and fill in the fields as detailed in their helptexts.
+To add a new page to your journal website, click **+ Add new page** and fill in the fields as detailed in their help texts.
 
 For information on embedding media files within a page, see [Media files](./media-files.md).
 

@@ -103,7 +103,7 @@ Reviewers complete a form that will contain the following information:
 
 - **Comments**: the text of their review.
 - **Recommendation**: chosen from the repository's active recommendations. See [Repository settings](./repository-settings.md#recommendations).
-- **Comment anonymously**: this wil determine whether their comment is shown with or without their name.
+- **Comment anonymously**: this will determine whether their comment is shown with or without their name.
 
 ### Publishing reviews
 
