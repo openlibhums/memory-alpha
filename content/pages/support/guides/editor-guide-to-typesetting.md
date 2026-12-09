@@ -10,7 +10,7 @@ This stage covers typesetting and proofreading of typeset files. This guide will
   - [Working with an external typesetter.](#working-with-a-typesetter)
 - [An overview of the proofing workflow.](#proofing)
 - [Information on managing typeset files.](#managing-typesetting-files)
-- [Managing image and figure files.](#image-and-figure-files).
+- [Managing image and figure files](#image-and-figure-files).
 
 ## The typesetting stage
 
@@ -23,13 +23,13 @@ After selecting an article, you will be taken to the typesetting page. This page
 
   ![The typesetting page.](../images/workflow/editor-typesetting-rounds.png)
 
-- Under this, there is **Files for typesetting** where files used in typesetting are listed - this includes manuscript files, images and any pre-existing galleys.
+- Under this, there is **Files for typesetting**, where files used in typesetting are listed - this includes manuscript files, images and any pre-existing galleys.
 
 - This is followed by **Galleys**, which lists typeset files (galleys) which will become available to readers.
 
   !["The files for typesetting and current galleys blocks."](../images/workflow/editor-typesetting-files-blocks.png)
 
-- Finally, **Optional files** contains the supplementary files (data files, appendices, etc.) and (if using) source files (intermediate files used by typesetters, e.g. Adobe InDesign files).
+- Finally, **Optional files** contains the supplementary files (data files, appendices, etc.) and (if used) source files (intermediate files used by typesetters, e.g. Adobe InDesign files).
 
 - The **Actions** block, where you can start new rounds or complete typesetting, is on the right-hand side - similar to the peer review and copyediting stages.
 
@@ -76,7 +76,7 @@ When uploading an HTML or XML file with images, they must be uploaded separately
 
 ## Generating typeset files with Janeway (workflow)
 
-Janeway also offers the option to convert manuscript files using the [Pandoc plugin](https://github.com/BirkbeckCTP/pandoc), which can generate HTML galleys from a MS Word document. For a full guide on how to manage typesetting with Pandoc, see [Typesetting with Pandoc](./editor-guide-to-typesetting-with-pandoc.md).
+Janeway also offers the option to convert manuscript files using the [Pandoc plugin](https://github.com/BirkbeckCTP/pandoc), which can generate HTML galleys from a Microsoft Word document. For a full guide on how to manage typesetting with Pandoc, see [Typesetting with Pandoc](./editor-guide-to-typesetting-with-pandoc.md).
 
 If you are interested in using the Pandoc plugin, contact your System administrator.
 
@@ -117,7 +117,7 @@ Once the typesetter has completed their task, you will receive an email notifica
 You can now review the typesetting task and select one of the following three options:
 
 - **Request corrections**  
-  If you notice a problem with the typeset files straight away, you can request corrections to the typesetter. See [Requesting corrections](#requesting-corrections).
+  If you notice a problem with the typeset files straight away, you can request corrections from the typesetter. See [Requesting corrections](#requesting-corrections).
 - **Proofing required**  
   Accept the typeset files and record the decision to send the files for proofing.
 - **Accept**  
@@ -151,13 +151,13 @@ All files listed under **Current galleys** will be made available to proofreader
 
 After completing this, you can optionally email the proofreader with information about their task.
 
-Proofing assignments can still be edited before the proofreader accepts them, in case you have assigned the wrong file or set the wrong date. You will have the option to edit it using the **Actions** drop-down. You can change the galleys, the due date and the note to the proofreader. There is also a **Delete** button that will completely remove the assignment, though information is retained in Janeway's logs.
+Proofing assignments can still be edited before the proofreader accepts them, in case you have assigned the wrong file or set the wrong date. You can edit them using the **Actions** drop-down menu. You can change the galleys, the due date and the note to the proofreader. There is also a **Delete** button that will completely remove the assignment, though information is retained in Janeway's logs.
 
 ### Reviewing a proofing task
 
 Once proofreaders have finished their task, you can review their feedback and any uploaded annotated documents by clicking **Manage** on the proofreader assignment.
 
-The review page will list the galleys that have been proofed and displays the proofreader's feedback. If the proofreader uploaded an annotated document, you can also view it on this page.
+The review page lists the galleys that have been proofed and displays the proofreader's feedback. If the proofreader uploaded an annotated document, you can also view it on this page.
 
 If no further corrections are needed, you can click **Complete typesetting** under **Actions** to finish typesetting and move the article to prepublication.
 
@@ -200,7 +200,7 @@ For each missing image file, Janeway will present you with a block where you can
 ![The Image files page, with the Image upload-block highlighted.](../images/workflow/editor-typesetting-imagefiles-image.png)
 
 > [!TIP]
-> For typeset files with a large number of images, you can also create a ZIP file containing all the images and upload it using the ZIP uploader. Janeway will match the images against the tags in the typeset files. Ensure the image names and file types are an exact match those in the typeset file.
+> For typeset files with a large number of images, you can also create a ZIP file containing all the images and upload it using the ZIP uploader. Janeway will match the images against the tags in the typeset files. Make sure the image names and file types exactly match those in the typeset file.
 >
 > ![The Image files block for a typeset file, listing uploaded figure images. The Upload zip file-section, with a link to the Zip uploader, is highlighted.](../images/workflow/editor-typesetting-imagefiles-zipfile.png)
 
@@ -213,14 +213,14 @@ The following information is aimed at advanced users, comfortable with CSS / XSL
 If a given article requires special styling, you can upload a CSS file alongside it and Janeway will output it on the article page.
 
 > [!WARNING]
-> The CSS uploaded here must only target elements inside the \<article\> block, otherwise it could break general styling of the site.
+> The CSS uploaded here must only target elements inside the \<article\> block. Otherwise it could break general styling of the site.
 
 ### XSL file
 
-Janeway's XSL Transformation process uses a version-controlled XSL (Extensible Stylesheet Language) file. When you upload a JATS XML file to Janeway it marks the file as using the current XSL file. This means that when changes are made to the XSL file it will only affect future files uploaded and not any back content.
+Janeway's XSL Transformation process uses a version-controlled XSL (Extensible Stylesheet Language) file. When you upload a JATS XML file to Janeway it marks the file as using the current XSL file. This means that when changes to the XSL file only affect future files uploaded and not any back content.
 
 > [!WARNING]
-> Changing an XML file's XSL may cause it to render differently. It is only recommended that you do this _before_ sending it for proofreading.
+> Changing an XML file's XSL may cause it to render differently. Only do this _before_ sending the file for proofreading.
 
 ## Typesetting guidelines setting
 

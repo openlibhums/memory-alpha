@@ -16,7 +16,7 @@ For each section, you can provide the following information and settings:
   This determines the pluralized name for the section, e.g. 'article' and 'articles'.
 
 - Number of reviewers
-  This determines the number of reviewers generally required for this article type. It can be set to 0 for editorials and other non-peer reviewed content.
+  This determines the number of reviewers generally required for this article type. It can be set to 0 for editorials and other non-peer-reviewed content.
 
 - Is filterable
   This determines whether this section appears as a filter option on the All articles list.

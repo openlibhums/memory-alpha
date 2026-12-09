@@ -4,7 +4,7 @@ The email templates system allows you to view, search and edit the email templat
 
 ![The email templates block highlighted on the manager dashboard](../images/manager-email-templates.png)
 
-Each email template has access to a specific set of objects (such as an article, review assignment or journal). Because this varies by template, there is no documentation for every possible option. However, more information can be found on the [Email variables](./email-template-variables.md) page and template examples are available as well. If you are uncertain about how to update an email template or uncomfortable, you can reach out to your system administrator or Janeway support.
+Each email template has access to a specific set of objects (such as an article, review assignment or journal). Because this varies by template, there is no documentation for every possible option. However, more information can be found on the [Email variables](./email-template-variables.md) page and template examples are available as well. If you are uncertain about how to update an email template or uncomfortable doing so, you can reach out to your system administrator or Janeway support.
 
 ## Editing templates
 

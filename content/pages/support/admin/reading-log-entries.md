@@ -13,7 +13,7 @@ Use the admin area for entries the back office doesn't show, such as:
 
 - Publication notifications.
 - When someone started and stopped controlling another user's account.
-- To find messages sent to the journal through the contact form.
+- Messages sent to the journal through the contact form.
 
 ## Finding log entries
 
@@ -42,7 +42,7 @@ Use the admin area for entries the back office doesn't show, such as:
 | Authentication           | A failed log-in attempt.                                                                                                              |
 | Error                    | A problem Janeway recorded, such as a missing file. These are **not** server error logs, contact your system administrator for these. |
 
-Plugins can add their own types, the **By types** filter lists every type found in your log.
+Plugins can add their own types. The **By types** filter lists every type found in your log.
 
 ## Understanding an entry
 

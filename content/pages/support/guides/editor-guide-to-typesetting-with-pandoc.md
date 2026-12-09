@@ -26,6 +26,6 @@ If needed, you can also edit galleys on Janeway. If it is installed on your jour
 On the file editor, you can find a table with all HTML and XML galleys in your journal - both published and unpublished. HTML galleys can be edited in either a rich-text editor or plain text editor. XML galleys can only be edited in a plain text editor (Pandoc will not generate XML files - so if you are using Pandoc exclusively, you will not see any XML files). To edit a galley file, you can click **Edit**.
 
 > [!NOTE]
-> A rich text editor will display content as it will appear on the page (Like Microsoft Word or Google Drive). A plain text editor will display the code, rather than how the content will appear on the page.
+> A rich text editor will display content as it will appear on the page (like Microsoft Word or Google Docs). A plain text editor will display the code, rather than how the content will appear on the page.
 
 You can now edit the galley and save it. Changes made through this editor cannot be undone once you have saved the galley. If you are making changes to an already published article, the changes will be visible to readers once you have saved the galley. Missing images must not be uploaded through this editor, but through the [**Image manager**](./editor-guide-to-typesetting.md#image-and-figure-files) within the typesetting interface.

@@ -14,7 +14,7 @@ There are multiple ways to submit a journal article on Janeway.
 
 If you do not have an account yet:
 
-First, begin from the **Submission** page on the main site. For more about accounts, see [Creating an account on Janeway](./creating-an-account-on-janeway.md). If the submission page is not visible on a journal website, they may not be accepting submissions at this time.
+First, begin from the **Submission** page on the main site. For more about accounts, see [Creating an account on Janeway](./creating-an-account-on-janeway.md). If the submission page is not visible on a journal website, the journal may not be accepting submissions at this time.
 
 ![An example submissions page. The submissions button on the page and the navbar items for Start a submission and Submissions are highlighted.](../images/workflow/author-submission-webpage.png)
 
@@ -52,7 +52,7 @@ The first page of the submission process is the author agreement. Depending on h
    If you have any competing interests that the editors should take into account when examining your paper, this is where you will need to disclose them.
 
 > [!NOTE]
-> Note that a "Voluntary Author Contribution" and "Article Processing Charge" are different. The former is entirely optional and not required for publication in a journal. For more information about publication fees, visit the relevant journal's policy page(s) or contact its editorial team.
+> Note that a "Voluntary Author Contribution" and an "Article Processing Charge" are different. The former is entirely optional and not required for publication in a journal. For more information about publication fees, visit the relevant journal's policy page(s) or contact its editorial team.
 
 If they have been enabled, the publication fees, submission checklist and copyright notice fields will be required. This means that you _must_ select the checkboxes in order to complete a submission. If you have any issues with any of the clauses, it is best to contact the editor(s) before you submit your work.
 
@@ -102,18 +102,18 @@ To add more authors to a submission, you can either search the journal's author 
 
 !["The page where someone can manually add an author to the submission and enter their details."](../images/workflow/author-submission-author-manual.png)
 
-This will not create a new account for the additional author(s), it will only create an author record with no account attached. If they wish to login and check the article's progress, they can create an account with the same email address that was used on the author record (submission). Either the submitting author or an editor can then link the account to the author record.
+This will not create a new account for the additional author(s). It will only create an author record with no account attached. If they wish to log in and check the article's progress, they can create an account with the same email address that was used on the author record (submission). Either the submitting author or an editor can then link the account to the author record.
 
-If the search of the journal's author list or ORCID search are successful, author details will be added automatically. You can still make edits, by clicking on **Edit author details**. When an author already has an account with the journal or another journal under the press, this submission will be linked to their existing record.
+If the search of the journal's author list or ORCID search is successful, author details will be added automatically. You can still make edits by clicking on **Edit author details**. When an author already has an account with the journal or another journal under the press, this submission will be linked to their existing record.
 
 The correspondence author, sometimes called the corresponding author, is the author the journal contacts about the submission. To change the correspondence author, another author with a pre-existing (confirmed) account needs to be added. If no other co-authors have an account, the submitting author is required to remain the correspondence author.
 
 > [!NOTE]
 > The correspondence author does not necessarily have to be the primary author. The correspondence author can also be changed after submission.
 
-Janeway uses [Research Organization Registry (ROR)](https://ror.org/) to manage affiliation data. You can add author affiliation by clicking **Edit author details** and scrolling down to **Affiliations**. From here, you can add, remove and edit affiliations. If an author ORCID has been provided, their affiliation will be added automatically from their ORCID. You can still edit this, if it is incorrect.
+Janeway uses [Research Organization Registry (ROR)](https://ror.org/) to manage affiliation data. You can add an author's affiliation by clicking **Edit author details** and scrolling down to **Affiliations**. From here, you can add, remove and edit affiliations. If an author's ORCID has been provided, their affiliation will be added automatically from their ORCID. You can still edit this if it is incorrect.
 
-!["An example author on a submission, with the button to edit author details highlighted."](../images/workflow/author-submission-edit-details.png)
+![An example author on a submission, with the button to edit author details highlighted.](../images/workflow/author-submission-edit-details.png)
 
 To remove an author you added by mistake, select **Remove author** next to their name, then confirm.
 
@@ -125,7 +125,7 @@ On the **Article files** page, you can upload your manuscript and any supplement
 
 Even if they have already been inserted into the manuscript file, you need to add any figures, diagrams, images, or other additional data separately under **Figures and data files**.
 
-![The Article Files page.](../images/workflow/author-article-files.png)
+![The Article files page.](../images/workflow/author-article-files.png)
 
 To add a file, click the **Upload** button under either **Manuscript file** or **Figures and data files**, and a dialog window will appear. You can select the file from here using the **Choose file** button.
 
@@ -135,7 +135,7 @@ While you can add only one manuscript file, multiple figures and/or data files c
 
 ### Funding
 
-You will then be asked to supply information about any relevant funding. You can search for your funding source using the **Search for funder** function or add them manually. When adding a funder, you will be given the option to provide an optional Funder DOI and Grant ID.
+You will then be asked to supply information about any relevant funding. You can search for your funding source using the **Search for funder** function or add it manually. When adding a funder, you will be given the option to provide an optional Funder DOI and Grant ID.
 
 !["The funding information page."](../images/workflow/author-funding.png)
 !["The funder ID block, with example information."](../images/workflow/author-add-funder.png)
@@ -144,7 +144,7 @@ If you do not have any funders to add, you can skip this page by clicking **Save
 
 ### Review
 
-The **Review** page displays a run-down of the article you've submitted, metadata, files and authors. From here, you can click **Complete** to submit or jump back to other stages to make changes. Once you have finalized your submission, you cannot make any changes until editors request revisions (if applicable).
+The **Review** page displays a summary of your submission: its metadata, files and authors. From here, you can click **Complete** to submit or jump back to other stages to make changes. Once you have finalized your submission, you cannot make any changes until editors request revisions (if applicable).
 
 !["The submission confirmation page."](../images/workflow/author-submission-review.png)
 
@@ -162,7 +162,7 @@ When an editor requests revisions, there are two ways to start this process:
 
 1. Through the link in the email sent to you.
 2. Via the journal dashboard:
-   1. Login to the journal.
+   1. Log in to the journal.
    2. Go to the journal dashboard.
    3. Scroll down to **Submitted articles**.
    4. Click the **Revision request** button next to the article.
@@ -179,13 +179,13 @@ Once your article is accepted, it goes through copyediting and then proofing. Yo
 
 ### Copyediting
 
-Editors and authors are encouraged to undertake as many rounds of copyediting as is necessary to ensure that the text is ready to go into typesetting.
+Editors and authors are encouraged to undertake as many rounds of copyediting as are necessary to ensure that the text is ready to go into typesetting.
 
 When an editor requests an author revision following a copyedit, this can be accessed in the same way as revisions following peer review:
 
 1. Through the link in the email sent to you to access the file.
 2. Via the journal dashboard:
-   1. Login to the journal.
+   1. Log in to the journal.
    2. Go to the journal dashboard.
    3. Scroll down to **Submitted articles**.
    4. Click the **Copyediting review** button.
@@ -198,7 +198,7 @@ It is important that all stylistic changes are made at this stage. As many error
 
 The typesetters will then use this final manuscript to create the finished article, which will be sent back for checking in the form of typeset proofs.
 
-Typeset proofs are not an opportunity to make changes to the content or style of a manuscript: the file that goes into production is final. It is expected that only a handful (less than 10) of very minor changes are requested at the proofing stage, if any.
+Typeset proofs are not an opportunity to make changes to the content or style of a manuscript: the file that goes into production is final. It is expected that only a handful (fewer than 10) of very minor changes are requested at the proofing stage, if any.
 
 ### Completing a copyediting review as an author
 
@@ -233,7 +233,7 @@ For journals that publish content in multiple media formats (HTML, PDF, XML, etc
 Once you've previewed the files, you can provide feedback in two ways:
 
 - Fill in the **Notes** field.  
-   You can use this to add not just text, but also to paste in screenshots or other relevant images.
+   You can use this to add text, and also to paste in screenshots or other relevant images.
 
   ![Providing proofreading notes via a text editor](../images/workflow/author-proofreading-notes.png)
 
@@ -248,4 +248,4 @@ To finish proofing, click **Mark task as complete**. Once you click this button,
 
 Once you have provided your feedback, the editorial team might send you another proofing task once the requested corrections have been made. If this happens, the process will be exactly the same as in the first round of proofing. If there are no (or only very minor) corrections, you will likely not be asked to review again.
 
-Once the article is published, all authors will receive a notification through the email addresses used when the article was submitted (except if this has been updated before publication).
+Once the article is published, all authors will receive a notification through the email addresses used when the article was submitted (unless these have been updated before publication).

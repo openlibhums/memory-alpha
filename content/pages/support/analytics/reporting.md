@@ -25,7 +25,7 @@ This plugin produces a range of reports for analytics within Janeway. These repo
 This report summarizes the overall performance of the press, including analytics around the number of publications and usage data across journals. This report uses the dates specified in the filter when retrieving data.
 
 > [!TIP]
-> If you wish to review statistics over a year, it is recommended to set the end date not on 31/12/yy but on 01/01/yy of the year following.
+> If you wish to review statistics over a year, it is recommended to set the end date not on 31/12/yy but on 01/01/yy of the following year.
 
 The first three columns (submissions, published submissions and rejected submissions) use the submission date as their data point.
 
@@ -46,7 +46,7 @@ The numbers may not perfectly add up to numbers found in other reports. This is 
 
 ## Peer review report
 
-This report shows reviews and their time to completion. It also displays submissions, accepted submissions, rejected submissions and completed review assignment in the period specified in the filter. The date on which a review was requested will determine inclusion in the table.
+This report shows reviews and their time to completion. It also displays submissions, accepted submissions, rejected submissions and completed review assignments in the period specified in the filter. The date on which a review was requested will determine inclusion in the table.
 
 ## Article citations
 
@@ -77,7 +77,7 @@ This report can be used to generate TSV files that can be shared with Crossref t
 
 ## Licence report
 
-This report shows the number of article using specific licences in the period specified in the date filter. The date filter for this report uses the date an article was published.
+This report shows the number of articles using specific licences in the period specified in the date filter. The date filter for this report uses the date an article was published.
 
 ## Workflow report
 
@@ -87,4 +87,4 @@ This report provides average times for:
 - Acceptance to publication
 - Submission to publication
 
-Data is presented in a series of averages followed by a table of data. The date filter uses the date an article was published to determine inclusion into the report.
+Data is presented in a series of averages followed by a table of data. The date filter uses the date an article was published to determine inclusion in the report.

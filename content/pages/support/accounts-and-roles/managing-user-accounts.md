@@ -1,6 +1,6 @@
 # Managing user accounts
 
-The **Users and roles** section of the Manager dashboard has various controls for managing users and permissions. Who can manage what will depend on their role and permissions associated with it.
+The **Users and roles** section of the Manager dashboard has various controls for managing users and permissions. Who can manage what will depend on their role and the permissions associated with it.
 
 ![The users and roles section of the manager dashboard highlighted.](../images/manager-users-roles.png)
 
@@ -37,7 +37,7 @@ This page cannot be used to delete accounts, only deactivate them. Accounts can 
 
 ## All press users
 
-Staff users can access a press-wide view of all accounts across press or the Janeway installation. This view is available from the **Press manager** interface only.
+Staff users can access a press-wide view of all accounts across the press or the Janeway installation. This view is available from the **Press manager** interface only.
 
 ![The press manager dashboard with All users highlighted.](../images/press-manager-all-users.png)
 
@@ -68,7 +68,7 @@ When users have multiple accounts (often due to different email addresses having
 ![The merge users page](../images/merge-users.png)
 
 > [!WARNING]
-> An account merge **cannot** be undone. Only merge account when you are certain they can be merged.
+> An account merge **cannot** be undone. Only merge accounts when you are certain they can be merged.
 
 When accounts are merged:
 

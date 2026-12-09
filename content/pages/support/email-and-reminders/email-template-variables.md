@@ -14,7 +14,7 @@ For general guidance on editing templates, see [Email templates](./email-templat
 
 ## What are email template variables?
 
-Variables are placeholders that Janeway replace with real information when an email is sent.
+Variables are placeholders that Janeway replaces with real information when an email is sent.
 
 For example:
 
@@ -81,7 +81,7 @@ Here are some common examples you can copy and reuse across templates.
 - The article's correspondence author  
   `{% raw %}{{ article.correspondence_author|se_can_see_pii:article }}{% endraw %}`
 
-If you use a variable with information that isn't available, e.g. a middle name for a user who has not provided one, it will be ignored nothing will be displayed.
+If you use a variable with information that isn't available, e.g. a middle name for a user who has not provided one, it will be ignored and nothing will be displayed.
 
 > [!NOTE]
 > Certain variables have `|safe` appended, or the word “safe” somewhere in the variable, to ensure they display correctly even if they have HTML markup. For example, an article named “Review of Prince’s _1999_” will be stored in the Janeway database as `Review of Prince’s <em>1999</em>`, and when `{% raw %}{{ article.safe_title }}{% endraw %}` is used in a template, “1999” will be italicized properly.
@@ -143,7 +143,7 @@ These print out information when put into a template.
 ```
 
 > [!TIP]
-> Some variables provide links to other ones, so you can chain them together. For example, `review_assignment.article` can be extended with any of the variables beginning `article`, like this: `review_assignment.article.id`.
+> Some variables provide links to other ones, so you can chain them together. For example, `review_assignment.article` can be extended with any of the variables beginning with `article`, like this: `review_assignment.article.id`.
 
 ### Logical variables
 

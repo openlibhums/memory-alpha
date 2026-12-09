@@ -8,7 +8,7 @@ This guide will cover the default review workflow, which applies to single anony
 
 The first step to start peer review is to select the file(s) to review by clicking on **Add files**. You will be able to either select a file or upload a new file. If you are using anonymous peer review, you may need to check the uploaded manuscript for identifying information and reupload a new file. All reviewers for a given review round can access the files selected.
 
-If this is not the first round of review, you will need to open a new review round by clicking on **New review round**
+If this is not the first round of review, you will need to open a new review round by clicking on **New review round**.
 
 After the appropriate files have been selected, you can add the reviewers. You do this by clicking **Add new reviewer**.
 
@@ -21,7 +21,7 @@ Now, you can either select a reviewer from the list presented to you, select an 
 
 !["The add review assignment page, focussed on the select reviewer block."](../images/workflow/editor-review-add-reviewer.png)
 
-When assigning the reviewer, you can also select the review form, review type (open, single or double anonymous) and set the due date. You can set defaults for these in [review settings](../review/review-settings.md) to minimize the customization needed here. Once you have selected a reviewer and are happy with the review settings, click **Add reviewer** at the bottom of the page to confirm. You will then be shown the outgoing email on the next page, which you can edit or select the option to skip sending this email.
+When assigning the reviewer, you can also select the review form, review type (open, single or double anonymous) and set the due date. You can set defaults for these in [review settings](../review/review-settings.md) to minimize the customization needed here. Once you have selected a reviewer and are happy with the review settings, click **Add reviewer** at the bottom of the page to confirm. On the next page, you can edit the outgoing email or choose not to send it.
 
 Once the reviewer has been assigned, they can access the system to accept or decline the review, and (if accepted) do the review.
 
@@ -29,7 +29,7 @@ You can see how this appears to reviewers and what the review process looks like
 
 ### Managing a review
 
-Once a review has been requested, it will be listed on the review page. The initial stage of any review is "Awaiting acknowledgement" - this means the review has not yet responded to the review invitation.
+Once a review has been requested, it will be listed on the review page. The initial stage of any review is "Awaiting acknowledgement" - this means the reviewer has not yet responded to the review invitation.
 
 !["A review awaiting acknowledgement."](../images/workflow/editor-review-awaiting-acknowledgement.png)
 
@@ -37,14 +37,14 @@ Once a review has been requested, you can do one of the following:
 
 - See the review by clicking on the **View** button (though no meaningful information will be available until the review is completed).
 
-Or by clicking on the ⏷ **drop-down** menu icon, the following options will also become available:
+If you click the ⏷ drop-down menu icon, the following options are also available:
 
 - You can click **Reset** to return the review status to “Awaiting acknowledgement” if the reviewer mistakenly withdraws or declines the review.
 - Edit the review settings (due date, review type, review form).
 - Rate the reviewer. The reviewers' average ratings will be visible when selecting them for review.
 - Withdraw the review.
 - Delete the review.
-- If you have admin permissions, you can edit the review details in Admin.
+- If you have admin permissions, you can edit the review details in [Admin](../admin/index.md).
 
 ## Completing a round
 
@@ -57,7 +57,7 @@ Once a reviewer has completed their review, you can view it using the **View** b
 
 ### Sharing reviews with authors
 
-Once a review is complete, editors can share it with the author(s). They are unavailable to authors by default. If the review includes a file, you will have the option to make it available to the author as well.
+Once a review is complete, editors can share it with the author(s). Reviews are unavailable to authors by default. If the review includes a file, you will have the option to make it available to the author as well.
 
 You can see what the author sees in the review section of the [author guide](./author-guide.md).
 
@@ -91,11 +91,11 @@ In addition to this, the following buttons are available:
 - **Accept article**  
   Accepts the article, allows you to email the author and moves the article into the next stage.
 - **New review round**  
-  Adds a new review round. Any open review assignments on the current round are withdrawn, and a new round is set up. This process is often done after round 1 and the author has completed revisions. You can still see previous rounds through the tab at the top of the page.
+  Adds a new review round. Any open review assignments on the current round are withdrawn, and a new round is set up. This is often done after round 1, once the author has completed revisions. You can still see previous rounds through the tab at the top of the page.
 - **Reject article**  
   Rejects the article, removes it from the workflow and allows you to email the author.
 - **Request revisions**  
-  Allows you to request the author revises their paper.
+  Allows you to request that the author revises their paper.
 
 If enabled:
 
@@ -105,7 +105,7 @@ If enabled:
   Allows an editor to email all of the reviewers who participated in the review of an article and share a link to all of the review reports.
 
 > [!NOTE]
-> These settings must first be enabled before the options will be displayed, see [Review settings](../review/review-settings.md).
+> These settings must first be enabled before the options will be displayed. See [Review settings](../review/review-settings.md).
 
 ## Request revisions
 
@@ -114,7 +114,7 @@ Requesting revisions will allow you to ask the author to make changes to the man
 > [!TIP]
 > Before requesting revisions, make sure you have marked reviews as available to the author. Janeway will warn you if you have not done this for a given review.
 
-Once you have chosen to request revisions, you will be taken to a page where you can set the due date for the review, specify whether these are major revisions, minor revisions, or a conditional accept and provide any further information to the author. On the next screen, you can edit the email that will be sent to the author or skip sending it. All three types of revisions will have their own email template.
+Once you have chosen to request revisions, you will be taken to a page where you can set the due date for the review, specify whether these are major revisions, minor revisions or a conditional accept, and provide any further information to the author. On the next screen, you can edit the email that will be sent to the author or skip sending it. All three types of revisions will have their own email template.
 
 Once an author has completed the revisions, you will be notified, and you can find their revised manuscript, cover letter to the editor and cover letter to the reviewers under **Revision requests** by clicking **View**.
 
