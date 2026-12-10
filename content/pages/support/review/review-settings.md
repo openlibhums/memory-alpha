@@ -20,7 +20,7 @@ Text shown to reviewers when a review is single anonymous or double anonymous. U
 
 ### Default review form
 
-The review form selected by default when an editor assigns a reviewer. See [Review forms](./review-forms.md). This can be still be changed to another form when assigning a review.
+The review form selected by default when an editor assigns a reviewer. See [Review forms](./review-forms.md). This can still be changed to another form when assigning a review.
 
 ### Default number of days for review
 
@@ -61,7 +61,7 @@ When this is on, each review can be published alongside its article. The reviewe
 
 ### Open review defaults to opt in
 
-When this is on, reviewers opt in to open peer review by default and they would need to opt out when completing the review.
+When this is on, reviewers opt in to open peer review by default and need to opt out when completing the review.
 
 ### Reviewer guidelines
 
@@ -105,7 +105,7 @@ When this is on, authors see the date each review was requested, is due and was 
 
 ### Automatically share author response letters
 
-When this is on you share reviews among reviewers, then Janeway will include any reviewer response letters when sharing the reviews.
+When this is on and you share reviews among reviewers, Janeway includes any reviewer response letters when sharing the reviews.
 
 ### Accept article warning
 

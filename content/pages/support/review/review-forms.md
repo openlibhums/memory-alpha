@@ -13,7 +13,7 @@ Existing forms can be deleted clicking <!-- ../../support/images/trashcan-icon.p
 > [!WARNING]
 > Deleting a review form can't be undone. Only delete forms if you are certain you will not need them again.
 
-!["Deleting a review form."](../../support/images/review-forms-edit-delete.png)
+![Deleting a review form.](../../support/images/review-forms-edit-delete.png)
 
 ## New review forms
 
@@ -32,6 +32,6 @@ Read more about creating custom forms and form elements [here](../journal-manage
 
 ## Preview review forms
 
-The review form can be previewed using the **Preview** button, this can be done at any point when working on a review form.
+You can preview the review form at any point by clicking **Preview**.
 
 !["The preview button."](../../support/images/review-form-preview.png)

@@ -19,7 +19,7 @@ It can be helpful to control a user when you need to see or do something exactly
 
 ## When not to control a user
 
-Janeway doesn't have a policy on controlling users. We recommend you follow your press policy. As best practice, don't control a user under the following circumstances:
+Janeway doesn't have a policy on controlling users. It is recommended you follow your press policy. As best practice, don't control a user under the following circumstances:
 
 - Without their knowledge or consent, except if your role explicitly allows you to do so (e.g. technical support for a press).
 - To submit, review or make other editorial decisions on their behalf, unless they have agreed and your press's policy allows you to do so.

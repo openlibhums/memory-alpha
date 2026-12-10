@@ -21,7 +21,7 @@ Here is one example from the OLH journal _Energy Humanities_:
 
 ![The site header of Energy Humanities](../images/header-image-example.png)
 
-The maximum height of the image is 90px, but the width is not limited, making it suitable for either square or landscape logos. We recommend maximum dimensions of 90px by 360px.
+The maximum height of the image is 90px, but the width is not limited, making it suitable for either square or landscape logos. It is recommended to keep the maximum dimensions within 90px by 360px.
 
 SVG format is ideal so that the logo stays sharp at any size. PNG is the next best format.
 

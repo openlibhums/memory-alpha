@@ -18,7 +18,7 @@ The pages below are organized by what you need to do, not by the order of the bu
   This configures the text on the submission information page (`[yourjournalwebsite]/submissions`). Open it by clicking **Submission page items**, though some parts can also be edited through **Submission settings**.
 
 - [Submission settings](./submission-settings.md)  
-  This configures the submission process itself and how it functions. From here, you can also disable submissions. Open by clicking **Submission settings**.
+  This configures the submission process itself and how it functions. From here, you can also disable submissions. Open it by clicking **Submission settings**.
 
 - [Managing submission fields](./managing-submission-fields.md)  
   Choose which standard fields authors see during the submission process. Open it by clicking **Submission fields configurator**. Fields you untick aren't shown to authors. If you turn off the licence, language or section (article type) fields, you must set a default value for each one. Janeway then adds that default to the article metadata. If a field is turned off and has no default, the article metadata won't include that information.
