@@ -111,7 +111,7 @@ You can also select the XSL file used to render the HTML from the file. Unless e
 
 ### Finishing up
 
-Once you finish the typesetting (or correction) task, you can leave a note for the editor, click the button to complete the task and send it to the editor for review. Note that you cannot return to this page once you complete the task.
+Once you finish the typesetting (or correction) task, you can leave a note for the editor and click the button to complete the task, which sends it to the editor for review. Note that you cannot return to this page once you complete the task.
 
 > [!NOTE]
 > If you attempt to complete the typesetting task with potential issues remaining (e.g. missing image files, typeset files that have not been corrected), Janeway will warn you about this.

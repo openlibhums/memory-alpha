@@ -2,7 +2,7 @@
 
 This guide is for proofreaders who have been assigned a proofing task through Janeway. If you are an editor setting up proofreading, see [Proofing](./editor-guide-to-typesetting.md#proofing) in the editor guide to typesetting.
 
-As a proofreader you may be assigned proofing tasks for a paper. These will be assigned after a paper has gone through a round of typesetting. When a new assignment is made you will receive and email and be able to see the requests from the journal dashboard, they will be displayed as part of the typesetting block.
+As a proofreader you may be assigned proofing tasks for a paper. These will be assigned after a paper has gone through a round of typesetting. When a new assignment is made you will receive an email and be able to see the requests from the journal dashboard. They will be displayed as part of the typesetting block.
 
 The following users can be assigned as proofreaders:
 
@@ -29,7 +29,7 @@ This is a note written by an editor when the proofing task is created. This ofte
 This section lists the files for proofreading (galleys) that have been assigned to you.
 Common galley types are: PDF, HTML and XML.
 
-Janeway has a **Preview** button that opens a preview on a separate browser window. You can leave comments in the textbox in the notes section., you do not need to annotate the galleys directly. Make sure to click **Save notes** after filling in this section.
+Janeway has a **Preview** button that opens a preview on a separate browser window. You can leave comments in the textbox in the notes section. You do not need to annotate the galleys directly. Make sure to click **Save notes** after filling in this section.
 
 ![The Files for proofreading block, listing XML, PDF and HTML files. The View file and Download file links for the first file are highlighted.](../images/workflow/proofing-task.png)
 
@@ -42,4 +42,4 @@ If you do wish to annotate a file or share a document with notes, you can upload
 
 ## Completing proofreading
 
-When you are done with your proofreading task, you can mark the task as complete by clicking **Mark task as complete**. You will not be able to return to this page after it has been marked as complete. If you have not opened one or multiple of the proofreading files, Janeway will give you a warning.
+When you are done with your proofreading task, you can mark the task as complete by clicking **Mark task as complete**. You will not be able to return to this page after it has been marked as complete. If you have not opened one or more of the proofreading files, Janeway will give you a warning.

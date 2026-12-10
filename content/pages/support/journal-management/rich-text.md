@@ -18,9 +18,9 @@ Selecting **Cancel** will attempt to keep all the source formatting. Note that t
 
 This section explains the technical details of the copy-paste process, requiring some knowledge of HTML and CSS.
 
-Clearing the formatting effectively removes all the HTML markup from the text. Line breaks are preserved only with newline characters (`\n`). Semantic markup like heading levels and list structures are removed, and link references are lost.
+Clearing the formatting effectively removes all the HTML markup from the text. Line breaks are preserved only with newline characters (`\n`). Semantic markup like heading levels and list structures is removed, and link references are lost.
 
-Keeping the formatting not only keeps the HTML markup but creates in-line CSS style rules in the HTML markup. An example of how this might look is `<p style="line-height: 100%; margin-bottom: 0in;">test</p>`.
+Keeping the formatting not only keeps the HTML markup but also creates in-line CSS style rules in the HTML markup. An example of how this might look is `<p style="line-height: 100%; margin-bottom: 0in;">test</p>`.
 
 > [!TIP]
 > If you can edit HTML, consider preparing your page in a code editor and then copy-pasting into the code view of the Janeway rich-text field. This will allow you to keep exactly the markup you want. By pasting into the code view, you bypass the question about clearing or keeping formatting.
@@ -40,7 +40,7 @@ You can insert images into rich-text content by using the [media manager](./medi
 
 ## What cannot be put in rich-text fields
 
-The rich-text field does not support some types of media, as these could lead to that could lead to [Cross Site Scripting](https://owasp.org/www-community/attacks/xss/) attacks.
+The rich-text field does not support some types of media, as these could lead to [Cross Site Scripting](https://owasp.org/www-community/attacks/xss/) attacks.
 
 These elements are always removed from the content when you click **Save**.
 
@@ -49,4 +49,4 @@ These elements are always removed from the content when you click **Save**.
 - Some CSS rules are removed.
 
 > [!NOTE]
-> These elements are removed by applying a bleach algorithm to the page markup. Server administrators can change what elements are removed by changing the Django settings beginning `BLEACH_`.
+> These elements are removed by applying a bleach algorithm to the page markup. Server administrators can change what elements are removed by changing the Django settings beginning with `BLEACH_`.

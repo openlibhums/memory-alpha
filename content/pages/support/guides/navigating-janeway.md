@@ -1,6 +1,6 @@
 # Navigating Janeway
 
-Janeway is made up of several distinct areas and how to navigate them depends on where you are, what you want to do, and what your role allows. This guide introduces each area, explains how to move between them, and points you to the pages that cover the interfaces listed.
+Janeway is made up of several distinct areas, and how to navigate them depends on where you are, what you want to do, and what your role allows. This guide introduces each area, explains how to move between them, and points you to the pages that cover the interfaces listed.
 
 This guide is written for editors and press managers who are working in Janeway for the first time. If you want to jump straight into processing articles, see the [editor guide overview](./editor-guide-overview.md).
 
@@ -12,10 +12,6 @@ This guide is written for editors and press managers who are working in Janeway 
 - [Navigating press-level pages](#navigating-press-level-pages)
 - [Navigating a repository](#navigating-a-repository)
 - [Navigating the admin area](#navigating-the-admin-area)
-
-<!--
-- [What to read next](#what-to-read-next)
--->
 
 ## The three areas of Janeway
 
@@ -52,7 +48,7 @@ Visitors move around the journal or press website using the navigation bar (navb
 
 ![The default Janeway navigation bar, showing links including home, news, articles, issues, and editorial team](../images/default-nav-frontend.png)
 
-To enable, disable, reorder, or add navigation custom items, see [Navigation](../journal-management/navigation.md).
+To enable, disable, reorder, or add custom navigation items, see [Navigation](../journal-management/navigation.md).
 
 ### The footer
 
@@ -64,7 +60,7 @@ Footer navigation is configured at press level and applies across all journals. 
 
 ### Moving from the website to the back office
 
-When you are signed in, an account icon appears in the top-right corner of the page. It shows either your initials or your profile picture(if you have set one).
+When you are signed in, an account icon appears in the top-right corner of the page. It shows either your initials or your profile picture (if you have set one).
 
 1. Click **Account**, or the circular icon showing your initials/profile picture.
 2. From the drop-down menu, select where you want to go.
@@ -193,14 +189,14 @@ Settings are grouped into panels by what they control. See also [Journal managem
 
 ## Navigating press-level pages
 
-If you manage more than one journal, some tools sit above journal-level in the **Press manager**. This page is available to users with staff permission and covers press-wide details, all journals' and press' users, and journal-level defaults.
+If you manage more than one journal, some tools sit above journal level in the **Press manager**. This page is available to users with staff permission and covers press-wide details, users across all journals and the press, and journal-level defaults.
 
 ![The press manager, listing journals on the press and press-level settings](../images/press-manager.png)
 
 From the press manager you can do the following:
 
-- Configure the press website, including press settings; including the press homepage, content manager, news manager, and contact manager.
-- Add journals, reorder how they appear in the journal list, edit the description shown for each journal, and access a journal's settings. See also [journal management at press level](../press-management/journal-management-press-level.md)
+- Configure the press website, including the press settings, homepage, content manager, news manager, and contact manager.
+- Add journals, reorder how they appear in the journal list, edit the description shown for each journal, and access a journal's settings. See also [journal management at press level](../press-management/journal-management-press-level.md).
 - [Manage users across every journal](../press-management/managing-users-at-press-level.md) from the **All users** interface, filtering by activity, staff status, role, and journal.
 - [Merge duplicate user accounts](../press-management/managing-users-at-press-level.md#merging-users) through the **Merge users** interface.
 
@@ -225,7 +221,7 @@ The admin area is Janeway's underlying database interface. To open it, select th
 There are two key things to consider when using the admin area:
 
 - It is organized into tables that mirror the database structure, grouped by the part of Janeway they belong to. This ordering comes from the software architecture itself and cannot be rearranged. For more information on the technical aspects of the admin interface and how it works, see the [Django admin site documentation](https://docs.djangoproject.com/en/6.0/ref/contrib/admin/).
-- It edits records directly. The validation, permission checks, and email prompts built into the back office do not apply here. It also does NOT have an option to undo work and deletions from the admin are permanent. Most editorial work never requires the admin area, but there examples of tasks done through admin include:
+- It edits records directly. The validation, permission checks, and email prompts built into the back office do not apply here. It also does NOT have an option to undo work and deletions from the admin are permanent. Most editorial work never requires the admin area, but examples of tasks done through admin include:
 
 - Core \> Settings  
   Adjust which roles can view and edit an individual setting, using the `editable_by` field. See [Granular settings permissions](../accounts-and-roles/roles-and-permissions-on-janeway.md#granular-settings-permissions-advanced).

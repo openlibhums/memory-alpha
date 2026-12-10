@@ -32,10 +32,10 @@ Authors can also submit a preprint to a journal, but this needs to be enabled fi
    ![The accept preprint submission setting page.](../images/accept-preprint-submission-setting.png)
 4. Click **Submit**.
 
-The journal can now receive preprint submission from authors.
+The journal can now receive preprint submissions from authors.
 
 > [!NOTE]
-> The default value for the **Accepts preprint submissions**-setting will nearly always be off, except if you have a custom installation of Janeway where this is may have been configured differently.
+> The default value for the **Accepts preprint submissions** setting will nearly always be off, except if you have a custom installation of Janeway where it may have been configured differently.
 
 ### New article metadata
 

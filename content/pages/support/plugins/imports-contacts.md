@@ -3,10 +3,10 @@
 The contact import tool allows you to create contacts by uploading a CSV file.
 
 > [!WARNING]
-> As of the latest version of the imports plugin (v1.12), this importer does not work on Janeway 1.9.0 due to changes in data model for contacts.
+> As of the latest version of the imports plugin (v1.12), this importer does not work on Janeway 1.9.0 due to changes in the data model for contacts.
 
 > [!WARNING]
-> This importer is site-specific. You must access the import tool from the press or journal you want it import the contacts into.
+> This importer is site-specific. You must access the import tool from the press or journal you want to import the contacts into.
 
 1. Download the [contact import template](../downloadables/contact-import-template.csv).
 2. Enter your press or journal contact details, one per row.

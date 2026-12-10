@@ -42,14 +42,13 @@ The bar on top represents access to the key functions of the books plugin:
 
 ## Categories
 
-This is where categories can be created that books can be assigned to;such as imprints, collections or even record labels.
+This is where categories can be created that books can be assigned to, such as imprints, collections or even record labels.
 
 All current categories are displayed on the right-hand side, with a link
 to the live website where you can view all monographs present
 in a category.
 
-Whilst books can be assigned to a category at any moment, it is
-necessary to create the category before a book can be assigned.
+Whilst books can be assigned to a category at any moment, the category must exist before a book can be assigned to it.
 Categories cannot be created through the **Add a new book** interface.
 
 ![The categories dashboard, listing the existing categories on the left. For the existing categories, the number of books in the category are displayed, as well as buttons to edit and delete. On the right, the form to add a new category is visible with multiple textboxes.](../images/books-category-dashboard.png)
@@ -177,7 +176,7 @@ This section contains the following fields:
   not suitable.
 
 After the required fields above have been filled in and you have pressed
-**Save book**, you can now move onto the following steps (displayed on the
+**Save book**, you can now move on to the following steps (displayed on the
 right-hand side in Janeway):
 
 ### Contributors
@@ -185,7 +184,7 @@ right-hand side in Janeway):
 All contributors to a volume can be entered here. If you are uploading
 individual chapters in addition to the full manuscript, the respective
 authors and/or contributors for these chapters will need to be entered
-here. If they are not entered here, they can not be selected as
+here. If they are not entered here, they cannot be selected as
 contributors when uploading individual chapters.
 
 ![The page for adding new contributors and its fields.](../images/books-add-contributor.png)
@@ -275,7 +274,7 @@ This page contains the following fields:
 
 - DOI  
    Janeway will not automatically generate a DOI for individual
-  chapters, these will need to be registered with Crossref
+  chapters. These will need to be registered with Crossref
   manually. This can be done through the [Crossref
   website](https://apps.crossref.org/webDeposit/)
 
@@ -294,8 +293,8 @@ This page contains the following fields:
   field. This is a required field.
 
 - Contributors  
-  This is where contributors to chapters can be selected, for them
-  to appear their details need to have been entered in the
+  This is where contributors to chapters can be selected. For them
+  to appear, their details need to have been entered in the
   **Contributors** fields through the **Book details** dashboard.
 
 - Licence information
@@ -343,7 +342,7 @@ the files themselves and to make any further edits.
 
 ## Reporting metrics for books
 
-Reporting for books does not run through the reporting plug-in, instead
+Reporting for books does not run through the reporting plug-in. Instead
 it is done separately through the books plug-in.
 
 ![The Books metrics page.](../images/books-metrics-dashboard.png)

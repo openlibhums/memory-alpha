@@ -59,7 +59,7 @@ You can create new issues from this page using the <!-- ../../support/images/plu
 You can set the standard issue metadata and images for the issue on this page. Information on the sizes of the cover image and large image can be found in [Image guidelines](../journal-management/image-guidelines.md). In addition, you can also provide identifiers for the issue (DOI or ISBN), set an issue type or provide an issue code.
 
 - **Issue code**  
-   This optional alphanumeric [slug](<https://en.wikipedia.org/wiki/Slug_(web_publishing)>) is used to generate a human-readable URL for an issue. It can consist of lowercase letters, numbers, and hyphens (no spaces or special characters).
+   This optional alphanumeric [slug](https://en.wikipedia.org/wiki/Slug_(web_publishing)) is used to generate a human-readable URL for an issue. It can consist of lowercase letters, numbers, and hyphens (no spaces or special characters).
   For example, if you enter winter-special-issue, the issue URL will be:
   `yourjournal.com/collection/code/winter-special-issue/`
 
@@ -77,10 +77,10 @@ You can set the standard issue metadata and images for the issue on this page. I
 Clicking on <!-- ../../support/images/preview-icon.png --> **View** in the table listing all issues takes you through to the issue page where you can alter an individual issue. The page is split into four sections.
 
 - **Issue management**  
-   This block displays the issue metadata and allows you to edit it, delete it, mark it as the current issue, and if the issue is published there is a link to view it on the journal website.
+   This block displays the issue metadata and allows you to edit it, delete it, mark it as the current issue and, if the issue is published, view it on the journal website.
 
 - **Galleys**  
-   You can upload a galley file for the whole issue, usually a PDF , so that users can download the full issue in one go.
+   You can upload a galley file for the whole issue, usually a PDF, so that users can download the full issue in one go.
 
 - [**Table of contents**](#table-of-contents)
 
@@ -118,7 +118,7 @@ You can turn these elements on or off:
 - Article page numbers
 - Issue DOI - see [Issue DOI management](../identifiers/crossref-issue-doi.md)
 - Group issues by decade
-  If your journal has a lot of issues you can use this feature to allow readers to jump to a specific decade on the issues interface.
+  If your journal has a lot of issues, you can use this feature to allow readers to jump to a specific decade on the issues interface.
 
 Example display formats:
 

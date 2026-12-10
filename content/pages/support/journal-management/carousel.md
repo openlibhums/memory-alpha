@@ -12,11 +12,11 @@ To remove the carousel from your homepage, click the **Delete** icon next to it.
 
 ## Customizing carousel content
 
-The carousel can display three types of content articles, news items, and issues and collections. All of these can appear together in the same carousel. The carousel does not enforce a fixed display order. It cycles through the selected items continuously. For usability reasons, it is best to limit the total number of items to 5-6, and avoid more than 10.
+The carousel can display three types of content: articles, news items, and issues and collections. All of these can appear together in the same carousel. The carousel does not enforce a fixed display order. It cycles through the selected items continuously. For usability reasons, it is best to limit the total number of items to 5-6, and avoid more than 10.
 
 ### Images used in the carousel
 
-The image shown in the carousel comes from the `large image` associated with the item, these are set as part of [creating a news item](./news-manager.md), [creating an issue or collection](../issues-volumes-and-collections/index.md), or [publishing an article](../article-management/article-images.md).
+The image shown in the carousel comes from the `large image` associated with the item. These are set as part of [creating a news item](./news-manager.md), [creating an issue or collection](../issues-volumes-and-collections/index.md), or [publishing an article](../article-management/article-images.md).
 
 If an item does not have a large image:
 
@@ -54,20 +54,20 @@ Buttons below each column allow you to **Select all** or **Remove all** items.
 
 Articles can be added automatically or selected manually.
 
-To show recent articles automatically, enable **Latest articles** and set the **Maximum number of articles** to display. For example, if **Latest articles** is enabled and the maximum is 4, the carousel will display the four most recently published articles.
+To show recent articles automatically, slect the **Latest articles** checkbox and set the **Maximum number of articles** to display. For example, if **Latest articles** is selected and the maximum is 4, the carousel will display the four most recently published articles.
 
 If you prefer to curate the carousel manually, move articles from **Available** to **Chosen** using the selection interface.
 
 ### News
 
-Enable **Latest news** to automatically display recent announcements, and set the **Maximum number** of items to include Alternatively, you can manually select specific news items using the selector interface described above.
+Select the **Latest news** checkbox to automatically display recent announcements, and set the **Maximum number** of items to include. Alternatively, you can manually select specific news items using the selector interface described above.
 
 ### Issues and collections
 
-Issues and collections behave the same as articles and news in the carousel. However, instead of the option to show multiple recent issues, is has the option to enable **Current issue** to display the issue marked as current.
+Issues and collections behave the same as articles and news in the carousel. However, instead of the option to show multiple recent issues, they have the option to select **Current issue** to display the issue marked as current.
 
 > [!TIP]
-> If changes are not appearing on the homepage, trying [clearing the cache](./clearing-the-cache.md).
+> If changes are not appearing on the homepage, try [clearing the cache](./clearing-the-cache.md).
 
 ## Image contrast and carousel overlays
 
@@ -84,11 +84,11 @@ The overlay can be changed or removed through CSS styling (see [Custom styling](
 
 By default, carousel text is white, so removing the overlay may make text difficult to read if the image is pale, bright, or low-contrast.
 
-If you are using custom text colours or disable the overlay, make sure there is still sufficient contrast between the text and the background image.
+If you are using custom text colours or have disabled the overlay, make sure there is still sufficient contrast between the text and the background image.
 
 ### Good practice
 
 - Keep the overlay if your carousel images vary in brightness.
 - Test carousel slides with both light and dark images.
-- Avoid using very pale or very busy images behind text unless you have checked accessibility impact.
+- Avoid using very pale or very busy images behind text unless you have checked the accessibility impact.
 - If editing the CSS, review the carousel on mobile as well as desktop.

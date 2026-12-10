@@ -23,7 +23,7 @@ Click the title of a preprint to go to the preprint dashboard. Here, you can vie
 - Discussion  
    Lets you view and comment on internal discussion threads, and open new ones. <!--Can the author(s) see these?-->
 - Edit published date
-- Un-published this article
+- Unpublish this article
 - Send to journal  
    Lets you send the preprint to a journal on the Janeway press. Select the licence, section (article type), and the stage to send it to.
 
@@ -110,7 +110,7 @@ Reviewers complete a form that will contain the following information:
 When a review is complete, you can open it on the **Invited review comments** page. There are a few things you can do from here:
 
 - To adjust or correct the text before publishing, click **Edit comment**.
-- To publish it on the preprint's page alongside it, click **Publish review**.
-- To hide a published review after it has been published, click **Unpublish review**.
+- To publish it on the preprint's page, click **Publish review**.
+- To hide a published review, click **Unpublish review**.
 
 Janeway records publishing and unpublishing in the preprint's log.

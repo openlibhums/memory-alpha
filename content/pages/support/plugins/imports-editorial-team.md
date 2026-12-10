@@ -3,7 +3,7 @@
 The editorial team import allows you to create your editorial team by uploading a CSV file.
 
 > [!NOTE]
-> If you include a user in your editorial team CSV that does not yet have an account, one will be created for them. If an account already exists, that account will be added as a group member. Accounts created during this import are not assigned any roles.
+> If you include a user in your editorial team CSV who does not yet have an account, one will be created for them. If an account already exists, that account will be added as a group member. Accounts created during this import are not assigned any roles.
 
 To import your editorial team:
 
@@ -14,7 +14,7 @@ To import your editorial team:
 5. Upload your file.
 6. Click **Import** to complete the process.
 
-If you have enabled the editorial team page these groups and members will be live. If not, you can view them from the editorial team page on the journal manager.
+If you have enabled the editorial team page, these groups and members will be live. If not, you can view them from the editorial team page on the journal manager.
 
 > [!TIP]
 > Download the [editorial team sample](../downloadables/editorial-team-sample.csv) CSV to see example data.

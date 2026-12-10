@@ -6,7 +6,7 @@ Janeway collects metadata about articles, authors and issues, and shares it with
 
 Most article metadata is collected during submission. Authors enter the article's title, abstract, keywords, author details and other information in the submission form. Editors can then check and change it at any stage of the workflow, and after publication.
 
-The fields authors see depend on how the journal is set up, see the following pages for more information on this:
+The fields authors see depend on how the journal is set up. See the following pages for more information on this:
 
 - [Managing submission fields](../submission/managing-submission-fields.md) explains how to choose which standard fields appear, and how to create custom fields.
 - [Article sections](../article-management/article-sections.md) explains how to set up the article types authors choose from.
@@ -16,7 +16,7 @@ For information on managing metadata after the article has been submitted:
 
 [Article metadata](../article-management/article-metadata.md) explains how to view and edit an article's metadata, for both unpublished and published articles.
 
-- [Issues and volumes](../issues-volumes-and-collections/issues-and-volumes.md) explains how to create and edit issues; their titles, numbers and dates.
+- [Issues and volumes](../issues-volumes-and-collections/issues-and-volumes.md) explains how to create and edit issues, including their their titles, numbers and dates.
 
 You can also add metadata in bulk, instead of through the submission form. See [Importing metadata](#importing-metadata).
 
@@ -93,11 +93,11 @@ Discovery services help readers find a journal's content. Janeway supports disco
   - [EBSCO](../plugins/ebsco.md) sends each issue's full text to EBSCO.
   - There are various other generic plugins available as well, such as the [Production transporter](../plugins/production-transporter.md) plugin, that can send articles to an FTP server.
 
-Most services need an account or agreement with them before you can sent content. For more, see [Discovery plugins](../plugins/discovery-overview.md).
+Most services need an account or agreement with them before you can send content. For more, see [Discovery plugins](../plugins/discovery-overview.md).
 
 ## Archiving
 
-Archiving services keep copies of your content, so it stays available if your journal's website changes or shuts down. Similarly to discovery functionalities, Janeway has built-in archiving functionalities as well as various plugins. Certain services needs a membership or agreement with it.
+Archiving services keep copies of your content, so it stays available if your journal's website changes or shuts down. Similarly to discovery functionalities, Janeway has built-in archiving functionalities as well as various plugins. Some services need a membership of, or agreement with, them.
 
 Archiving plugins include:
 
@@ -106,7 +106,7 @@ Archiving plugins include:
 - [CLOCKSS](../plugins/clockss.md)  
   CLOCKSS collects published content automatically from the journal website.
 - [Library of Congress](../plugins/library-of-congress.md)  
-  The plugin will deposit automatically, but an editor can also manually send issues manually from the plugin page.
+  The plugin will deposit automatically, but an editor can also send issues manually from the plugin page.
 
 Portico and the Library of Congress receive the article's main PDF and XML galleys (if available). If an article has no XML galley, Janeway sends a JATS XML stub instead. CLOCKSS collects the full content of each article from the journal's website.
 
@@ -142,7 +142,7 @@ This section provides more detail on the strategy and functionality around some 
 
 To assess the reach of publishing activities, it can be valuable to group publications by the research organizations that stand behind them. However, problems arise when people describe their affiliations in slightly different ways, when organizations have names in more than one language, or when two organizations have the same name.
 
-These problems are solved by the [Research Organization Registry](https://ror.org/). They assign persistent identifiers to organizations, like DOIs for articles, ORCIDs for people, and ISBNs for books. This allows multiple names to be associated with a single organization, for easier discovery and display, and it adds to the possibilities for linked open data. The ROR team regularly updates and maintains the registry, which in 2025 included more than 114,000 entries from around the world.
+These problems are solved by the [Research Organization Registry](https://ror.org/). It assigns persistent identifiers to organizations, like DOIs for articles, ORCIDs for people, and ISBNs for books. This allows multiple names to be associated with a single organization, for easier discovery and display, and it adds to the possibilities for linked open data. The ROR team regularly updates and maintains the registry, which in 2025 included more than 114,000 entries from around the world.
 
 Janeway integrates with ROR from the point of submission through to publication and metadata distribution. When authors first submit a manuscript to a Janeway journal, they are asked to search in registry data for their affiliated institutions. And if they signed in via ORCID, Janeway pulls over their primary affiliation from their public ORCID profile, usually with ROR IDs in tow. Other users such as editors can also create affiliations that are connected to ROR data.
 

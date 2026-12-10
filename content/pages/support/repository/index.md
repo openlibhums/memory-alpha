@@ -24,4 +24,4 @@ How to send a preprint to a journal on the same press, what Janeway copies, and 
 
 ### [Submitting to a Janeway repository](./submitting-to-a-janeway-repository.md)
 
-How to submit a preprint to a Janeway repository, including the three submission entry points available in the system. Also covers how to update an existing submission, manage supplementary files, and track the status of pending changes
+How to submit a preprint to a Janeway repository, including the three submission entry points available in the system. Also covers how to update an existing submission, manage supplementary files, and track the status of pending changes.

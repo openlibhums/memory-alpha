@@ -3,7 +3,7 @@
 The article images import tool allows you to supply an article identifier and a URL for an image. Janeway will download the image and set it as the article’s large image file (also known as the hero image).
 
 > [!WARNING]
-> You MUST ensure you have a licence/permission to download and use the image. It is recommended to use Unsplash (or similar services), where images are licensed similar to CC0. The URL must be directly to the image, not the landing page. On Unsplash you can get this by right-clicking on the **Download free** button and selecting **Copy link address**.
+> You MUST ensure you have a licence/permission to download and use the image. It is recommended to use Unsplash (or similar services), where images are licensed under terms similar to CC0. The URL must be directly to the image, not the landing page. On Unsplash you can get this by right-clicking on the **Download free** button and selecting **Copy link address**.
 
 1. Download the [article image import template](../downloadables/article-images-import-template.csv).
 2. Fill in the details, one article per line.

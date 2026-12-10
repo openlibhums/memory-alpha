@@ -13,12 +13,12 @@ You create collections in the **Issue manager**, the same way as issues.
 1. Open the **Issue manager** from **Issues** in the sidebar, or from the manager dashboard.
 2. Click **Create issue**.
 3. Set issue type to 'Collection' by selecting it in the drop-down list.
-4. Enter a title Readers see this title on the collection's page.
+4. Enter a title. Readers see this title on the collection's page.
 5. Enter a volume and issue number. See [Setting a volume and issue number](#setting-a-volume-and-issue-number) for more information.
 6. Set the date. The collection will appear on the journal website from this date forwards.
 7. Optional: complete the other fields:
    - **Description**. This is displayed on the collection's page.
-   - **Short description**. This is displayed shown on the collections list page.
+   - **Short description**. This is displayed on the collections list page.
    - **Cover image** and **Large image**. These will be displayed at the top of the collection's page and in the collections list; make sure to add alt text for each image. For recommended dimensions, see [Image guidelines](../journal-management/image-guidelines.md).
    - **Code**. This is used to give the collection a short web address. See [collection codes](#collection-codes).
    - **DOI** or **ISBN**. See [Crossref issue DOIs](../identifiers/crossref-issue-doi.md) for information on issue DOIs. Only use the ISBN if this collection has an ISBN, such as a conference proceeding.
@@ -39,7 +39,7 @@ The easiest way to add articles to a collection is through the issue manager.
    You can reorder sections and articles, remove articles, and add guest editors, in the same way as for an issue. See [Managing existing issues](./issues-and-volumes.md#managing-existing-issues).
 
 > [!NOTE]
-> Collections only appear on the journal website once they contains at least one published article.
+> Collections only appear on the journal website once they contain at least one published article.
 
 ### Setting a volume and issue number
 
@@ -52,7 +52,7 @@ Janeway requires a volume and issue number for every collection. Choose numbers 
    For a collection that belongs to a specific year (e.g. winter collection), use that year's volume number and any issue number you like. The collection then sits in its chronological place among that year's issues in the **Issue manager** and front-facing issue list.
 
 > [!WARNING]
-> Never use Volume 0, Issue 0. Janeway places imported articles with no volume or issue number there. There is an existing Volume 0, Issue 0 when this happens a server error will occur.
+> Never use Volume 0, Issue 0. Janeway places imported articles with no volume or issue number there. If a Volume 0, Issue 0 already exists when this happens, a server error occurs.
 
 To hide the volume and issue numbers and show only the collection's title, change the issue display settings. See [Display settings](./issues-and-volumes.md#display-settings). These settings apply to all issues and collections.
 
@@ -64,7 +64,7 @@ If you enter a **Code**, such as `pynchon`, readers can reach the collection at 
 
 Make sure each article in a collection also has a regular issue as its primary issue. The primary issue is the one deposited with the article's metadata, shared with indexing services and used in its citation. An article whose only issue is a collection is cited and indexed under that collection.
 
-To check or change an article's primary issue, open the article's **Edit metadata** page and select an issue from the**Primary issue** drop-down list. You can only choose an issue the article already belongs to. See [Article metadata](../article-management/article-metadata.md).
+To check or change an article's primary issue, open the article's **Edit metadata** page and select an issue from the **Primary issue** drop-down list. You can only choose an issue the article already belongs to. See [Article metadata](../article-management/article-metadata.md).
 
 ## Displaying collections
 

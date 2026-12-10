@@ -38,7 +38,7 @@ In these cases, you may need to take action using the **DOI Manager**.
 
 ## DOI manager
 
-The **DOI Manager** allows you to view and manage DOI registration statuses. If you are an editor at journal level or if you are a staff member at press level.
+The **DOI Manager** allows you to view and manage DOI registration statuses. You can use it if you are an editor at journal level or a staff member at press level.
 
 The DOI manager can handle up to 25 articles at a time. If your journal has more than 25 articles in total, use the filter to narrow the list of articles. You can filter by date, registration status, or primary issue until you have an actionable set of articles.
 
@@ -105,7 +105,7 @@ Use Crossref test deposit server
    The email address of the depositor.
 
 - Crossref depositor name  
-   The name of the depositor
+   The name of the depositor.
 
 - Crossref prefix  
   Your Crossref prefix, usually in the form `10.xxxx`.
@@ -122,12 +122,12 @@ Use Crossref test deposit server
    Text added after the DOI when generating display URLs. Usually left blank.
 
 - DOI pattern
-  The DOI pattern controls how article DOIs are generated automatically. By default, Janeway uses the journal code and article ID, for example: `orbit.123`. Using the following objects:
+  The DOI pattern controls how article DOIs are generated automatically. By default, Janeway uses the journal code and article ID, for example: `orbit.123`. It uses the following objects:
 
   > `{% raw %}{{ article.journal.code }}.{{ article.pk }}{% endraw %}`
 
 - Title DOI  
-   The DOI for the journal itself (not in URL format), for example: `10.001/my-journal`. It is included on all deposits for this journal and, is using, must be registered ahead of time.
+   The DOI for the journal itself (not in URL format), for example: `10.001/my-journal`. It is included on all deposits for this journal and, if used, must be registered ahead of time.
 
 A journal DOI is only mandatory if a journal does _not_ have an ISSN, as Crossref requires at least one unique identifier per journal.
 

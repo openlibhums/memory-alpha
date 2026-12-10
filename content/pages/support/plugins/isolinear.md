@@ -11,8 +11,8 @@ See also: [Repository documentation](../repository/index.md).
 Isolinear inserts HTML into Janeway hooks including:
 
 - Unassigned
-  - Adds a new action button allowing the Editor to approve the article for preprint publication. This creates a preprint record of the article in a headless repository.
+  - Adds a new action button allowing the editor to approve the article for preprint publication. This creates a preprint record of the article in a headless repository.
 - Review
-  - Adds the option for Editors to create a new preprint version using an revised version of the authors manuscript.
+  - Adds the option for editors to create a new preprint version using a revised version of the author's manuscript.
 
-Preprint records are created automatically using the article metadata. Isolinear will take a manuscript file in DOCX, OTF or RTF format and convert it, with Pandoc, to PDF and insert a cover sheet with the title.
+Preprint records are created automatically using the article metadata. Isolinear will take a manuscript file in DOCX, ODT or RTF format and convert it, with Pandoc, to PDF and insert a cover sheet with the title.

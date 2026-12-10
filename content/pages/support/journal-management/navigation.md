@@ -4,7 +4,7 @@ A journal's navigation bar (navbar) is customized through the **Content manager*
 
 The navbar is made up of two types of items:
 
-- Fixed navigation elements that you can turn enable/disable.
+- Fixed navigation elements that you can enable or disable.
 - Custom navigation items that you create yourself.
 
 Fixed navigation elements include:
@@ -41,37 +41,33 @@ This interface has multiple fields:
   If you want to create a header for a drop-down menu on your navigation bar that doesn't also appear as a link in that drop-down menu, leave this field blank.
 
 - Is external  
-  Tick this box if you want to link to an external web page.
+  Select this box if you want to link to an external web page.
 - Sequence  
   This controls the order in which custom items on your navigation bar appear in relation to one another.
 - Has subnavigation  
-  Tick this box if you want to create a drop-down in your navigation bar from this item.
+  Select this box if you want to create a drop-down in your navigation bar from this item.
 - Top-level nav item  
   If you want this link to fall under an existing drop-down in your navigation bar, select which one it should fall under.
 
 <!-- ![Editing a custom nav item in the content management system](../../nstatic/content-edit-nav.png) -->
 
-The built-in page options provided by Janeway cannot be reordered directly. To reorder these pages, use 'Create a new nav item' to create a more customizable link to that page, following the same steps as you would for adding other pages to your nav bar, and disable the Janeway default version."
+The built-in page options provided by Janeway cannot be reordered directly. To reorder these pages, click **Create a new nav item** to create a nav item with a custom position, following the same steps as you would for adding other pages to your nav bar. Make sure to disable the Janeway default version once the new item has been created.
 
   <!-- add the general navbar styling shenanigans -->
 
-For footer navigation, see [footer navigation](../press-management/footer.md). This is only available at press level/
+For footer navigation, see [footer navigation](../press-management/footer.md). This is only available at press level.
 
 ## Footer navigation
 
-With some themes, you can put a navigation link in the footer rather
-than the top navigation bar.
+With some themes, you can put a navigation link in the footer rather than the top navigation bar.
 
-Use **For footer** to switch the link to the footer. At the press level,
-only the path theme support this feature so far.
+Select the **For footer** checkbox, to switch the link to the footer. At the press level, only journals on [path mode](../press-management/journal-management-press-level.md#path-mode-and-domain-mode) support this feature.
 
 <!-- ![Custom footer links in the path theme](../../nstatic/footer-path-custom-links.png) -->
 
-Press managers can also create custom footer links that extend to all
-journal websites, such as for publisher policies.
+Press managers can also create custom footer links that extend to all journal websites, such as for publisher policies.
 
-To do so, create a navigation item and check **Is external**, **For
-footer**, and **Extend to journals**.
+To do so, create a navigation item and check the following checkboxes: **Is external**, **For footer**, and **Extend to journals**.
 
 <!-- ![Custom footer links on a journal website set by a press manager.](../../nstatic/footer-olh.png) -->
 
