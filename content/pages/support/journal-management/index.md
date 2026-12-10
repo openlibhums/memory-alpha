@@ -57,8 +57,8 @@ Use these interfaces to manage the people and contact details displayed on your 
 - [Image guidelines](./image-guidelines.md)  
    Guidance on how and where images appear on the journal site, and image size guidelines.
 
-- [Similarity checker](./similarity-check.md)  
-   Check submitted files for similarity with published work, using iThenticate and the Turnitin plugin.
+- [Checking similarity](./checking-similarity.md)  
+   Check submitted files for similarity with published work, using iThenticate via a Crossref membership or a separate license.
 
 - [Clearing the cache](./clearing-the-cache.md)  
    If recent changes are not appearing on your journal website, you may need to clear the system cache to refresh stored data.
