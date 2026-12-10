@@ -63,7 +63,7 @@ Use these interfaces to manage the people and contact details displayed on your 
 - [Clearing the cache](./clearing-the-cache.md)  
    If recent changes are not appearing on your journal website, you may need to clear the system cache to refresh stored data.
 
-# Related sections
+## Related sections
 
 Other sections cover settings that also affect your journal. Most of them open from other panels on the **Manager** dashboard.
 
