@@ -1,6 +1,6 @@
 # Copyright, submission, publication fees and reviewer guidelines import
 
-This tool allows you to update some article submission specific settings by uploading a CSV file.
+This tool allows you to update some article submission-specific settings by uploading a CSV file.
 
 > [!TIP]
 > You can import settings into multiple journals using this tool.

@@ -4,7 +4,7 @@ Custom forms in Janeway have the following aspects to them:
 
 - Name  
    This field provides the name of the element.
-  In case of a short question, you could put a question in this field. If using a longer question, you may wish to use a more generic description and provide further guidance in the help text.
+  For a short question, you can put the question in this field. If using a longer question, you may wish to use a more generic description and provide further guidance in the help text.
 
 - Kind  
   This determines the type of element, e.g., text field, checkbox, drop-down list etc. For an overview of element types available, see [Element types](#element-types-kind).
@@ -48,12 +48,12 @@ A form element can be one of the following kinds:
 - **Select (drop-down)**  
    This lets you provide a set of options to be displayed in a drop-down list, allowing users to select one.
 
-  To add these options, use the **Choices** field. The options must be separated by the bar (" | ") character. This will look like this: "choice 1|choice 2|choice 2".
+  To add these options, use the **Choices** field. The options must be separated by the bar (" | ") character. This will look like this: "choice 1|choice 2|choice 3".
 
   ![Example drop-down list](../../support/images/element-select.png)
 
 - **Email**  
-   This is a specific text field for emails. It checks if an email address is correctly formatted before a user submits the form and prompts them to edit it, if it is not.
+   This is a specific text field for emails. It checks if an email address is correctly formatted before a user submits the form and prompts them to edit it if it is not.
 
   ![Example email field](../../support/images/element-email.png)
 

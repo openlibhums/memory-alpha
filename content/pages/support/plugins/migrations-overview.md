@@ -20,7 +20,7 @@
   - This plugin allows you to import an export of a Bepress Digital Commons publication into a Janeway instance.
 - Ingenta (active)
   - [GitHub repository](https://github.com/openlibhums/ingenta)
-  - This is a plugin for ingesting back content from the Ingenta platform into Janeway It requires an SGML dump from the publication to be migrated.
+  - This is a plugin for ingesting back content from the Ingenta platform into Janeway. It requires an SGML dump from the publication to be migrated.
 - Back content plugin (active)
   - [GitHub repository](https://github.com/openlibhums/back_content)
   - This plugin allows for fast loading of articles into Janeway.

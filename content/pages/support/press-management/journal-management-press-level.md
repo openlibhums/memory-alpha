@@ -7,8 +7,8 @@ To open the press manager, sign in on the press website, select the account icon
 ## Adding new journals
 
 1. On the press manager, click **Add new journal** and a dialogue window will open with fields to fill in.
-2. Enter a code; a short abbreviation for the journal (not used for any other journal on the press), for example 'orbit' or 'jms'. In path mode, the code appears in the journal's web address. <!-- What is the code limit? Form says 15, DB says 40 -->
-3. Optional: enter a domain if the journal will have its own web address. The domain must already be set up on your web server. \*If this is not yet set up, you can leave this blank and add it later.
+2. Enter a code; a short abbreviation for the journal (not used for any other journal on the press), for example 'orbit' or 'jms'. In [path mode](#path-mode-and-domain-mode), the code appears in the journal's web address. <!-- What is the code limit? Form says 15, DB says 40 -->
+3. Optional: enter a domain if the journal will have its own web address. The domain must already be set up on your web server. If this is not yet set up, you can leave this blank and add it later.
 4. At the bottom of the dialog, click **Add new journal** to finish creating the new journal.
 
 Janeway creates the journal and opens its **General settings** page, where you can add the journal name and other details. To continue setting up the journal, see [Creating a journal](../guides/journal-setup.md#creating-a-journal).
@@ -21,7 +21,7 @@ Janeway creates the journal and opens its **General settings** page, where you c
 Janeway serves journals in one of two ways:
 
 - Path mode  
-   he journal shares the press domain and is identified by its code, for example 'www.pressdomain.com/orbit'.
+   The journal shares the press domain and is identified by its code, for example 'www.pressdomain.com/orbit'.
 - Domain mode  
    The journal has its own domain, for example 'www.orbitjournal.com'.
 

@@ -1,6 +1,6 @@
 # Crossref issue DOI
 
-Janeway supports registering (minting) DOIs for journal issues, in addition to article-level DOIs. Issue DOIs are not registered independently. Instead, they are registered with Crossref when an article in the issue has its article DOI minted. The issue DOI is included in the XML send to Crossref, which will then mint the issue DOI. Only the primary issue to which an article is assigned will have its DOI minted.
+Janeway supports registering (minting) DOIs for journal issues, in addition to article-level DOIs. Issue DOIs are not registered independently. Instead, they are registered with Crossref when an article in the issue has its article DOI minted. The issue DOI is included in the XML sent to Crossref, which will then mint the issue DOI. Only the primary issue to which an article is assigned will have its DOI minted.
 
 > [!NOTE]
 > If an issue contains no articles for which it is the primary issue, its DOI will not be minted.

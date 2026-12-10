@@ -2,9 +2,9 @@
 
 ## VAC (Voluntary Author Contributions)
 
-This plugin allows for tracking of VACs (Voluntary Author Contributions). It, however, does **not** enforce APCs (Article Processing Charges). It will at no point block publication of an article, instead it allows editors to track submissions and their linked VACs and VAC waivers. It will also track whether a VAC has been paid.
+This plugin allows for tracking of VACs (Voluntary Author Contributions). It, however, does **not** enforce APCs (Article Processing Charges). It never blocks publication of an article. Instead, it allows editors to track submissions and their linked VACs and VAC waivers. It will also track whether a VAC has been paid.
 
-VACs can be assigned to specific journal sections/article types. When manuscripts are submitted to these sections the author is able to request a VAC waiver if required. This plugin does not affect the publishing workflow in any way.
+VACs can be assigned to specific journal sections/article types. When manuscripts are submitted to these sections, the author is able to request a VAC waiver if required. This plugin does not affect the publishing workflow in any way.
 
 ## Hypothes.is (annotation)
 
@@ -58,7 +58,7 @@ This plugin imports content from [EPrints](https://www.eprints.org/uk/) into Jan
 
 ## Exports (Janeway integrator)
 
-This plugin is used if Janeway is only used for part of the workflow. Most commonly, when Janeway is used up until the prepublication stage at which the articles are exported to another platform for publication.
+This plugin is used if Janeway is only used for part of the workflow. This is most common when Janeway is used up to the prepublication stage, after which the articles are exported to another platform for publication.
 
 ## Imports
 
@@ -74,7 +74,7 @@ This plugin integrates the Janeway repository platform and journal platform. It 
 
 ## Liquid XSLT
 
-This plugin enables the editing of XSLT on Janeway and to see the effects on articles. Without this plugin, you can still upload XSLT.
+This plugin lets you edit XSLT on Janeway and see the effects on articles. Without this plugin, you can still upload XSLT.
 
 ## Library of Congress
 
@@ -106,7 +106,7 @@ This plugin is part of the developer tools. It supports production scripts to fi
 
 ## Typesetting
 
-This plugin enables the typesetting-stage within Janeway. This is plugin is recommended to be installed by default from versions 1.5 to 1.7. Version 1.8 merges typesetting into core and you will no longer require the plugin separately.
+This plugin enables the typesetting stage within Janeway. This plugin is recommended to be installed by default from versions 1.5 to 1.7. Version 1.8 merges typesetting into core and you will no longer require the plugin separately.
 
 ## Turnitin
 
@@ -116,7 +116,7 @@ More details in the [similarity checker guide](../journal-management/checking-si
 
 ## Archive
 
-This plugin enables Janeway to be used as an archive. It allows for the multiple versions of an article to be present, as well as functionality for versioning or new editions. This is currently used for an online encyclopedia which periodically releases new versions.
+This plugin enables Janeway to be used as an archive. It allows multiple versions of an article to be present, as well as functionality for versioning or new editions. This is currently used for an online encyclopedia which periodically releases new versions.
 
 ## OJS migration
 
@@ -124,7 +124,7 @@ This plugin imports content from [Open Journal Systems](https://openjournalsyste
 
 ## Disqus
 
-This plugin enables the Disqus discussion platform for journal. It is used to add a comment section feature.
+This plugin enables the Disqus discussion platform for journals. It is used to add a comment section feature.
 
 > [!NOTE]
 > Disqus is not GDPR compliant. If you require GDPR compliance, it is recommended to consider Hypothes.is instead.

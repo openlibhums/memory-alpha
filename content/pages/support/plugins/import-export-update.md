@@ -52,7 +52,7 @@ You can update metadata for batches of articles in Janeway, so you don't have to
 > The tool will let you overwrite old data if you leave fields blank, so make sure you start any update project by running an export.
 
 2. Extract the zip file you exported and open the CSV in your spreadsheet software of choice (but be careful with character encoding).
-3. Edit the metadata as desired. You an rearrange the columns but the column names have to stay exactly the same. See the [sample update](../downloadables/sample-update.csv), which shows changes made to the data in [sample import](../downloadables/sample-import.csv). See also the [Metadata field reference](#metadata-field-reference) for details on each field.
+3. Edit the metadata as desired. You can rearrange the columns, but the column names have to stay exactly the same. See the [sample update](../downloadables/sample-update.csv), which shows changes made to the data in [sample import](../downloadables/sample-import.csv). See also the [Metadata field reference](#metadata-field-reference) for details on each field.
 4. Save the CSV file with a name of your choosing.
 5. On the **All articles** page, select **Upload update** and upload your CSV file.
 6. A table will load in your browser showing you the data you uploaded, so you can look it over before importing it. If everything looks good, select **Import**.
@@ -61,7 +61,7 @@ You can update metadata for batches of articles in Janeway, so you don't have to
 
 The table below shows you what actions (i.e. import, export, update) you can perform with each field (yes/no). For example, you can't _import_ article IDs, because Janeway assigns them for you to make sure they're unique. But you can (must) use article IDs during the update process, so Janeway can recognize the articles.
 
-Much the same, while you can put something in **Stage** to send the content to the right part of Janeway on initial import, you can't subsequently _update_ the workflow stage for articles already in the system, because it might break editor or author tasks in progress.
+Similarly, while you can put something in **Stage** to send the content to the right part of Janeway on initial import, you can't subsequently _update_ the workflow stage for articles already in the system, because it might break editor or author tasks in progress.
 
 The table also shows which fields you have to provide during imports and updates, regardless of whether you are changing those fields. For example, when you're importing new articles, you have to provide article titles. You also have to provide article titles when you are updating articles, even if you're not updating the titles but something else, like the keywords.
 
@@ -118,7 +118,7 @@ As a result, the CSV returned for such journals will have additional headers and
 
 The header location is irrelevant, as long as the header matches the name of the field in Janeway exactly.
 
-[^1]: The Janeway ID must only be populated when updating a record that already exists in Janeway. These IDs are allocated by the system and can not be set by the user.
+[^1]: The Janeway ID must only be populated when updating a record that already exists in Janeway. These IDs are allocated by the system and cannot be set by the user.
 
 [^2]: Using a character encoding other than UTF-8 can cause bugs during imports or updates. See “[What is character encoding?](https://www.w3.org/International/questions/qa-what-is-encoding)” These apps save CSVs with UTF-8 by default: OpenRefine, LibreOffice, Google Sheets, and Apple Numbers. However! If you use Microsoft Excel, keep in mind some versions don't automatically create CSV files with UTF-8 character encoding. This may cause punctuation and special characters to be garbled on import. So, when saving, look for the "CSV (UTF-8)" option in the drop-down box.
 
@@ -138,9 +138,9 @@ The header location is irrelevant, as long as the header matches the name of the
 
 [^10]: The workflow stage cannot be changed en masse once the articles are imported, since that might break tasks in progress.
 
-[^11]: You can import PDF galleys with this process using the PDF URI field. The URI must use one of the following schemes: `http`, `https` or `file`. (When using `file` it points a local of the running instance of Janeway, and it does not support netlocs.)
+[^11]: You can import PDF galleys with this process using the PDF URI field. The URI must use one of the following schemes: `http`, `https` or `file`. (When using `file`, it points to a local file on the running instance of Janeway, and it does not support netlocs.)
 
-[^12]: The journal title is generally no longer required for imports as long as the title has already been entered into journal settings. Only use the journal override field if an article has a different journal title than the current journal title on Janeway, as in the case of backlist content originally published under a different title.
+[^12]: The journal title is generally no longer required for imports as long as the title has already been entered into journal settings. Only use the journal override field if an article has a different journal title from the current journal title on Janeway, as in the case of backlist content originally published under a different title.
 
 [^13]: The ISSN override field works in the same way as the journal title override, and it must only be used if you want to display a different ISSN for specific articles in special circumstances.
 

@@ -84,7 +84,7 @@ be redirected to the billing agent's website to complete the process.
 
 Supporter sizes affect the calculation of _**Standard** bands only_ by means of
 the multiplier. If the base band is set to a medium supporter size, then a large
-university will see a slightly higher fee, and small college or research
+university will see a slightly higher fee, and a small college or research
 institute will see a smaller fee.
 
 | Name   | Description          | Multiplier |

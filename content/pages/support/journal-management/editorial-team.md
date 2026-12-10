@@ -58,7 +58,7 @@ The following settings control how editorial groups and members are displayed on
   When enabled, group names are not shown on the editorial team page.
 
 - Enable multi-page editorial team display  
-  When enabled, each editorial group is displayed on its own page. This setting is overwritten by **Enable editorial team display**.
+  When enabled, each editorial group is displayed on its own page. This setting is overridden by **Enable editorial team display**.
 
 - Display Country on Editorial Team Page
   When enabled, and where a group member has an affiliation that has a country listed, the country will be displayed next to their name. If no country is set, nothing is shown.

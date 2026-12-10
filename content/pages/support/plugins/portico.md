@@ -4,7 +4,7 @@ Status: Active
 
 [GitHub repository](https://github.com/openlibhums/portico)
 
-This plugin allows users with editor access to click a button to deposit the full text of a journal issue in the [Portico](https://www.portico.org/).
+This plugin allows users with editor access to click a button to deposit the full text of a journal issue in [Portico](https://www.portico.org/).
 
 ## Before using this plugin
 

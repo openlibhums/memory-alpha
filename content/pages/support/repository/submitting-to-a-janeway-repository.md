@@ -4,10 +4,10 @@ To submit to a repository, you must either already have an account or create one
 
 Once you have an account and are logged in, there are three places you can submit from:
 
-1. Through the website navbar (if enabled by press):
+1. Through the website navbar (if enabled by the press):
    ![A repository's public home page, with Submit article highlighted in the navigation bar.](../images/repositories/repo-submit-frontend.png)
 
-2. From anywhere within the system (not the public facing pages) by clicking your profile in the top-right corner and selecting **Submit**:
+2. From anywhere within the system (not the public-facing pages) by clicking your profile in the top-right corner and selecting **Submit**:
    ![The account menu, opened from the profile icon in the top-right corner, with Submit highlighted.](../images/repositories/repo-submit-profile-backend.png)
 
 3. From the Author dashboard, by clicking **Start new submission** in the **Incomplete submissions** block:
@@ -41,9 +41,9 @@ You will be presented with three options:
    This option lets you upload a new file and will label it "New version". You can also update the metadata.
 
 3. Metadata correction
-   This allows you to make changes to the metadata, without changing the preprint itself; e.g. adding a missing keyword or correcting a typo.
+   This allows you to make changes to the metadata, without changing the preprint itself: for example by adding a missing keyword or correcting a typo.
 
-All three of these will need to be approved by one of the repository managers, changes will only become visible after approval.
+All three of these will need to be approved by one of the repository managers. Changes will only become visible after approval.
 
 You will be able to read the submission requirements by clicking **Review submission requirements** at the bottom of the page after selecting any of these options.
 
@@ -54,4 +54,4 @@ You can also download any previously (approved and unapproved) manuscript files 
 
 ### Supplementary files
 
-You can manage supplementary files through the **Supplementary files** section. Clicking **Manage supplementary files** will open up a page listing the current supplementary files, providing the option to reorder and delete them, as well as provide a new file by providing a link and label for it.
+You can manage supplementary files through the **Supplementary files** section. Clicking **Manage supplementary files** will open up a page listing the current supplementary files, with options to reorder and delete them, and to add a new file by giving its link and label.

@@ -1,6 +1,6 @@
 # Journal management
 
-This section brings together the tools and settings used to manage your journal's website, content, and configuration in Janeway From here you can customize the appearance of your journal site, manage editorial information, create pages and news items, and adjust system settings.
+This section brings together the tools and settings used to manage your journal's website, content, and configuration in Janeway. From here you can customize the appearance of your journal site, manage editorial information, create pages and news items, and adjust system settings.
 
 Most of these tools are available from the Manager dashboard under **Content** or **Journal settings**.
 

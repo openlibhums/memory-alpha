@@ -49,11 +49,11 @@ Custom CSS will be easier to write if you work with the underlying theme used by
 
 Clarity is a theme that is intended to be a more accessible and current alternative to the other three themes. It requires Janeway 1.9+ and the source code is stored in a separate Git repository.
 
-The Clarity theme uses [Bootstrap](https://github.com/twbs/bootstrap) v4.4.1 as a basis, and modifies them with [Clarity theme styles](https://github.com/openlibhums/clarity/tree/main/assets/css).
+The Clarity theme uses [Bootstrap](https://github.com/twbs/bootstrap) v4.4.1 as a basis, and modifies it with [Clarity theme styles](https://github.com/openlibhums/clarity/tree/main/assets/css).
 
 Clarity has basic colour customization built in through four pre-set [colour palettes](https://github.com/openlibhums/clarity/tree/main#colour-palettes).
 
-However, should you need finer grained control, you can use these three variables to modify the main colours:
+However, should you need finer-grained control, you can use these three variables to modify the main colours:
 
 ```css
 [data-clarity-palette]:root {
@@ -65,7 +65,7 @@ However, should you need finer grained control, you can use these three variable
 
 ### Clean
 
-The Clean uses [Bootstrap](https://github.com/twbs/bootstrap) v4.4.1 as a basis and adds a number of [Clean theme styles](https://github.com/openlibhums/janeway/blob/master/src/themes/clean/assets/css/clean.css).
+Clean uses [Bootstrap](https://github.com/twbs/bootstrap) v4.4.1 as a basis and adds a number of [Clean theme styles](https://github.com/openlibhums/janeway/blob/master/src/themes/clean/assets/css/clean.css).
 
 Clean is recommended for Janeway 1.8 and earlier. However, if you have Janeway 1.9 or newer, consider using the Clarity theme.
 

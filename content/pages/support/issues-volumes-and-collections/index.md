@@ -5,4 +5,4 @@ Janeway organizes published articles into issues, which are in turn grouped into
 - [Issues](issues-and-volumes.md)  
   How issues and volumes work in Janeway, the built-in issue type, and how articles are assigned to issues via the Issue manager.
 - [Collections](collections.md)  
-  How collections differ from issues, and how organize collections that don't follow the regular volume/issue order.
+  How collections differ from issues, and how to organize collections that don't follow the regular volume/issue order.

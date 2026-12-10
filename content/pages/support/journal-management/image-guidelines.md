@@ -26,7 +26,7 @@ The maximum height of the image is 90px, but the width is not limited, making it
 SVG format is ideal so that the logo stays sharp at any size. PNG is the next best format.
 
 > [!TIP]
-> Ensure accessible colour contrast in your logo between the colour used for text and the colour behind them. The contrast ratio should be at least 4.5:1.
+> Ensure accessible colour contrast in your logo between the colour used for text and the colour behind it. The contrast ratio should be at least 4.5:1.
 
 > [!TIP]
 > Avoid small text or detail in your logo, as it may be difficult to read when the logo is displayed at 90px high.
