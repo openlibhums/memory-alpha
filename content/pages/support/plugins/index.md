@@ -112,7 +112,7 @@ This plugin enables the typesetting-stage within Janeway. This is plugin is reco
 
 This plugin sends submitted files to Turnitin's iThenticate service for similarity reports, and shows the results in the editorial workflow.
 
-More details in the [similarity checker guide](../journal-management/similarity-check.md).
+More details in the [similarity checker guide](../journal-management/checking-similarity.md).
 
 ## Archive
 
