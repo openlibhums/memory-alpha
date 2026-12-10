@@ -19,7 +19,7 @@ When people submit to your journal, they have to select a licence from this list
   The text of the licence, detailing the permissions and the restrictions associated with it.
 
 - **Order**  
-  The order in which the licence will appear in the list. This can be set here through numerical ordering (e.g., “1” denotes that it will be first in the list) or changed via drag and dropping the licences on the **Current licences** list view.
+  The order in which the licence will appear in the list. This can be set here through numerical ordering (e.g., “1” denotes that it will be first in the list) or changed by dragging and dropping the licences on the **Current licences** list view.
 
 - **Available for submission**  
   If this box is checked, this licence can be selected when people submit to your journal.

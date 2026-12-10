@@ -12,7 +12,7 @@ Some aspects of the submission page can also be edited through [**Submission set
 
 The reason these can be accessed and edited from two places is that submission information is displayed in two places: on the submissions webpage and as part of the submission process. Changing the content in one location will automatically change it in the other, so you do not have to update each one individually.
 
-For example, if you edit your copyright notice through either the **Submission page items** or **Submission settings**, Janeway will automatically update the copyright notice on both the submission page and on the submission process.
+For example, if you edit your copyright notice through either the **Submission page items** or **Submission settings**, Janeway will automatically update the copyright notice on both the submission page and in the submission process.
 
 In the example below, you can see the copyright notice for the Open Library of Humanities Journal as it appears on https://olh.openlibhums.org/submissions/.
 
@@ -40,17 +40,15 @@ There are three types of custom submission page items you can create using this.
 ![A custom item on the submission information page, showing the heading and  page text.](../../support/images/custom-submission-page-item.png)
 
 - **Special displays**  
-   There are two types of special displays, Licences and Sections. These will display the licence and article type (section) information for your journal. It will take the information supplied through the [Licence manager](./licence-manager.md) and [Sections (article types)](../article-management/article-sections.md).
+   There are two types of special displays: Licences and Sections. These will display the licence and article type (section) information for your journal. They take the information supplied through the [Licence manager](./licence-manager.md) and [Sections (article types)](../article-management/article-sections.md).
 
 - **Setting-based displays**  
-   You can also set a title and select a setting to display. This will then display the text / information set as part of the setting - this will allow consistency and ensures text only needs to be updated in one place. If you wish to check the content of the setting, the best way to do so is:
+   You can also set a title and select a setting to display. This will then display the text / information set as part of the setting - this keeps the text consistent and means it only needs to be updated in one place. If you wish to check the content of the setting, the best way to do so is:
   1. Go to the **Manager dashboard**
   2. Go to **All settings**
   3. Search for the setting you wish to check.
 
-For example, if you wish to display the acceptance criteria, using the acceptance criteria setting:
-
-The submission page items custom text page, the title and setting name have been provided.
+For example, if you wish to display the acceptance criteria, using the acceptance criteria setting: the custom text page for submission page items, with the title and setting name will be filled in.
 
 ![The form for a submission page item.](../../support/images/custom-submission-setting.png)
 

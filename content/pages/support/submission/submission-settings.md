@@ -1,6 +1,6 @@
 # Submission settings
 
-The submission settings are accessed through the manager dashboard under **Submission** and clicking **Submission settings**. From here, you can configure the submission process, text blocks which overlap with the submission page and submission notifications.
+To open the submission settings, go to the manager dashboard and click **Submission settings** under **Submission**.From here, you can configure the submission process, text blocks which overlap with the submission page and submission notifications.
 
 !["The manager dashboard with submission settings highlighted."](../../support/images/manager-submission-settings.png)
 
@@ -16,7 +16,7 @@ The submission settings are accessed through the manager dashboard under **Submi
   This controls a small set of settings related to authors and abstracts.
 
 - [**Submission page text**](#submission-page-text)  
-  This controls the text that makes up the submission page - e.g. focus and scope, copyright notice, acceptance criteria, etc.
+  This controls the text that makes up the submission page, such as the focus and scope, copyright notice and acceptance criteria.
 
 - [**Submission files**](#submission-files)  
    This controls settings around the manuscript files.
@@ -31,7 +31,7 @@ The settings found here relate to disabling or limiting submission:
 You can also limit access to submission by requiring users to create an account before being allowed to submit an article. When a user without an account attempts to submit, they will be directed to a page where they can create a new account.
 
 - **Limit access to submission**, **submission access request text**, and **Submission access request contact**  
-   Checking this box limits access to submission to registered users. The textbox allows you to display a message to users requesting submission access. This contact sets the address to whom submission access requests will be sent.
+   Checking this box limits access to submission to registered users. The textbox allows you to display a message to users requesting submission access. This contact sets the address to which submission access requests will be sent.
 
 Staff members will also be able to see and process access requests in the platform. See [**Managing submission access**](managing-submission-access.md).
 

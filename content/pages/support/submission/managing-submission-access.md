@@ -14,7 +14,7 @@ When they click **Start submission**, they are brought to an access request page
 
 ## Processing access requests
 
-Access requests are sent by email to the contact specified in the submission settings, who then need to follow the link to process them by approving or denying them.
+Access requests are sent by email to the contact specified in the submission settings, who then needs to follow the link to process them by approving or denying them.
 
 Requests can be viewed within Janeway by users with staff access. For staff, a new option will be available on the journal manager page under **Submission** called **Manage access requests**.
 

@@ -66,13 +66,13 @@ However, there may be multiple access events if the user takes multiple actions,
 Similarly, if a user accesses an article on multiple devices, such as their laptop and their phone, multiple events will be recorded.
 
 > [!NOTE]
-> Janeway needs to use IP addresses to make sure double-clicks or page refreshes are not recorded as new events, but we do not store original IP addresses, only fingerprints (hashes) that cannot be used to recover the original.
+> Janeway needs to use IP addresses to make sure double-clicks or page refreshes are not recorded as new events, but Janeway does not store original IP addresses, only fingerprints (hashes) that cannot be used to recover the original.
 
 ### Filtering out bad traffic
 
 It is up to server administrators who install and run Janeway to make sure that the installation is not bogged down with exploitative traffic from bots and scrapers. This is because the most effective solutions sit outside Janeway and filter out bad actors before they reach the application layer.
 
-With OLH-managed installations, we use two methods:
+With OLH-managed installations, Janeway uses two methods:
 
 - Since 2025, after a sharp rise in extractive LLM-related traffic, we are trialling using a web firewall utility like Anubis, which poses an algorithmic challenge that makes it computationally expensive for most extractive crawlers to continue. Recognized traditional search and archive indexers like Google Scholar, Crossref, Web of Science, EBSCO, and ProQuest are able to pass through this firewall. Other indexers like DOAJ receive content by direct deposit and so are not affected.
 - We limit the rate of traffic that comes in rapid succession from the same actor.
@@ -87,9 +87,9 @@ The only current COUNTER metric Janeway could potentially provide is the total g
 
 COUNTER has historically been focused on showing usage attributable to a particular institution, so that the institution’s subscription cost for paywalled content can be justified. This is why some of the most widely used COUNTER reports omit "Open" and "Free to read" content.
 
-There are some reports that include "Open" and "Free to read" content, but these reports are less meaningful if the usage cannot be attributed to an institution, according to libraries we have worked with in the past.
+There are some reports that include "Open" and "Free to read" content, but these reports are less meaningful if the usage cannot be attributed to an institution, according to libraries OLH and Janeway have worked with in the past.
 
-As a diamond open-access platform, Janeway does not track readers’ institutions. Readers are not required to log into anything, and we avoid making inferences about IP addresses. As a result, we would not be able to provide institution data in any COUNTER reports, were we to implement the standard. This is one of the main reasons we have not yet implemented COUNTER.
+As a diamond open-access platform, Janeway does not track readers’ institutions. Readers are not required to log into anything, and Janeway avoids making inferences about IP addresses. As a result, Janeway would not be able to provide institution data in any COUNTER reports, were Janeway to implement the standard. This is one of the main reasons Janeway has not yet implemented COUNTER.
 
 ### Comparison to COUNTER usage data processing rules
 
@@ -97,7 +97,7 @@ Janeway and COUNTER have some of the same methods for processing usage data. The
 
 There are also several differences that are worth noting.
 
-- COUNTER recommends blocking bots and crawlers with a block-list, whereas we use the methods described in [Filtering out bad traffic](#filtering-out-bad-traffic).
+- COUNTER recommends blocking bots and crawlers with a block-list, whereas Janeway uses the methods described in [Filtering out bad traffic](#filtering-out-bad-traffic).
 - COUNTER makes a distinction in how fully the user accesses or captures the content of an item, which they call the metric type. They categorize surface encounters such as viewing of metadata records and sharing a link to an item with someone else “investigations”, and they categorize more substantive views or downloads of full text or actual content as “requests”. Janeway does not distinguish between these types, and instead either records the access or not, depending on which link is used, and whether the actor can get through the firewall, as described above.
 - COUNTER requires a separate access method for text and data mining (TDM), whereas Janeway does not make a distinction between TDM and other requests.
 - COUNTER requires usage data to be available programmatically via an API with a standardized JSON/TSV structure, whereas Janeway usage data is provided with a custom data model and is not available via an API.

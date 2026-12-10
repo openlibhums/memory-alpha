@@ -13,13 +13,13 @@ No editors are selected by default, so every editor is notified until you select
 You can use sections (also referred to as article types) to notify editors responsible for specific types of content. For example, you could notify your book reviews editor only about submissions to the Book reviews section. To do this, you must first set up the submission sections. See [sections](../article-management/article-sections.md) for more information on these setting up. Once the required sections are set up, complete the following steps to set up editor notifcations for them:
 
 1. If not already open, open the **Sections (article types)** page from the manager dashboard.
-2. Click **Edit** next to the section.
+2. Click **Edit** next to the section you want to set up submission notifications for.
 3. If you want to notify section-editors, under **Section editors**, select those you wish to notify. The list shows the users with the section editor role on your journal.
 4. If you want to notify editors, under **Editors**, select those you wish to notify. The list shows the users with the editor role on your journal.
 5. Click **Edit section** to save your changes.
 
 > [!NOTE]
-> Section-editor notifications can only be done through sections. Even if you do not use sections, every Janeway journal will have a default section through which section-editors can be notified.
+> Notifications for section editors can only be set up through sections. Even if you do not use sections, every Janeway journal will have a default section through which section-editors can be notified.
 
 ### Automatically assingning editors
 

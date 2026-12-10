@@ -21,7 +21,7 @@ You can also create more stylesheets that apply to a custom set of journals. Sel
 
 ## Creating resets by theme
 
-If you want to make changes for more than one journal, we recommend making cross-site stylesheets for each Janeway [theme](../journal-management/themes.md).
+If you want to make changes for more than one journal, it is recommended to make cross-site stylesheets for each Janeway [theme](../journal-management/themes.md).
 
 Organizing custom stylesheets by theme makes sense because Janeway’s themes use different underlying HTML and CSS frameworks (see [**Theme resources**](#theme-resources)).
 
