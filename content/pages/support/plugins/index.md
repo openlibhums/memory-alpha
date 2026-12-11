@@ -69,7 +69,9 @@ This plugin can be used to import articles, metadata and editorial teams into Ja
 This plugin imports content from [Ingenta](https://www.ingenta.com/) into Janeway. It is used for migrations between platforms.
 
 ## Preprints
+
 <!-- What should be linked here, Andy?-->
+
 This plugin integrates the Janeway repository platform and journal platform. It allows Janeway to create a preprint in the repository from a manuscript file on the journal platform. Multiple versions of the preprint can be created and peer reviews can be included if needed. All of the aforementioned can be linked to the published manuscript.
 
 ## Liquid XSLT

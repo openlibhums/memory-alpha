@@ -4,7 +4,7 @@ A theme determines the layout and appearance of a journal's public website. All 
 
 Janeway has three themes: OLH, Material and Clean. <!-- From Janeway 1.9, a fourth theme, Clarity, is available. -->
 
-## Comparign the themes
+## Comparing the themes
 
 | Theme    | Based on                                       | Main differences                                                                                                         |
 | -------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
@@ -22,12 +22,17 @@ For the framework versions and the CSS variables each theme provides, see [Theme
 
 Some display settings only work with specific themes:
 
-| Setting                            | Where to find it    | Themes                       |
-| ---------------------------------- | ------------------- | ---------------------------- | ------------- | --- |
-| **Enable journal title in navbar** | **Styling**         | Clean and OLH. Not Material. |
-| **Full width navbar**              | **Styling**         | Material only.               |
-| **Press override image**           | **Images**          | Not Material.                |
-| <!--                               | **Clarity palette** | **General**                  | Clarity only. | --> |
+| Setting                            | Where to find it | Themes                       |
+| ---------------------------------- | ---------------- | ---------------------------- |
+| **Enable journal title in navbar** | **Styling**      | Clean and OLH. Not Material. |
+| **Full width navbar**              | **Styling**      | Material only.               |
+| **Press override image**           | **Images**       | Not Material.                |
+
+<!--
+
+| **Clarity palette** | **General**                  | Clarity only. |
+
+-->
 
 On Material, a wide logo and navigation links can overlap on narrow screens. If your journal has five or more navigation links, group similar links in a drop-down menu.
 

@@ -1,24 +1,22 @@
 # Contributing to Janeway documentation
 
-Work-in-process note: This page could explain how people including us and
-our clients should contribute documentation. It would need several
-sections, including what style to write in, using GitHub effectively, and
-how the docs are organized, but to get started, we just have a section on
-how to name files and folders.
+We welcome contributions ranging from small edits to full pages. This guide aims to get you started.
 
 ## Creating and editing pages
 
 All the pages of the support site are generated from text files stored under
-`content/pages/support/` in this repository. Old documentation can be found at
+`content/pages/support/` in this website’s
+[GitHub repository](https://github.com/openlibhums/memory-alpha).
+Old documentation can be found at
 `content/old-docs/` while the support site is being built.
 
 Pages for the support site should be written in GitHub-flavoured Markdown (GFM).
 Image files should be added under `content/pages/support/images/`. All the content
-can be edited on GitHub, so that you can make use of the Preview tab in GitHub.
+can be edited on GitHub, so that you can make use of the **Preview** tab in GitHub.
 
 When creating Git commits, create a dedicated branch if you are working in
 a code editor on your computer, or commit them to the perpetual branch
-`copyediting` if you are working on GitHub.com, and open pull requests
+`copyediting` if you are an OLH staff member using on GitHub.com, and open pull requests
 into main from the branch you committed to. If you need help
 with anything related to commits, branches, or pull requests, please get
 in touch with our developers.

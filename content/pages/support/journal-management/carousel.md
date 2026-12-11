@@ -54,7 +54,7 @@ Buttons below each column allow you to **Select all** or **Remove all** items.
 
 Articles can be added automatically or selected manually.
 
-To show recent articles automatically, slect the **Latest articles** checkbox and set the **Maximum number of articles** to display. For example, if **Latest articles** is selected and the maximum is 4, the carousel will display the four most recently published articles.
+To show recent articles automatically, select the **Latest articles** checkbox and set the **Maximum number of articles** to display. For example, if **Latest articles** is selected and the maximum is 4, the carousel will display the four most recently published articles.
 
 If you prefer to curate the carousel manually, move articles from **Available** to **Chosen** using the selection interface.
 

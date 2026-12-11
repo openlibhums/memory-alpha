@@ -4,7 +4,9 @@ Janeway notifies both correspondence authors and editors when submissions are co
 
 ## Setting up general submission notifications
 
-On the Manager dashboard, in the **Submission** panel, click **Submission settings**. 2. Under **Editors notified on submission**, select the editors to notify. The list shows the users with the editor role on your journal. 3. Click **Submit** to save your changes.
+1. On the Manager dashboard, in the **Submission** panel, click **Submission settings**.
+2. Under **Editors notified on submission**, select the editors to notify. The list shows the users with the editor role on your journal.
+3. Click **Submit** to save your changes.
 
 No editors are selected by default, so every editor is notified until you select specific editors.
 

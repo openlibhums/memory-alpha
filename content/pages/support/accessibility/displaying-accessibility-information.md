@@ -4,7 +4,7 @@
 
 Janeway 1.9 introduced an **Accessibility** page linked from the footer.
 By default, this only shows the platform accessibility information,
-however, there are settings to include custom specific information press-specific or journal-specific information. Journal information can only be displayed if the setting **Allow journal accessibility information** is switched on at press level. It is off by default.
+however, there are settings to include custom press-specific or journal-specific information. Journal information can only be displayed if the setting **Allow journal accessibility information** is switched on at press level. It is off by default.
 
 ## Enter press accessibility information
 
