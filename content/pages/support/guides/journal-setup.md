@@ -93,7 +93,7 @@ For more information, see [Journal settings](../journal-management/journal-setti
 
 ### Designing your journal
 
-Janeway has three themes: Clean, Material and OLH. They share the same features and content, but differ in layout and how prominently they use images.Clean is the most theme The theme setting is found on the **General** page under **Journal settings**.
+Janeway has three themes: Clean, Material and OLH. They share the same features and content, but differ in layout and how prominently they use images. Clean is the most accessible of the three. The theme setting is found on the **General** page under **Journal settings**.
 
 <!--Janeway from 1.9 onwards has four themes: Clean, Material, OLH and Clarity. Clarity is only available from 1.9 onwards. They share the same features and content, but differ in layout and how prominently they use images.
 Clarity is the most accessible theme as of 1.9, and Clean is the most accessible before 1.9. The theme setting is found on the **General** page under **Journal settings**. -->
@@ -181,7 +181,7 @@ The submission process set-up has four parts, all reached from the manager dashb
    This lets you set up additional submission fields and questions.
 
 > [!TIP]
-> You may wish to leave submissions disabled until your sections, licences, review settings, and editor accounts are set up. It is easier to handle handle submissions when everything is ready, though this is not necessary.
+> You may wish to leave submissions disabled until your sections, licences, review settings, and editor accounts are set up. It is easier to handle submissions when everything is ready, though this is not necessary.
 
 For more information, see [Submissions](../submission/index.md).
 

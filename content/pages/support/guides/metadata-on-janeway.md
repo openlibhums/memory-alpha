@@ -187,7 +187,7 @@ CRediT data is distributed by Janeway in these places:
   - in Crossref deposits (XML)
   - metadata imports and exports (via the **Imports** plugin)
   - the repository system
-  -  deposits (via the **** plugin)
+  - DataCite deposits (via the **DataCite** plugin)
 -->
 
 Typesetters have access to CRediT data and are encouraged to encode it in any JATS XML they produce for Janeway.

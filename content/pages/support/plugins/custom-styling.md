@@ -1,6 +1,7 @@
 # Custom styling
 
 Status: Active
+
 [GitHub repository](https://github.com/openlibhums/customstyling)
 
 This is a Janeway plugin that allows a staff member to add custom CSS directives to a journal or press site, giving the user control over the styling of each site.
@@ -47,7 +48,7 @@ Custom CSS will be easier to write if you work with the underlying theme used by
 
 ### Clarity
 
-Clarity is a theme that is intended to be a more accessible and current alternative to the other three themes. It requires Janeway 1.9+ and the source code is stored in a separate Git repository.
+Clarity is a theme that is intended to be a more accessible and current alternative to the other three themes. It requires Janeway 1.9+.
 
 The Clarity theme uses [Bootstrap](https://github.com/twbs/bootstrap) v4.4.1 as a basis, and modifies it with [Clarity theme styles](https://github.com/openlibhums/clarity/tree/main/assets/css).
 

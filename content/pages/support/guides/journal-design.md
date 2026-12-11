@@ -33,14 +33,20 @@ For sizes and formats, see [Image guidelines](../journal-management/image-guidel
 
 The theme determines the layout and appearance of a journal's website. All themes give readers the same content and features, but they differ in layout, how they display images, and in how well they suit custom styling.
 
-Janeway comes with three themes: OLH, Material and Clean. <!-- From Janeway 1.9, a fourth theme, Clarity, is available.
+Janeway comes with three themes: OLH, Material and Clean.
+
+<!--
+
+From Janeway 1.9, a fourth theme, Clarity, is available.
 
 | Theme                           | Choose it if                                                                                                                               |
-| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | --- |
-| Clarity (Janeway 1.9 and later) | You want the most accessible theme, with a choice of colour palettes.                                                                      |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
 | Clean                           | You want a minimal design with fewer images. It is the most accessible theme pre-Janeway 1.9.                                              |
 | OLH                             | You want Janeway's default theme. It offers a wide range of CSS colour variables for custom styling.                                       |
-| Material                        | You want a layout based on Google's Material Design. Material is the hardest theme to customize, and doesn't support some display options. | --> |
+| Material                        | You want a layout based on Google's Material Design. Material is the hardest theme to customize, and doesn't support some display options. |
+| Clarity (Janeway 1.9 and later) | You want the most accessible theme, with a choice of colour palettes.                                                                      |
+
+-->
 
 To change the theme, on the **Manager** dashboard, click **General**, choose a theme under **Journal theme**, and save by clicking **Submit**.
 
@@ -70,13 +76,13 @@ Upload your journal's images on the **Images** page. Most of them are defaults: 
 
 For recommended sizes and more information on where each image appears, see [Image guidelines](../journal-management/image-guidelines.md).
 
-## Seting up the homepage
+## Setting up the homepage
 
 On the **Home page** settings page, you can choose what features appear on the journal homepage and in what order. Features include a carousel, the current issue, featured articles, popular articles and news.
 
 For each feature and its options, see [Homepage customization](../journal-management/homepage-customization.md). For the carousel, see [Carousel configuration](../journal-management/carousel.md).
 
-## Seting up navigation and the footer
+## Setting up navigation and the footer
 
 The navigation bar links to the main pages of your journal's website. You can turn the built-in links on or off, and add your own. See [Navigation](../journal-management/navigation.md).
 

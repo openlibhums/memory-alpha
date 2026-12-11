@@ -67,7 +67,7 @@ Staff users can:
 
 Superuser status allows a user to bypass most role-based permissions restrictions. This effectively allows the user to see most views in Janeway.
 
-There are some cases in which superusers cannot access a page.. For example, sometimes Janeway only gives access if the user is assigned to a particular task, or if the user was sent a particular contact message.
+There are some cases in which superusers cannot access a page. For example, sometimes Janeway only gives access if the user is assigned to a particular task, or if the user was sent a particular contact message.
 
 ## Granular manager permissions
 

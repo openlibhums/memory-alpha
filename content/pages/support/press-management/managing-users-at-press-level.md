@@ -9,7 +9,7 @@ You can see what roles and permissions any given user has across all journals. Y
 
 If one person has more than one account, you can merge the accounts into one. This often happens when someone changes institution and creates a new account because they can no longer use their old email address.
 
-You merge accounts at press level, so a merge covers every journal on the press. Only users with staff permission can merge accounts. You can't merge superuser accounts, this will result in a server error
+You merge accounts at press level, so a merge covers every journal on the press. Only users with staff permission can merge accounts. You can't merge superuser accounts; this will result in a server error.
 
 On the **Merge user accounts** page, you choose two accounts: one under **Merge from** and one under **Merge into**.
 

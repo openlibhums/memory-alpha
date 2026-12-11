@@ -10,7 +10,7 @@ Custom forms in Janeway have the following aspects to them:
   This determines the type of element, e.g., text field, checkbox, drop-down list etc. For an overview of element types available, see [Element types](#element-types-kind).
 
 - Choices  
-   The **Choices** field is used in the 'Select(drop-down)' element. It will, however, always appear. If you are not using the 'Select(drop-down)' element, you should ignore it.
+   The **Choices** field is used in the 'Select (drop-down)' element. It will, however, always appear. If you are not using the 'Select (drop-down)' element, you should ignore it.
 
 - Required  
    Checking this box will make it obligatory for users to complete that specific field. This means that they cannot submit the form without doing so. Unchecking it means that it will become optional.
