@@ -49,3 +49,6 @@ If you reject the article, there will be an opportunity to provide an explanatio
 Accepting the article will move it into Copyediting, skipping peer review. You can do this for editorials or other submissions that do not require peer review.
 
 If you try to move an article you wrote into review, you will initially be blocked from doing so and shown a security warning. If you override the warning, all other editors will be notified.
+
+**Previous:** [Editor guide overview](./editor-guide-overview.md).
+**Next:** [Review](./editor-guide-to-review.md), or [Copyediting](./editor-guide-to-copyediting.md) if you accept the article without review.

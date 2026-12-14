@@ -11,6 +11,8 @@ This stage covers typesetting and proofreading of typeset files. This guide will
 - [An overview of the proofing workflow.](#proofing)
 - [Information on managing typeset files.](#managing-typesetting-files)
 - [Managing image and figure files](#image-and-figure-files).
+- [Advanced styling with CSS and XSL files.](#advanced-styling)
+- [Finishing the typesetting stage.](#finishing-up)
 
 ## The typesetting stage
 
@@ -108,6 +110,12 @@ There is no limit on the number of typesetters you can assign at one time.
 > [!TIP]
 > Typesetters automatically access all images/figure files uploaded by the author and the article metadata. Verify metadata is production-ready via **Actions > View metadata** before assignment.
 
+### Typesetting guidelines
+
+Typesetters see your journal's typesetting guidelines on their assignment page. To change them, edit the **Typesetting guidelines** setting: on the Manager dashboard, click **All settings** and search for `typesetting_guide`.
+
+![The All settings page filtered by "typesetting_guide", showing the Typesetting guidelines setting.](../images/typesetting-guidelines.png)
+
 ### Reviewing the typesetting task
 
 Once the typesetter has completed their task, you will receive an email notification.
@@ -121,7 +129,7 @@ You can now review the typesetting task and select one of the following three op
 - **Proofing required**  
   Accept the typeset files and record the decision to send the files for proofing.
 - **Accept**  
-   If no (further) proofing or corrections are required, you can accept the files and end the typesetting stage.
+   If no (further) proofing or corrections are required, you can accept the files. To finish the stage, see [Finishing up](#finishing-up).
 
 ![The manage assignment block, where an author can make decisions about the typesetting assignment.](../images/workflow/editor-typesetting-review-typesetting-decision.png)
 
@@ -193,7 +201,7 @@ On this page, you can do the following:
 
 ### Image and figure files
 
-HTML and XML files uploaded to Janeway will be scanned to detect graphic, figure or img tags. If no image file matching the tag is found, Janeway will display a missing image warning on the main typesetting page. You can load up images against a typeset file by clicking **Edit** on the typeset file and scrolling to the **Image files** section.
+Janeway scans uploaded HTML and XML files for graphic, figure and img tags. If no image file matches a tag, Janeway shows a missing image warning on the main typesetting page. You can load up images against a typeset file by clicking **Edit** on the typeset file and scrolling to the **Image files** section.
 
 For each missing image file, Janeway will present you with a block where you can either upload a new image file or select an existing one from the images already linked to the article.
 
@@ -206,7 +214,7 @@ For each missing image file, Janeway will present you with a block where you can
 
 ## Advanced styling
 
-The following information is aimed at advanced users, comfortable with CSS / XSL. If a journal has special styling requirements and you are unable to address this yourself, contact your publisher or system administrator.
+This section is for advanced users who are comfortable with CSS and XSL. If a journal has special styling requirements that you can't meet yourself, contact your publisher or system administrator.
 
 ### CSS file
 
@@ -222,8 +230,18 @@ Janeway's XSL Transformation process uses a version-controlled XSL (Extensible S
 > [!WARNING]
 > Changing an XML file's XSL may cause it to render differently. Only do this _before_ sending the file for proofreading.
 
-## Typesetting guidelines setting
+## Finishing up
 
-The typesetting guidelines shown to the typesetters can be edited through the **Typesetting guidelines** setting. This setting can be found through **All settings** on the Manager dashboard.
+When the galleys are ready and no further corrections or proofreading are needed, you can complete the typesetting stage:
 
-![The All settings page filtered by "typesetting_guide", showing the Typesetting guidelines setting.](../images/typesetting-guidelines.png)
+1. Under **Actions**, click **Complete typesetting**.
+2. Check the message in the window that opens, then click **Complete**.
+
+If you use the standard workflow, the article moves to pre-publication. If typesetting is the last stage in your journal's workflow, completing it ends the workflow.
+
+> [!WARNING]
+> If any typesetting or proofreading tasks are still open, Janeway lists them in the window before you complete the stage. Completing the stage cancels these tasks and notifies the people assigned to them.
+
+**Previous stage:** [Copyediting](./editor-guide-to-copyediting.md).
+**Next stage:** [Pre-publication](./editor-guide-to-prepub.md).
+**Optional:** [Typesetting with Pandoc](./editor-guide-to-typesetting-with-pandoc.md).

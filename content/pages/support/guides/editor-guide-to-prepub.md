@@ -93,3 +93,6 @@ Once you have completed all the steps, you are ready to publish the article. The
 Once you click **Publish this article**, the article is scheduled. Once an article is live, you can see it on the Articles page and you may wish to check if all files display correctly. For information on managing articles after publication, see: [Article management](../article-management/articles-management.md).
 
 The publishing workflow is now complete – congratulations on your finished article!
+
+**Previous stage:** [Typesetting](./editor-guide-to-typesetting.md).
+**After publication:** [Article management](../article-management/articles-management.md).
