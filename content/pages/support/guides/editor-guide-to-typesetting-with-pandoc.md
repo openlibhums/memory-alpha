@@ -29,3 +29,6 @@ On the file editor, you can find a table with all HTML and XML galleys in your j
 > A rich text editor will display content as it will appear on the page (like Microsoft Word or Google Docs). A plain text editor will display the code, rather than how the content will appear on the page.
 
 You can now edit the galley and save it. Changes made through this editor cannot be undone once you have saved the galley. If you are making changes to an already published article, the changes will be visible to readers once you have saved the galley. Missing images must not be uploaded through this editor, but through the [**Image manager**](./editor-guide-to-typesetting.md#image-and-figure-files) within the typesetting interface.
+
+**Part of:** [Typesetting](./editor-guide-to-typesetting.md).
+**Next stage:** [Pre-publication](./editor-guide-to-prepub.md).

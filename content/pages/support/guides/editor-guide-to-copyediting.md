@@ -58,3 +58,6 @@ If you want to make further requests from the copyeditor after accepting/closing
 ## Finishing up
 
 When copyediting is complete, click **Complete copyediting** to move the article to typesetting (if you are using the standard workflow).
+
+**Previous stage:** [Review](./editor-guide-to-review.md).
+**Next stage:** [Typesetting](./editor-guide-to-typesetting.md).

@@ -146,4 +146,6 @@ To complete the Review stage, you can either:
 - Accept the article and move it into the next stage.
 - Decline the article and remove it from the publishing workflow.
 
-If using the standard workflow, the stage after Review is Copyediting.
+**Previous stage:** [Submission](./editor-guide-to-submission.md).
+**Next stage:** [Copyediting](./editor-guide-to-copyediting.md).
+**Optional:** [Draft decisions](./editor-guide-to-draft-decisions.md).

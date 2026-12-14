@@ -54,3 +54,6 @@ For editors, this process will look like the following:
 
 > [!NOTE]
 > Do not start filling in the **Add a draft decision** form – the section editor will already have drafted an email to the author in **Existing draft decisions**.
+
+**Part of:** [Review](./editor-guide-to-review.md).
+**Next stage:** [Copyediting](./editor-guide-to-copyediting.md).
