@@ -60,7 +60,20 @@ hr {
 a {
   color: inherit;
 }
-
+:not(pre) > code {
+  background: var(--clr-alpha-white-tenth-darker);
+  font-family: var(--ff-space-mono-regular);
+  padding: var(--space-3xs);
+  line-height: 2;
+}
+pre {
+  background: var(--clr-alpha-white-tenth-darker);
+  font-family: var(--ff-space-mono-regular);
+  padding: var(--space-3xs);
+  line-height: 2;
+  max-width: 80ch;
+  overflow-x: auto;
+}
 table {
   border-collapse: collapse;
   width: 100%;

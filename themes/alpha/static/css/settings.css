@@ -33,6 +33,9 @@
   /* Theme colours */
   --clr-alpha-black: #262522;
   --clr-alpha-white: #fdf3e3;
+  --clr-alpha-white-tenth-darker: oklch(
+    from var(--clr-alpha-white) calc(l - 0.1) c h
+  );
   --clr-alpha-blue: #36565f;
   --clr-alpha-red: #bb4e30;
   --clr-alpha-yellow: #c08031;
