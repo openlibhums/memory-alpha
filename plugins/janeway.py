@@ -138,8 +138,9 @@ class MarkoMarkdownReader(BaseReader):
         """Parse using Marko"""
 
         self._source_path = source_path
-        markdown = Markdown(extensions=[GFM, JanewayMarkoExtension])
-        ast = Markdown(extensions=[GFM, JanewayMarkoExtension], renderer=ASTRenderer)
+        extensions = [GFM, JanewayMarkoExtension, 'footnote']
+        markdown = Markdown(extensions=extensions)
+        ast = Markdown(extensions=extensions, renderer=ASTRenderer)
         with pelican_open(source_path) as text:
             # Render to AST to pull some content out as metadata
             parsed_ast = ast(text)
