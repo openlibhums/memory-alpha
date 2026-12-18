@@ -1,5 +1,6 @@
 from datetime import datetime
 import logging
+import html
 import os
 import re
 from tempfile import NamedTemporaryFile
@@ -123,6 +124,14 @@ class JanewayRendererMixin:
         }
         template = JINJA_ENV.get_template("components/rendered_link.html")
         return template.render(context)
+
+
+    def render_fenced_code(self, element):
+        """
+        Make sure scrollable elements are focusable.
+        """
+        rendered_pre = super().render_fenced_code(element)
+        return '<pre tabindex="0"' + rendered_pre[4:]
 
 
 JanewayMarkoExtension = MarkoExtension(
