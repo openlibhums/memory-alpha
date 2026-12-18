@@ -33,13 +33,15 @@
   /* Theme colours */
   --clr-alpha-black: #262522;
   --clr-alpha-white: #fdf3e3;
+  --clr-alpha-white-tenth-darker: oklch(
+    from var(--clr-alpha-white) calc(l - 0.1) c h
+  );
   --clr-alpha-blue: #36565f;
+  --clr-alpha-blue-tenth-lighter: oklch(
+    from var(--clr-alpha-blue) calc(l + 0.1) c h
+  );
   --clr-alpha-red: #bb4e30;
   --clr-alpha-yellow: #c08031;
-
-  /* Semantic colours */
-  --clr-background: var(--clr-alpha-black);
-  --clr-foreground: var(--clr-alpha-white);
 
   /* Font families */
   --ff-poppins-regular: "Poppins Regular", sans-serif;
@@ -92,6 +94,52 @@
   --container-max-width: 72rem;
   --container-padding-small: 1rem;
   --container-padding-large: 2rem;
+
+  /* Flow space */
+  --flow-space-h2: var(--space-l);
+  --flow-space-h3: var(--space-m);
+  --flow-space-h4: var(--space-m);
+  --flow-space-h5: var(--space-m);
+  --flow-space-h6: var(--space-m);
+
+  /* Heading size */
+  --font-size-h2: var(--step-5);
+  --font-size-h3: var(--step-4);
+  --font-size-h4: var(--step-3);
+  --font-size-h5: var(--step-3);
+  --font-size-h6: var(--step-3);
+}
+
+/* Settings for the main site */
+:root > [data-alpha-site="main"] {
+  /* Semantic colours */
+  --clr-background: var(--clr-alpha-black);
+  --clr-foreground: var(--clr-alpha-white);
+
+  /* Flow space */
+  --flow-space-h1: var(--space-xl);
+
+  /* Heading size */
+  --font-size-h1: var(--step-8);
+
+  /* Image border */
+  --image-box-shadow: none;
+}
+
+/* Settings for the support site */
+:root > [data-alpha-site="support"] {
+  /* Semantic colours */
+  --clr-background: var(--clr-alpha-white);
+  --clr-foreground: var(--clr-alpha-black);
+
+  /* Flow space */
+  --flow-space-h1: var(--space-l);
+
+  /* Heading size */
+  --font-size-h1: var(--step-7);
+
+  /* Image border */
+  --image-box-shadow: 0 0 1.5rem -0.75rem var(--clr-alpha-black);
 }
 
 /* Common animation keyframes */
