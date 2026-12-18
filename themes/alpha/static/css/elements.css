@@ -75,22 +75,25 @@ pre {
   overflow-x: auto;
 }
 table {
+  display: block;
   border-collapse: collapse;
-  width: 100%;
   --flow-space: var(--space-m);
+  overflow-x: auto;
 }
-table,
 td,
 th {
-  border: 1px solid var(--clr-alpha-white);
+  border: 1px solid var(--clr-foreground);
+  text-align: left;
+  font-size: var(--step-3);
 }
-td,
+td {
+  padding: var(--space-2xs) var(--space-xs);
+}
 th {
   padding: var(--space-xs) var(--space-s);
-  text-align: left;
 }
-th {
-  font-family: var(--ff-poppins-bold);
+img {
+  box-shadow: var(--image-box-shadow);
 }
 
 /*

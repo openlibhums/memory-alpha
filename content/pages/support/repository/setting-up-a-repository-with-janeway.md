@@ -49,8 +49,10 @@ settings:
 3.  Tick the **Enable repository system** box and click **Save**.
 4.  Return to the **Press manager**.
 5.  The **Add a new repository** option appears below the list of journals.
-    Click it.  
+    Click it.
+
     ![The Repositories section of the press manager, listing existing repositories, with the Add new repository link highlighted.](../images/repositories/repos-add-new.png)
+
 6.  This opens the repository set-up wizard. See [Repository settings](./repository-settings.md) for more information.
 
 ## Other settings

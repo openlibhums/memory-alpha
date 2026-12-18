@@ -99,6 +99,7 @@ Janeway has three themes: Clean, Material and OLH. They share the same features 
 Clarity is the most accessible theme as of 1.9, and Clean is the most accessible before 1.9. The theme setting is found on the **General** page under **Journal settings**. -->
 
 In addition to setting a theme, you may wish to upload default images. This can be done on the **Images** page found through the Manager dashboard. These images act as fallbacks: if an article or issue has no image of its own, Janeway uses the journal default.
+
 ![The images block on the manager dashboard, highlighted](../images/manager-images.png)
 
 - Header image  
@@ -136,6 +137,7 @@ By default, Janeway has the following stages:
 5. Prepublication
 
 These can be edited, reordered and removed by someone with the staff permission through the **Workflow** page, which is accessible through the left-hand side menu. If you are a hosted client, this will usually have been set up for you and you won't need to make any changes. If you are on version 1.8 or higher, or 1.5 - 1.7 and have typesetting installed, you should remove the proofing and production stages. It is best to do this before articles enter the stages as a workflow stage can only be removed once no articles remain in it.
+
 ![The workflow button highlighted in the side menu](../images/sidemenu-workflow.png)
 
 > [!WARNING]
@@ -157,6 +159,7 @@ For more information on configuring sections, see the documentation on [Article 
 ### Setting up licences
 
 Authors can choose a licence when they submit, so the licence list needs to be right before submissions open. Janeway lists the CC 4.0 licences and the All Rights Reserved licence by default. Edit this list from the **Licence manager**, which can be found on the manager dashboard.
+
 ![The licence manager button highlighted on the manager dashboard](../images/manager-licence-manager.png)
 
 Similarly to sections, if journal only publishes with a single licence, you can [hide the submission selection field during submission](../submission/managing-submission-fields.md). If you do, set a default licence so the information still reaches the article metadata.
@@ -166,6 +169,7 @@ For more information on configuring licences, see the [Licence manager](../submi
 ### Setting up submissions
 
 The submission process set-up has four parts, all reached from the manager dashboard.
+
 ![The Manager dashboard, with the Submission panel and the Submission page items button in the Content panel highlighted.](../images/manager-submission.png)
 
 1. Submission settings  

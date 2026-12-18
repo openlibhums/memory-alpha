@@ -35,6 +35,7 @@ The meta image allows you to override the image displayed on social media when t
 The Article images manager is an interface for editing all of the images for a given article. To edit the images for a given article through the Article images manager, click on **Edit image**.
 
 This page is split into three blocks: one for the large image, one for the thumbnail and one for the meta image.
+
 ![Article images page with no images uploaded](../images/images-manager-blank.png)
 
 You can upload an image by:
@@ -44,6 +45,7 @@ You can upload an image by:
 3. Clicking **Upload**.
 
 Once images are uploaded, the page will look similar to the following:
+
 ![Article images page with all three images uploaded](../images/images-manager-full.png)
 
 The large image and thumbnail will display a preview and can be removed by clicking **Delete**. The meta image will not display a preview and can be removed by checking the **Clear** box and then clicking **Upload**.

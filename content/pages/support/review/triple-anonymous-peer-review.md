@@ -15,7 +15,9 @@ Two settings must be configured for triple anonymous peer review to work: the pe
 
 - Reply-to address (replyto_address)  
   In order to make triple anonymous review possible, author email addresses need to be hidden. Janeway masks these email addresses with your journal's reply-to address, which you will need to fill in here.
+
   !["All settings page with the Section editor personally identifiable information filter."](../../support/images/see-filter.png)
+
   !["All settings page with the reply-to address setting."](../../support/images/reply-to.png)
 
 > [!NOTE]

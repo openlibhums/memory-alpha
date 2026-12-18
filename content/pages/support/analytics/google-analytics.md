@@ -7,6 +7,7 @@ The settings for this can be found in **All settings** through the Manager dashb
 !["Google analytics settings"](../../support/images/general-settings-google.png)
 
 Alternatively, you can search for it through **All settings**.
+
 !["Google analytics settings shown on the All settings page"](../../support/images/all-settings-google.png)
 
 You can set up Google Analytics by adding the Google Analytics code (provided by Google) in the **Google Analytics code** field and ticking the **Use Google Analytics 4** box.

@@ -37,6 +37,9 @@
     from var(--clr-alpha-white) calc(l - 0.1) c h
   );
   --clr-alpha-blue: #36565f;
+  --clr-alpha-blue-tenth-lighter: oklch(
+    from var(--clr-alpha-blue) calc(l + 0.1) c h
+  );
   --clr-alpha-red: #bb4e30;
   --clr-alpha-yellow: #c08031;
 
@@ -118,6 +121,9 @@
 
   /* Heading size */
   --font-size-h1: var(--step-8);
+
+  /* Image border */
+  --image-box-shadow: none;
 }
 
 /* Settings for the support site */
@@ -131,6 +137,9 @@
 
   /* Heading size */
   --font-size-h1: var(--step-7);
+
+  /* Image border */
+  --image-box-shadow: 0 0 1.5rem -0.75rem var(--clr-alpha-black);
 }
 
 /* Common animation keyframes */

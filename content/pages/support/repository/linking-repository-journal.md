@@ -29,7 +29,9 @@ Authors can also submit a preprint to a journal, but this needs to be enabled fi
 1. On the journal's manager dashboard, click **All settings**.
 2. Search for "preprint" and in the search result, click **Accepts preprint submissions**.
 3. If the default value for the setting is "off", tick the box underneath to turn it on.
+
    ![The accept preprint submission setting page.](../images/accept-preprint-submission-setting.png)
+
 4. Click **Submit**.
 
 The journal can now receive preprint submissions from authors.

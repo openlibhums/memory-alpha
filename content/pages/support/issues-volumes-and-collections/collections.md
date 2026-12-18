@@ -25,6 +25,7 @@ You create collections in the **Issue manager**, the same way as issues.
 8. Click **Add issue** to save the collection.
 
 <!-- Insert image: the create issue form with issue type set to collection.
+
 ![The Create issue form, with the issue type field set to Collection](../images/create-collection.png) -->
 
 ### Adding articles to a collection

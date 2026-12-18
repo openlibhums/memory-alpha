@@ -15,6 +15,7 @@ There are two ways to create an account on Janeway:
 
 1. A user registers for an account through the journal website.
 2. An editor, press manager or member of staff can create an account through **Journal users**.
+
    ![Manager dashboard with journal users-block highlighted.](../images/manager-journal-users.png)
 
 Generally, it is best to let a user register an account using the first option and then assign any roles as needed (see [Roles and permissions](./roles-and-permissions-on-janeway.md)). If this is not possible, individual user accounts can be created by following these steps:

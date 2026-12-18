@@ -52,8 +52,10 @@
 /* Constrain the width of most prose elements. */
 .prose
   :where(h1, h2, h3, h4, h5, h6, p, pre, ul, ol, li, hr, table, details):not(
-    .not-prose *
-  ):not(pre) {
+    .not-prose *,
+    pre,
+    table
+  ) {
   max-width: 40rem;
 }
 /* But allow screenshots in docs to extend past the prose
