@@ -91,6 +91,7 @@ This will be displayed as:
 
 ```
 {% raw %}{{ article.variable }}{% endraw %}
+
 ```
 
 This is known as “escaping.” See the [Jinja

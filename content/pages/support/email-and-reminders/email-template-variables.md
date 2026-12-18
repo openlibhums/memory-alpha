@@ -87,7 +87,7 @@ If you use a variable with information that isn't available, e.g. a middle name 
 > Certain variables have `|safe` appended, or the word “safe” somewhere in the variable, to ensure they display correctly even if they have HTML markup. For example, an article named “Review of Prince’s _1999_” will be stored in the Janeway database as `Review of Prince’s <em>1999</em>`, and when `{% raw %}{{ article.safe_title }}{% endraw %}` is used in a template, “1999” will be italicized properly.
 
 > [!NOTE]
-> In certain templates, variables related to personally identifying information should have "`|se_can_see_pii:article`" on the end. This determines the visibility of the variable's information to section editors when using triple anonymous review. You do not need to edit this or otherwise worry about this when not using triple anonymous review.
+> In certain templates, variables related to personally identifying information should have `|se_can_see_pii:article` on the end. This determines the visibility of the variable's information to section editors when using triple anonymous review. You do not need to edit this or otherwise worry about this when not using triple anonymous review.
 
 ## Variable reference (advanced)
 

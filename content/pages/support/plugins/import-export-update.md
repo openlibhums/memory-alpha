@@ -48,8 +48,8 @@ You can update metadata for batches of articles in Janeway, so you don't have to
 
 1. To update one field, you have to provide data for all the fields, or at least most of them, because the tool interprets empty fields literally, and will save empty fields (potentially overwriting older data). So it is recommended to first export the set of articles, and use that as the basis for changes. See [Exporting](#exporting).
 
-> [!WARNING]
-> The tool will let you overwrite old data if you leave fields blank, so make sure you start any update project by running an export.
+   > [!WARNING]
+   > The tool will let you overwrite old data if you leave fields blank, so make sure you start any update project by running an export.
 
 2. Extract the zip file you exported and open the CSV in your spreadsheet software of choice (but be careful with character encoding).
 3. Edit the metadata as desired. You can rearrange the columns, but the column names have to stay exactly the same. See the [sample update](../downloadables/sample-update.csv), which shows changes made to the data in [sample import](../downloadables/sample-import.csv). See also the [Metadata field reference](#metadata-field-reference) for details on each field.
